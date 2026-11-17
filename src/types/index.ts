@@ -73,6 +73,7 @@ export interface ServiceItem {
   subtitle: string;
   description: string;
   icon: string;
+  image: string;
   features: string[];
   idealFor: string;
   pricingEstimate: string;
@@ -105,6 +106,7 @@ export interface GuideArticle {
   readTime: string;
   category: string;
   date: string;
+  image: string;
   content: string[];
   tips: string[];
 }

@@ -11,8 +11,8 @@ export const GuideDetailsPage: React.FC = () => {
   if (!guide) {
     return (
       <div className="max-w-4xl mx-auto px-4 py-20 text-center">
-        <h2 className="font-serif text-3xl font-bold text-charcoal mb-4">Guide Not Found</h2>
-        <p className="text-muted text-sm mb-6 font-light">The requested etiquette guide could not be located.</p>
+        <h2 className="font-serif text-3xl font-bold text-black mb-4">Guide Not Found</h2>
+        <p className="text-black text-sm mb-6 font-normal">The requested etiquette guide could not be located.</p>
         <Link
           to="/guides"
           className="px-6 py-3 bg-burgundy text-white rounded-full text-xs font-bold uppercase tracking-widest"
@@ -43,19 +43,28 @@ export const GuideDetailsPage: React.FC = () => {
       </div>
 
       <article className="bg-white rounded-3xl p-6 sm:p-10 border border-gold-300 shadow-luxury space-y-8">
+        {/* Featured Editorial Cover Image (No Cropping) */}
+        <div className="relative h-72 sm:h-96 rounded-2xl overflow-hidden bg-neutral-900 border border-borderCream flex items-center justify-center">
+          <img
+            src={guide.image}
+            alt={guide.title}
+            className="w-full h-full object-contain object-center"
+          />
+          <span className="absolute bottom-4 left-4 px-3 py-1 rounded-full bg-burgundy/95 backdrop-blur-md border border-gold-400/60 text-xs font-bold text-gold-300 uppercase tracking-wider shadow-sm">
+            {guide.category}
+          </span>
+        </div>
+
         <header className="space-y-4 border-b border-borderCream pb-8">
           <div className="flex items-center gap-3">
-            <span className="px-3 py-1 rounded-full bg-burgundy-50 border border-burgundy-200 text-xs font-bold text-burgundy uppercase tracking-wider">
-              {guide.category}
-            </span>
-            <span className="text-xs text-muted flex items-center gap-1 font-light">
+            <span className="text-xs text-black flex items-center gap-1 font-semibold">
               <Clock className="w-3.5 h-3.5" />
               <span>{guide.readTime}</span>
             </span>
-            <span className="text-xs text-muted">• {guide.date}</span>
+            <span className="text-xs text-black font-semibold">• {guide.date}</span>
           </div>
 
-          <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-charcoal leading-tight">
+          <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-black leading-tight">
             {guide.title}
           </h1>
 
@@ -65,7 +74,7 @@ export const GuideDetailsPage: React.FC = () => {
         </header>
 
         {/* Article Body */}
-        <div className="space-y-5 text-sm sm:text-base text-charcoal leading-relaxed font-light">
+        <div className="space-y-5 text-sm sm:text-base text-black leading-relaxed font-normal">
           {guide.content.map((paragraph, idx) => (
             <p key={idx}>{paragraph}</p>
           ))}
@@ -73,15 +82,15 @@ export const GuideDetailsPage: React.FC = () => {
 
         {/* Essential Protocol Takeaways */}
         <div className="p-6 sm:p-8 rounded-3xl bg-ivory-100 border border-gold-300 space-y-4">
-          <h3 className="font-serif text-xl font-bold text-charcoal flex items-center gap-2">
+          <h3 className="font-serif text-xl font-bold text-black flex items-center gap-2">
             <ShieldCheck className="w-5 h-5 text-burgundy" />
             <span>Essential Etiquette Standards</span>
           </h3>
           <ul className="space-y-2.5">
             {guide.tips.map((tip, idx) => (
-              <li key={idx} className="flex items-start gap-2.5 text-xs sm:text-sm text-charcoal">
+              <li key={idx} className="flex items-start gap-2.5 text-xs sm:text-sm text-black">
                 <CheckCircle2 className="w-4 h-4 text-gold-600 flex-shrink-0 mt-0.5" />
-                <span>{tip}</span>
+                <span className="font-semibold text-black">{tip}</span>
               </li>
             ))}
           </ul>
@@ -89,7 +98,7 @@ export const GuideDetailsPage: React.FC = () => {
 
         {/* CTA Footer */}
         <div className="pt-6 border-t border-borderCream flex flex-col sm:flex-row items-center justify-between gap-4">
-          <span className="text-xs text-muted font-light">
+          <span className="text-xs text-black font-semibold">
             Ready to explore verified companions in Bangalore?
           </span>
           <Link

@@ -95,7 +95,7 @@ export const CompanionsPage: React.FC = () => {
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               placeholder="Search companion, language, interest, cuisine..."
-              className="w-full pl-10 pr-3 py-3 bg-ivory-50 border border-borderCream rounded-2xl text-xs sm:text-sm text-charcoal placeholder:text-muted focus:outline-none focus:border-burgundy focus:ring-1 focus:ring-burgundy"
+              className="w-full pl-10 pr-3 py-3 bg-ivory-50 border border-borderCream rounded-2xl text-xs sm:text-sm text-black placeholder:text-[#555555] focus:outline-none focus:border-burgundy focus:ring-1 focus:ring-burgundy"
             />
           </div>
 
@@ -105,7 +105,7 @@ export const CompanionsPage: React.FC = () => {
             <select
               value={selectedLocation}
               onChange={(e) => setSelectedLocation(e.target.value)}
-              className="w-full pl-10 pr-8 py-3 bg-ivory-50 border border-borderCream rounded-2xl text-xs sm:text-sm text-charcoal appearance-none focus:outline-none focus:border-burgundy focus:ring-1 focus:ring-burgundy cursor-pointer truncate"
+              className="w-full pl-10 pr-8 py-3 bg-ivory-50 border border-borderCream rounded-2xl text-xs sm:text-sm text-black appearance-none focus:outline-none focus:border-burgundy focus:ring-1 focus:ring-burgundy cursor-pointer truncate font-medium"
             >
               <option value="all">All Bangalore Enclaves</option>
               {LOCATIONS_DATA.map((loc) => (
@@ -122,7 +122,7 @@ export const CompanionsPage: React.FC = () => {
             <select
               value={selectedCategory}
               onChange={(e) => setSelectedCategory(e.target.value)}
-              className="w-full pl-10 pr-8 py-3 bg-ivory-50 border border-borderCream rounded-2xl text-xs sm:text-sm text-charcoal appearance-none focus:outline-none focus:border-burgundy focus:ring-1 focus:ring-burgundy cursor-pointer truncate"
+              className="w-full pl-10 pr-8 py-3 bg-ivory-50 border border-borderCream rounded-2xl text-xs sm:text-sm text-black appearance-none focus:outline-none focus:border-burgundy focus:ring-1 focus:ring-burgundy cursor-pointer truncate font-medium"
             >
               <option value="all">All Engagement Categories</option>
               {CATEGORIES_DATA.map((cat) => (
@@ -146,7 +146,7 @@ export const CompanionsPage: React.FC = () => {
               type="button"
               onClick={handleReset}
               title="Reset Filters"
-              className="p-3 border border-borderCream hover:bg-ivory-100 text-charcoal rounded-2xl transition-colors"
+              className="p-3 border border-borderCream hover:bg-ivory-100 text-black rounded-2xl transition-colors"
             >
               <RefreshCcw className="w-4 h-4" />
             </button>
@@ -155,7 +155,7 @@ export const CompanionsPage: React.FC = () => {
       </div>
 
       {/* Results Counter and Tags */}
-      <div className="flex items-center justify-between mb-8 text-xs sm:text-sm text-muted">
+      <div className="flex items-center justify-between mb-8 text-xs sm:text-sm text-black font-medium">
         <div className="flex flex-wrap items-center gap-2">
           <span>Showing <strong className="text-burgundy font-bold">{filteredCompanions.length}</strong> glamorous profiles</span>
           {selectedLocation !== 'all' && (
@@ -186,8 +186,8 @@ export const CompanionsPage: React.FC = () => {
           <div className="w-16 h-16 rounded-full bg-burgundy-50 border border-burgundy-200 text-burgundy flex items-center justify-center mx-auto mb-4">
             <Search className="w-7 h-7" />
           </div>
-          <h3 className="font-serif text-2xl font-bold text-charcoal mb-2">No Profiles Match Criteria</h3>
-          <p className="text-sm text-muted max-w-md mx-auto mb-6 font-light">
+          <h3 className="font-serif text-2xl font-bold text-black mb-2">No Profiles Match Criteria</h3>
+          <p className="text-sm text-black max-w-md mx-auto mb-6 font-normal">
             We couldn't locate any companions matching your exact combination. Try clearing filters to view our full collection.
           </p>
           <button

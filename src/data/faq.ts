@@ -4,20 +4,20 @@ export const FAQ_DATA: FAQItem[] = [
   {
     id: 'faq-1',
     category: 'safety',
-    question: 'Is Bangalore Elite an adult-only platform?',
-    answer: 'Yes. Bangalore Elite is strictly for consenting adults aged 18 years and older. All clients and listed companions must be legal adults. We require an adult confirmation declaration before browsing listings or submitting enquiries.'
+    question: 'Is Love an adult-only platform?',
+    answer: 'Yes. Love is strictly for consenting adults aged 18 years and older. All clients and listed companions must be legal adults. We require an adult confirmation declaration before browsing listings or submitting enquiries.'
   },
   {
     id: 'faq-2',
     category: 'safety',
-    question: 'What is the nature of companionship offered on Bangalore Elite?',
-    answer: 'Bangalore Elite is exclusively an introductory directory for lawful, non-sexual social, dining, corporate, cultural, and travel companionship. We maintain a zero-tolerance policy against the solicitation, facilitation, or engagement in sexual services, human exploitation, or illicit activities. All interactions must remain strictly platonic and public-oriented.'
+    question: 'What is the nature of companionship offered on Love?',
+    answer: 'Love is exclusively an introductory directory for lawful, non-sexual social, dining, corporate, cultural, and travel companionship. We maintain a zero-tolerance policy against the solicitation, facilitation, or engagement in sexual services, human exploitation, or illicit activities. All interactions must remain strictly platonic and public-oriented.'
   },
   {
     id: 'faq-3',
     category: 'general',
     question: 'Are the profiles on this website genuine or demo listings?',
-    answer: 'Bangalore Elite currently presents fictional demo profiles clearly labeled as "Demo Profile (Unverified)" for design and structural preview purposes. In accordance with honest transparency guidelines, we never claim profiles are verified unless rigorous multi-point governmental ID verification is executed.'
+    answer: 'Love currently presents fictional demo profiles clearly labeled as "Demo Profile (Unverified)" for design and structural preview purposes. In accordance with honest transparency guidelines, we never claim profiles are verified unless rigorous multi-point governmental ID verification is executed.'
   },
   {
     id: 'faq-4',

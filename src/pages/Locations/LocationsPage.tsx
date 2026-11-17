@@ -32,17 +32,17 @@ export const LocationsPage: React.FC = () => {
             <Compass className="w-4 h-4 text-gold-600" />
             <span>Public Meeting Protocol</span>
           </div>
-          <h3 className="font-serif text-2xl sm:text-3xl font-bold text-charcoal">
+          <h3 className="font-serif text-2xl sm:text-3xl font-bold text-black">
             Public Venue Rendezvous Across All Bangalore Enclaves
           </h3>
-          <p className="text-sm text-muted leading-relaxed font-light">
+          <p className="text-sm text-black leading-relaxed font-normal">
             For security, mutual peace of mind, and mutual comfort, all initial companionship introductions in Bengaluru must occur in public, verified luxury commercial venues—such as five-star hotel lounges, fine dining bistros, or private social clubs. Private residence meetings for first introductions are strictly prohibited.
           </p>
         </div>
 
-        <div className="lg:col-span-4 bg-ivory-100 p-5 rounded-2xl border border-borderCream text-xs text-charcoal space-y-2">
+        <div className="lg:col-span-4 bg-ivory-100 p-5 rounded-2xl border border-borderCream text-xs text-black space-y-2">
           <span className="font-bold block text-burgundy uppercase tracking-wider">Top Recommended Spots:</span>
-          <ul className="space-y-1.5 text-muted font-light">
+          <ul className="space-y-1.5 text-black font-normal">
             <li>• UB City Dining Promenade (Central)</li>
             <li>• The Leela Palace Royal Ballroom (East)</li>
             <li>• 100 Feet Road Cocktail Lounges (Indiranagar)</li>

@@ -13,8 +13,12 @@ export const ContactCTA: React.FC<ContactCTAProps> = ({ onOpenEnquiry }) => {
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[350px] bg-gold-500/15 blur-[120px] rounded-full pointer-events-none" />
 
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
-        <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-gold-400/50 text-gold-300 text-xs font-semibold uppercase tracking-widest mb-6">
-          <Sparkles className="w-3.5 h-3.5 text-gold-400" />
+        <div className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-gold-400/50 text-gold-300 text-xs font-semibold uppercase tracking-widest mb-6">
+          <img
+            src="/images/Love Lady Heart Silhouette Logo.png"
+            alt="Love"
+            className="w-5 h-5 object-contain object-center"
+          />
           <span>Private Concierge Services</span>
         </div>
 
@@ -22,7 +26,7 @@ export const ContactCTA: React.FC<ContactCTAProps> = ({ onOpenEnquiry }) => {
           Seeking Distinguished Companionship for an Upcoming Occasion?
         </h2>
 
-        <p className="text-base sm:text-lg text-beige max-w-2xl mx-auto mb-10 leading-relaxed font-light">
+        <p className="text-base sm:text-lg text-ivory/95 max-w-2xl mx-auto mb-10 leading-relaxed font-normal">
           Whether you are hosting international delegates in Whitefield, planning a milestone dinner along Lavelle Road, or attending an art gala at UB City, our confidential concierge is at your service.
         </p>
 
@@ -30,7 +34,7 @@ export const ContactCTA: React.FC<ContactCTAProps> = ({ onOpenEnquiry }) => {
           {onOpenEnquiry ? (
             <button
               onClick={onOpenEnquiry}
-              className="w-full sm:w-auto px-8 py-4 bg-gold-500 hover:bg-gold-600 border border-gold-300 text-charcoal font-bold text-xs uppercase tracking-widest rounded-full transition-all shadow-xl hover:shadow-glow-gold flex items-center justify-center gap-2"
+              className="w-full sm:w-auto px-8 py-4 bg-gold-500 hover:bg-gold-600 border border-gold-300 text-black font-bold text-xs uppercase tracking-widest rounded-full transition-all shadow-xl hover:shadow-glow-gold flex items-center justify-center gap-2"
             >
               <PhoneCall className="w-4 h-4" />
               <span>Submit Confidential Enquiry</span>
@@ -38,7 +42,7 @@ export const ContactCTA: React.FC<ContactCTAProps> = ({ onOpenEnquiry }) => {
           ) : (
             <Link
               to="/contact"
-              className="w-full sm:w-auto px-8 py-4 bg-gold-500 hover:bg-gold-600 border border-gold-300 text-charcoal font-bold text-xs uppercase tracking-widest rounded-full transition-all shadow-xl hover:shadow-glow-gold flex items-center justify-center gap-2"
+              className="w-full sm:w-auto px-8 py-4 bg-gold-500 hover:bg-gold-600 border border-gold-300 text-black font-bold text-xs uppercase tracking-widest rounded-full transition-all shadow-xl hover:shadow-glow-gold flex items-center justify-center gap-2"
             >
               <PhoneCall className="w-4 h-4" />
               <span>Submit Confidential Enquiry</span>

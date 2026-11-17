@@ -1,11 +1,14 @@
 {
-  "name": "bangalore-elite",
+  "name": "love-directory",
   "private": true,
   "version": "1.0.0",
   "type": "module",
   "scripts": {
+    "generate:images": "node scripts/generateImageManifest.cjs",
+    "predev": "npm run generate:images",
+    "prebuild": "npm run generate:images",
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "build": "npm run generate:images && tsc -b && vite build",
     "preview": "vite preview"
   },
   "dependencies": {

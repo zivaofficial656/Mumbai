@@ -16,8 +16,8 @@ export const LocationDetailsPage: React.FC = () => {
   if (!location) {
     return (
       <div className="max-w-4xl mx-auto px-4 py-20 text-center">
-        <h2 className="font-serif text-3xl font-bold text-charcoal mb-4">Location Not Found</h2>
-        <p className="text-muted text-sm mb-6 font-light">The requested Bangalore location could not be located.</p>
+        <h2 className="font-serif text-3xl font-bold text-black mb-4">Location Not Found</h2>
+        <p className="text-black text-sm mb-6 font-normal">The requested Bangalore location could not be located.</p>
         <Link
           to="/locations"
           className="px-6 py-3 bg-burgundy text-white rounded-full text-xs font-bold uppercase tracking-widest"
@@ -47,7 +47,7 @@ export const LocationDetailsPage: React.FC = () => {
             <span>Bengaluru Enclave Guide</span>
           </div>
 
-          <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-charcoal leading-tight">
+          <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-black leading-tight">
             Companions in {location.name}
           </h1>
 
@@ -55,7 +55,7 @@ export const LocationDetailsPage: React.FC = () => {
             "{location.tagline}"
           </p>
 
-          <p className="text-sm sm:text-base text-muted leading-relaxed font-light">
+          <p className="text-sm sm:text-base text-black leading-relaxed font-normal">
             {location.description}
           </p>
 
@@ -68,43 +68,38 @@ export const LocationDetailsPage: React.FC = () => {
               <span>Enquire in {location.name}</span>
             </button>
 
-            <span className="text-xs text-muted flex items-center gap-1.5">
-              <Sparkles className="w-3.5 h-3.5 text-gold-500" />
+            <span className="text-xs text-black font-semibold flex items-center gap-1.5">
+              <Sparkles className="w-3.5 h-3.5 text-gold-600" />
               <span>Atmosphere: {location.vibe}</span>
             </span>
           </div>
         </div>
 
-        <div className="lg:col-span-5 relative rounded-3xl overflow-hidden aspect-[16/11] bg-charcoal border border-borderCream shadow-md">
+        <div className="lg:col-span-5 relative rounded-3xl overflow-hidden aspect-[16/11] bg-neutral-900 border border-borderCream shadow-md flex items-center justify-center">
           <img
             src={location.image}
             alt={location.name}
-            className="w-full h-full object-cover"
+            className="w-full h-full object-contain object-center"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-charcoal/80 via-transparent to-transparent" />
-          <div className="absolute bottom-4 left-5 right-5 text-white text-xs">
-            <span className="font-bold block text-sm">{location.name}, Bengaluru</span>
-            <span className="text-beige/90 font-light">{location.highlight}</span>
-          </div>
         </div>
       </div>
 
       {/* Recommended Spots in this Enclave */}
       <div className="bg-ivory-100 rounded-3xl p-6 sm:p-8 border border-borderCream mb-16">
-        <h3 className="font-serif text-2xl font-bold text-charcoal mb-3">
+        <h3 className="font-serif text-2xl font-bold text-black mb-3">
           Recommended Rendezvous Venues in {location.name}
         </h3>
-        <p className="text-xs sm:text-sm text-muted mb-6 font-light">
+        <p className="text-xs sm:text-sm text-black mb-6 font-normal">
           We encourage public, refined environments for first introductions:
         </p>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
           {location.popularVenues.map((venue, idx) => (
             <div
               key={idx}
-              className="p-4 rounded-2xl bg-white border border-borderCream flex items-center gap-3 text-xs sm:text-sm font-semibold text-charcoal shadow-sm"
+              className="p-4 rounded-2xl bg-white border border-borderCream flex items-center gap-3 text-xs sm:text-sm font-semibold text-black shadow-sm"
             >
               <CheckCircle2 className="w-4 h-4 text-burgundy flex-shrink-0" />
-              <span>{venue}</span>
+              <span className="text-black">{venue}</span>
             </div>
           ))}
         </div>
@@ -114,10 +109,10 @@ export const LocationDetailsPage: React.FC = () => {
       <div>
         <div className="flex items-center justify-between mb-8">
           <div>
-            <h2 className="font-serif text-2xl sm:text-3xl font-bold text-charcoal">
+            <h2 className="font-serif text-2xl sm:text-3xl font-bold text-black">
               Available Profiles in {location.name}
             </h2>
-            <p className="text-xs sm:text-sm text-muted mt-1 font-light">
+            <p className="text-xs sm:text-sm text-black mt-1 font-medium">
               Showing {companionsInLocation.length} profile(s) serving {location.name}
             </p>
           </div>
@@ -138,7 +133,7 @@ export const LocationDetailsPage: React.FC = () => {
           </div>
         ) : (
           <div className="text-center py-12 bg-white rounded-3xl border border-borderCream p-8">
-            <p className="text-sm text-muted">No demo companions currently listed specifically in {location.name}.</p>
+            <p className="text-sm text-black font-medium">No demo companions currently listed specifically in {location.name}.</p>
           </div>
         )}
       </div>

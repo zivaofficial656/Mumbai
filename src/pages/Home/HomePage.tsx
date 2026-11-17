@@ -17,6 +17,7 @@ import { COMPANIONS_DATA } from '../../data/companions';
 import { LOCATIONS_DATA } from '../../data/locations';
 import { CATEGORIES_DATA } from '../../data/categories';
 import { FAQ_DATA } from '../../data/faq';
+import { IMAGE_MANIFEST, TOTAL_MANIFEST_IMAGES } from '../../data/imageManifest';
 
 export const HomePage: React.FC = () => {
   const [isEnquiryModalOpen, setIsEnquiryModalOpen] = useState(false);
@@ -61,17 +62,17 @@ export const HomePage: React.FC = () => {
                 Curated Bangalore Roster
               </span>
             </div>
-            <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-charcoal">
+            <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-black">
               {selectedLocation === 'all' ? 'Featured Companions' : `Companions in ${LOCATIONS_DATA.find((l) => l.slug === selectedLocation)?.name}`}
             </h2>
-            <p className="text-sm sm:text-base text-muted font-light mt-1.5 max-w-xl">
+            <p className="text-sm sm:text-base text-black font-normal mt-1.5 max-w-xl">
               Distinguished, articulate companions for high-society galas, fine dining, cultural evenings, and weekend travel in Bengaluru.
             </p>
           </div>
 
           <div className="flex items-center gap-3">
             <a
-              href="https://wa.me/919876543210?text=Hello%20Bangalore%20Elite,%20I%20would%20like%20to%20check%20availability%20for%20today."
+              href="https://wa.me/919876543210?text=Hello%20Love,%20I%20would%20like%20to%20check%20availability%20for%20today."
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-[#25D366] hover:bg-[#20ba59] text-white text-xs font-bold uppercase tracking-wider transition-all shadow-sm"
@@ -119,7 +120,7 @@ export const HomePage: React.FC = () => {
 
               <div className="pt-2 flex flex-wrap gap-4">
                 <a
-                  href="https://wa.me/919876543210?text=Hello%20Bangalore%20Elite%20Concierge,%20I%20would%20like%20to%20consult%20regarding%20an%20upcoming%20engagement."
+                  href="https://wa.me/919876543210?text=Hello%20Love%20Concierge,%20I%20would%20like%20to%20consult%20regarding%20an%20upcoming%20engagement."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="px-8 py-3.5 bg-[#25D366] hover:bg-[#20ba59] text-white font-bold text-xs uppercase tracking-widest rounded-full transition-all shadow-md flex items-center gap-2"
@@ -129,7 +130,7 @@ export const HomePage: React.FC = () => {
                 </a>
                 <button
                   onClick={() => setIsEnquiryModalOpen(true)}
-                  className="px-7 py-3.5 bg-gold-500 hover:bg-gold-600 border border-gold-300 text-charcoal font-bold text-xs uppercase tracking-widest rounded-full transition-all shadow-md"
+                  className="px-7 py-3.5 bg-gold-500 hover:bg-gold-600 border border-gold-300 text-black font-bold text-xs uppercase tracking-widest rounded-full transition-all shadow-md"
                 >
                   Request Consultation
                 </button>
@@ -137,10 +138,14 @@ export const HomePage: React.FC = () => {
             </div>
 
             <div className="lg:col-span-4 hidden lg:flex justify-end">
-              <div className="w-36 h-36 rounded-full border-2 border-gold-400/60 flex items-center justify-center p-2">
-                <div className="w-full h-full rounded-full bg-burgundy-900 flex flex-col items-center justify-center text-center p-3 border border-gold-300/40">
-                  <span className="font-serif text-2xl font-bold text-gold-300">18+</span>
-                  <span className="text-[9px] uppercase tracking-wider text-beige font-semibold">Consenting Adults</span>
+              <div className="w-40 h-40 rounded-full border-2 border-gold-400/60 flex items-center justify-center p-2">
+                <div className="w-full h-full rounded-full bg-white flex flex-col items-center justify-center text-center p-3 border border-gold-300 shadow-xl overflow-hidden">
+                  <img
+                    src="/images/Love Lady Heart Silhouette Logo.png"
+                    alt="Love"
+                    className="w-20 h-20 object-contain object-center"
+                  />
+                  <span className="text-[9px] uppercase tracking-wider text-black font-bold mt-1">Love</span>
                 </div>
               </div>
             </div>
@@ -180,7 +185,57 @@ export const HomePage: React.FC = () => {
         </div>
       </section>
 
-      {/* 7. Why Choose Bangalore Elite */}
+      {/* 7. Editorial Visual Archive Spotlight */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4">
+          <div>
+            <div className="flex items-center gap-2 mb-2">
+              <span className="w-6 h-[1px] bg-gold-500"></span>
+              <span className="text-xs uppercase tracking-[0.25em] font-bold text-burgundy-700">
+                Visual Portfolio Archive
+              </span>
+            </div>
+            <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-black">
+              Complete Editorial Gallery
+            </h2>
+            <p className="text-sm sm:text-base text-black font-normal mt-1.5 max-w-xl">
+              Preview our dynamic collection of all {TOTAL_MANIFEST_IMAGES} local high-fashion portraits, galas, and fine dining lifestyle captures across Bengaluru.
+            </p>
+          </div>
+
+          <Link
+            to="/gallery"
+            className="inline-flex items-center gap-2 px-6 py-3 bg-burgundy hover:bg-burgundy-900 border border-gold-400 text-white rounded-full text-xs font-bold uppercase tracking-widest transition-all shadow-md flex-shrink-0"
+          >
+            <span>View All {TOTAL_MANIFEST_IMAGES} Images in Gallery</span>
+            <ArrowRight className="w-4 h-4 text-gold-300" />
+          </Link>
+        </div>
+
+        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
+          {IMAGE_MANIFEST.slice(0, 6).map((img) => (
+            <Link
+              key={img.id}
+              to="/gallery"
+              className="group block rounded-2xl overflow-hidden aspect-[3/4] bg-neutral-900 border border-gold-300/80 relative shadow-sm hover:border-gold-400 transition-all"
+            >
+              <img
+                src={img.path}
+                alt={img.alt}
+                loading="lazy"
+                className="w-full h-full object-contain object-center transition-transform duration-500 group-hover:scale-105"
+              />
+              <div className="absolute inset-x-0 bottom-0 p-2 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity">
+                <span className="text-[10px] font-bold text-white block truncate">
+                  {img.title}
+                </span>
+              </div>
+            </Link>
+          ))}
+        </div>
+      </section>
+
+      {/* 8. Why Choose Love */}
       <WhyChooseUs />
 
       {/* 8. How It Works */}

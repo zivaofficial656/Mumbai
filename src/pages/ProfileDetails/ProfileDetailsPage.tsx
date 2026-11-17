@@ -31,8 +31,8 @@ export const ProfileDetailsPage: React.FC = () => {
   if (!companion) {
     return (
       <div className="max-w-4xl mx-auto px-4 py-20 text-center">
-        <h2 className="font-serif text-3xl font-bold text-charcoal mb-4">Profile Unavailable</h2>
-        <p className="text-muted text-sm mb-6 font-light">The companion profile you requested is not listed or has been archived.</p>
+        <h2 className="font-serif text-3xl font-bold text-black mb-4">Profile Unavailable</h2>
+        <p className="text-black text-sm mb-6 font-normal">The companion profile you requested is not listed or has been archived.</p>
         <Link
           to="/companions"
           className="px-6 py-3 bg-burgundy text-white rounded-full text-xs font-bold uppercase tracking-widest"
@@ -78,62 +78,52 @@ export const ProfileDetailsPage: React.FC = () => {
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12">
         {/* Left Column: Large Editorial Gallery & Status (5 Cols) */}
         <div className="lg:col-span-5 space-y-6">
-          <div className="relative rounded-3xl overflow-hidden bg-charcoal border border-gold-400 shadow-2xl">
+          {/* Main Portrait (No Cropping, Full Model Image Visible) */}
+          <div className="relative rounded-3xl overflow-hidden bg-neutral-900 border border-gold-400 shadow-2xl aspect-[4/5] flex items-center justify-center">
             <img
               src={galleryImages[activeImageIndex] || companion.image}
               alt={companion.name}
-              className="w-full aspect-[3/4] object-cover object-top transition-all duration-500"
+              className="w-full h-full object-contain object-center transition-all duration-300"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-charcoal/85 via-transparent to-transparent pointer-events-none" />
 
             {/* Top Badges */}
-            <div className="absolute top-4 left-4 flex flex-col gap-1.5 items-start">
+            <div className="absolute top-4 left-4 flex flex-col gap-1.5 items-start pointer-events-none z-10">
               {companion.isAvailableToday && (
                 <span className="px-3 py-1 rounded-full bg-emerald-950/90 backdrop-blur-md border border-emerald-400/80 text-emerald-300 font-bold uppercase tracking-wider text-[10px] shadow-md flex items-center gap-1.5">
                   <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
                   <span>Available Today</span>
                 </span>
               )}
-              <span className="px-3 py-1 rounded-full bg-burgundy-900/90 backdrop-blur-md border border-gold-400/80 text-gold-300 font-bold uppercase tracking-wider text-[10px] shadow-md flex items-center gap-1.5">
+              <span className="px-3 py-1 rounded-full bg-burgundy/95 backdrop-blur-md border border-gold-400/80 text-gold-300 font-bold uppercase tracking-wider text-[10px] shadow-md flex items-center gap-1.5">
                 <Sparkles className="w-3.5 h-3.5 text-gold-400" />
                 <span>Fictional Demo Entry</span>
               </span>
             </div>
 
-            <div className="absolute top-4 right-4 px-3.5 py-1.5 bg-white/95 backdrop-blur-md rounded-full text-xs font-bold text-charcoal flex items-center gap-1.5 shadow-md border border-borderCream">
+            <div className="absolute top-4 right-4 px-3.5 py-1.5 bg-white backdrop-blur-md rounded-full text-xs font-bold text-black flex items-center gap-1.5 shadow-md border border-gold-300 pointer-events-none z-10">
               <Star className="w-3.5 h-3.5 text-gold-500 fill-gold-500" />
               <span>{companion.rating.toFixed(2)}</span>
-              <span className="text-muted font-normal text-[10px]">({companion.reviewCount} reviews)</span>
-            </div>
-
-            {/* Bottom image overlay */}
-            <div className="absolute bottom-4 left-5 right-5 text-white">
-              <span className="text-[10px] font-bold uppercase tracking-widest text-gold-300 block mb-0.5">
-                Consenting Adult (18+)
-              </span>
-              <h2 className="font-serif text-2xl sm:text-3xl font-bold">
-                {companion.name}
-              </h2>
+              <span className="text-black font-semibold text-[10px]">({companion.reviewCount} reviews)</span>
             </div>
           </div>
 
-          {/* Gallery Thumbnails */}
+          {/* Gallery Thumbnails (Uncropped) */}
           {galleryImages.length > 1 && (
             <div className="grid grid-cols-4 gap-3">
               {galleryImages.map((img, idx) => (
                 <button
                   key={idx}
                   onClick={() => setActiveImageIndex(idx)}
-                  className={`rounded-2xl overflow-hidden aspect-square border-2 transition-all ${
+                  className={`rounded-2xl overflow-hidden aspect-square border-2 transition-all bg-neutral-900 flex items-center justify-center p-1 ${
                     activeImageIndex === idx
-                      ? 'border-burgundy ring-2 ring-gold-400/80 shadow-md scale-102'
-                      : 'border-borderCream opacity-75 hover:opacity-100'
+                      ? 'border-burgundy ring-2 ring-gold-400 shadow-md scale-102'
+                      : 'border-borderCream opacity-80 hover:opacity-100'
                   }`}
                 >
                   <img
                     src={img}
                     alt={`${companion.name} thumbnail ${idx + 1}`}
-                    className="w-full h-full object-cover object-top"
+                    className="w-full h-full object-contain object-center"
                   />
                 </button>
               ))}
@@ -167,12 +157,16 @@ export const ProfileDetailsPage: React.FC = () => {
 
           {/* Verification Transparency Box */}
           <div className="bg-ivory-100 rounded-3xl p-5 border border-gold-300 space-y-2">
-            <div className="flex items-center gap-2 text-xs font-bold text-burgundy-900 uppercase tracking-wider">
-              <ShieldCheck className="w-4 h-4 text-burgundy" />
+            <div className="flex items-center gap-2 text-xs font-bold text-burgundy uppercase tracking-wider">
+              <img
+                src="/images/Love Lady Heart Silhouette Logo.png"
+                alt="Love"
+                className="w-5 h-5 object-contain object-center"
+              />
               <span>Directory Status: {companion.verificationStatus}</span>
             </div>
-            <p className="text-xs text-muted leading-relaxed font-light">
-              This profile is a clearly labeled design demonstration. Bangalore Elite will only display real verified badges once full in-person government ID inspection is completed for listed consenting adults.
+            <p className="text-xs text-black leading-relaxed font-normal">
+              This profile is a clearly labeled design demonstration. Love will only display real verified badges once full in-person government ID inspection is completed for listed consenting adults.
             </p>
           </div>
         </div>
@@ -181,19 +175,19 @@ export const ProfileDetailsPage: React.FC = () => {
         <div className="lg:col-span-7 space-y-8">
           <div>
             <div className="flex flex-wrap items-center gap-2.5 mb-2.5">
-              <span className="inline-flex items-center gap-1.5 text-xs font-bold text-burgundy bg-burgundy-50 px-3.5 py-1 rounded-full border border-burgundy-200 uppercase tracking-wider">
+              <span className="inline-flex items-center gap-1.5 text-xs font-bold text-black bg-ivory-200 px-3.5 py-1 rounded-full border border-borderCream uppercase tracking-wider">
                 <MapPin className="w-3.5 h-3.5 text-burgundy" />
                 <span>{companion.location}, Bengaluru</span>
               </span>
-              <span className="text-xs font-bold text-charcoal bg-beige/60 px-3.5 py-1 rounded-full border border-borderCream uppercase tracking-wider">
+              <span className="text-xs font-bold text-black bg-ivory-200 px-3.5 py-1 rounded-full border border-borderCream uppercase tracking-wider">
                 {companion.age} Yrs (Adult 18+)
               </span>
-              <span className="text-xs font-semibold text-charcoal bg-beige/60 px-3.5 py-1 rounded-full border border-borderCream">
+              <span className="text-xs font-bold text-black bg-ivory-200 px-3.5 py-1 rounded-full border border-borderCream">
                 {companion.experienceYears} Yrs Hostess Experience
               </span>
             </div>
 
-            <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-charcoal leading-tight">
+            <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-black leading-tight">
               {companion.name}
             </h1>
             <p className="text-base sm:text-lg text-burgundy font-medium italic mt-1.5">
@@ -208,25 +202,25 @@ export const ProfileDetailsPage: React.FC = () => {
                 <Sparkles className="w-3.5 h-3.5 text-gold-600" />
                 <span>Honorarium Schedule</span>
               </span>
-              <span className="text-xs text-muted font-light">Non-sexual platonic companionship</span>
+              <span className="text-xs text-black font-semibold">Non-sexual platonic companionship</span>
             </div>
 
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 text-center">
               <div className="p-3 rounded-2xl bg-ivory-100 border border-borderCream">
-                <span className="text-[10px] uppercase font-bold text-muted block mb-1">2 Hours</span>
-                <span className="font-serif text-lg font-bold text-charcoal">{companion.rateCard.twoHours}</span>
+                <span className="text-[10px] uppercase font-bold text-black block mb-1">2 Hours</span>
+                <span className="font-serif text-lg font-bold text-black">{companion.rateCard.twoHours}</span>
               </div>
               <div className="p-3 rounded-2xl bg-ivory-100 border border-borderCream">
-                <span className="text-[10px] uppercase font-bold text-muted block mb-1">4 Hours</span>
-                <span className="font-serif text-lg font-bold text-charcoal">{companion.rateCard.fourHours}</span>
+                <span className="text-[10px] uppercase font-bold text-black block mb-1">4 Hours</span>
+                <span className="font-serif text-lg font-bold text-black">{companion.rateCard.fourHours}</span>
               </div>
               <div className="p-3 rounded-2xl bg-burgundy-50 border border-burgundy-200">
                 <span className="text-[10px] uppercase font-bold text-burgundy block mb-1">Evening Dinner</span>
                 <span className="font-serif text-lg font-bold text-burgundy">{companion.rateCard.eveningDinner}</span>
               </div>
               <div className="p-3 rounded-2xl bg-ivory-100 border border-borderCream">
-                <span className="text-[10px] uppercase font-bold text-muted block mb-1">Weekend Day</span>
-                <span className="font-serif text-lg font-bold text-charcoal">{companion.rateCard.weekendRetreat}</span>
+                <span className="text-[10px] uppercase font-bold text-black block mb-1">Weekend Day</span>
+                <span className="font-serif text-lg font-bold text-black">{companion.rateCard.weekendRetreat}</span>
               </div>
             </div>
 
@@ -252,11 +246,11 @@ export const ProfileDetailsPage: React.FC = () => {
 
           {/* Biography */}
           <div className="space-y-3">
-            <h3 className="font-serif text-2xl font-bold text-charcoal flex items-center gap-2">
+            <h3 className="font-serif text-2xl font-bold text-black flex items-center gap-2">
               <BookOpen className="w-5 h-5 text-burgundy" />
               <span>Personal Biography & Presence</span>
             </h3>
-            <p className="text-sm sm:text-base text-muted leading-relaxed whitespace-pre-line font-light">
+            <p className="text-sm sm:text-base text-black leading-relaxed whitespace-pre-line font-normal">
               {companion.bio}
             </p>
           </div>
@@ -268,7 +262,7 @@ export const ProfileDetailsPage: React.FC = () => {
                 <Globe className="w-3.5 h-3.5 text-burgundy" />
                 <span>Languages Spoken</span>
               </span>
-              <p className="text-sm font-semibold text-charcoal">
+              <p className="text-sm font-bold text-black">
                 {companion.languages.join(' • ')}
               </p>
             </div>
@@ -278,7 +272,7 @@ export const ProfileDetailsPage: React.FC = () => {
                 <Clock className="w-3.5 h-3.5 text-burgundy" />
                 <span>Calendar Availability</span>
               </span>
-              <p className="text-sm font-semibold text-charcoal">
+              <p className="text-sm font-bold text-black">
                 {companion.availability}
               </p>
             </div>
@@ -286,7 +280,7 @@ export const ProfileDetailsPage: React.FC = () => {
             {companion.education && (
               <div className="p-4 sm:p-5 rounded-2xl bg-white border border-borderCream shadow-sm space-y-1">
                 <span className="text-xs font-bold uppercase tracking-wider text-burgundy">Academic Background</span>
-                <p className="text-sm font-semibold text-charcoal">
+                <p className="text-sm font-bold text-black">
                   {companion.education}
                 </p>
               </div>
@@ -295,7 +289,7 @@ export const ProfileDetailsPage: React.FC = () => {
             {companion.height && (
               <div className="p-4 sm:p-5 rounded-2xl bg-white border border-borderCream shadow-sm space-y-1">
                 <span className="text-xs font-bold uppercase tracking-wider text-burgundy">Height Metric</span>
-                <p className="text-sm font-semibold text-charcoal">
+                <p className="text-sm font-bold text-black">
                   {companion.height}
                 </p>
               </div>
@@ -304,7 +298,7 @@ export const ProfileDetailsPage: React.FC = () => {
 
           {/* Engagement Formats */}
           <div className="space-y-3">
-            <h3 className="font-serif text-2xl font-bold text-charcoal flex items-center gap-2">
+            <h3 className="font-serif text-2xl font-bold text-black flex items-center gap-2">
               <Sparkles className="w-5 h-5 text-burgundy" />
               <span>Engagement Formats</span>
             </h3>
@@ -312,7 +306,7 @@ export const ProfileDetailsPage: React.FC = () => {
               {companion.servicesOffered.map((service, idx) => (
                 <div
                   key={idx}
-                  className="flex items-center gap-2.5 p-3.5 rounded-2xl bg-white border border-borderCream shadow-sm text-xs font-medium text-charcoal"
+                  className="flex items-center gap-2.5 p-3.5 rounded-2xl bg-white border border-borderCream shadow-sm text-xs font-semibold text-black"
                 >
                   <CheckCircle2 className="w-4 h-4 text-gold-600 flex-shrink-0" />
                   <span>{service}</span>
@@ -323,14 +317,14 @@ export const ProfileDetailsPage: React.FC = () => {
 
           {/* Interests & Passions */}
           <div className="space-y-3">
-            <h3 className="font-serif text-2xl font-bold text-charcoal">
+            <h3 className="font-serif text-2xl font-bold text-black">
               Aesthetic Passions & Conversation Topics
             </h3>
             <div className="flex flex-wrap gap-2">
               {companion.interests.map((interest, idx) => (
                 <span
                   key={idx}
-                  className="px-3.5 py-1.5 rounded-full bg-white border border-borderCream text-xs text-charcoal font-medium shadow-sm"
+                  className="px-3.5 py-1.5 rounded-full bg-white border border-borderCream text-xs text-black font-semibold shadow-sm"
                 >
                   {interest}
                 </span>
@@ -344,7 +338,7 @@ export const ProfileDetailsPage: React.FC = () => {
               <AlertCircle className="w-4 h-4 text-burgundy" />
               <span>Etiquette Standards & Platform Boundaries</span>
             </div>
-            <ul className="space-y-2 text-xs text-charcoal leading-relaxed font-light">
+            <ul className="space-y-2 text-xs text-black leading-relaxed font-normal">
               {companion.etiquetteNotes.map((note, idx) => (
                 <li key={idx} className="flex items-start gap-2">
                   <span className="text-burgundy font-bold">•</span>
@@ -361,10 +355,10 @@ export const ProfileDetailsPage: React.FC = () => {
         <div className="mt-20 pt-12 border-t border-borderCream">
           <div className="flex items-center justify-between mb-8">
             <div>
-              <h3 className="font-serif text-2xl sm:text-3xl font-bold text-charcoal">
+              <h3 className="font-serif text-2xl sm:text-3xl font-bold text-black">
                 Similar Editorial Profiles in Bangalore
               </h3>
-              <p className="text-xs sm:text-sm text-muted mt-1 font-light">
+              <p className="text-xs sm:text-sm text-black mt-1 font-medium">
                 Discover more companions in {companion.location} and related categories.
               </p>
             </div>

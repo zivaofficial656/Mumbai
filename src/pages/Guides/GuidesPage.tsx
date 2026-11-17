@@ -23,46 +23,53 @@ export const GuidesPage: React.FC = () => {
         {GUIDES_DATA.map((guide) => (
           <article
             key={guide.id}
-            className="bg-white rounded-3xl p-7 border border-borderCream hover:border-gold-400 shadow-luxury hover:shadow-luxury-hover transition-all duration-300 flex flex-col justify-between"
+            className="group bg-white rounded-3xl p-6 sm:p-7 border border-borderCream hover:border-gold-400 shadow-luxury hover:shadow-luxury-hover transition-all duration-300 flex flex-col justify-between"
           >
             <div>
-              <div className="flex items-center justify-between mb-4">
-                <span className="px-3 py-1 rounded-full bg-burgundy-50 border border-burgundy-200 text-xs font-bold text-burgundy uppercase tracking-wider">
+              {/* Local Guide Image Banner (No Cropping) */}
+              <div className="relative h-56 rounded-2xl overflow-hidden mb-5 bg-neutral-900 border border-borderCream flex items-center justify-center">
+                <img
+                  src={guide.image}
+                  alt={guide.title}
+                  loading="lazy"
+                  className="w-full h-full object-contain object-center transition-transform duration-500 group-hover:scale-102"
+                />
+                <span className="absolute top-3 left-3 px-3 py-1 rounded-full bg-burgundy/95 backdrop-blur-md border border-gold-400/60 text-xs font-bold text-gold-300 uppercase tracking-wider">
                   {guide.category}
                 </span>
-                <span className="text-xs text-muted flex items-center gap-1">
-                  <Clock className="w-3.5 h-3.5" />
+                <span className="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-black/80 backdrop-blur-md text-xs text-white flex items-center gap-1 border border-white/20">
+                  <Clock className="w-3.5 h-3.5 text-gold-400" />
                   <span>{guide.readTime}</span>
                 </span>
               </div>
 
-              <h3 className="font-serif text-2xl font-bold text-charcoal hover:text-burgundy transition-colors mb-3">
+              <h3 className="font-serif text-2xl font-bold text-black hover:text-burgundy transition-colors mb-3">
                 <Link to={`/guides/${guide.slug}`}>{guide.title}</Link>
               </h3>
 
-              <p className="text-sm text-muted leading-relaxed mb-6 font-light">
+              <p className="text-sm text-black leading-relaxed mb-6 font-normal">
                 {guide.summary}
               </p>
 
               <div className="space-y-1.5 mb-6">
-                <span className="text-xs font-bold uppercase tracking-wider text-charcoal block">Key Protocol Tips:</span>
+                <span className="text-xs font-bold uppercase tracking-wider text-black block">Key Protocol Tips:</span>
                 {guide.tips.slice(0, 2).map((tip, idx) => (
-                  <div key={idx} className="flex items-start gap-2 text-xs text-charcoal">
+                  <div key={idx} className="flex items-start gap-2 text-xs text-black">
                     <span className="text-burgundy font-bold">•</span>
-                    <span>{tip}</span>
+                    <span className="font-semibold text-black">{tip}</span>
                   </div>
                 ))}
               </div>
             </div>
 
             <div className="pt-4 border-t border-borderCream flex items-center justify-between">
-              <span className="text-xs text-muted">{guide.date}</span>
+              <span className="text-xs text-black font-semibold">{guide.date}</span>
               <Link
                 to={`/guides/${guide.slug}`}
-                className="text-xs font-bold uppercase tracking-wider text-burgundy hover:text-burgundy-900 flex items-center gap-1.5 transition-colors"
+                className="text-xs font-bold uppercase tracking-wider text-black hover:text-burgundy flex items-center gap-1.5 transition-colors"
               >
                 <span>Read Full Guide</span>
-                <ArrowRight className="w-3.5 h-3.5 text-gold-500" />
+                <ArrowRight className="w-4 h-4 text-gold-600" />
               </Link>
             </div>
           </article>

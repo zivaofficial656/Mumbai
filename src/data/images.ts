@@ -1,9 +1,14 @@
 /**
- * Centralized Image Configuration for Bangalore Elite
+ * Centralized Image Configuration for Love
  * All assets reference local files from /public/images/
  */
 
+export const BRAND_LOGO = '/images/Love Lady Heart Silhouette Logo.png';
+
 export const siteImages = {
+  // Brand Identity
+  logo: BRAND_LOGO,
+
   // Hero & Editorial Spotlights
   hero: '/images/s63.jpg',
   about: '/images/s58.jpg',
@@ -65,6 +70,24 @@ export const siteImages = {
     jayanagar: '/images/s10.jpg',
     marathahalli: '/images/s12.jpg',
     electronicCity: '/images/s13.jpg',
+  },
+
+  // Bespoke Services
+  services: {
+    fineDining: '/images/s18.jpg',
+    socialGalas: '/images/s19.jpg',
+    corporateHospitality: '/images/s22.jpg',
+    culturalHeritage: '/images/s23.jpg',
+    weekendRetreats: '/images/s24.jpg',
+    privateCelebrations: '/images/s25.jpg',
+  },
+
+  // Editorial Guides
+  guides: {
+    fineDiningEtiquette: '/images/s26.jpg',
+    corporateConventions: '/images/s31.jpg',
+    luxuryRetreats: '/images/s32.jpg',
+    safetyStandards: '/images/s36.jpg',
   },
 
   // Additional Local Roster Images (for extended gallery/roster)

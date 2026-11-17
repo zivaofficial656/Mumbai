@@ -41,13 +41,13 @@ export const SearchBar: React.FC<SearchBarProps> = ({
         className={`bg-white p-3 rounded-2xl border border-gold-300/80 shadow-md flex flex-col md:flex-row gap-3 ${className}`}
       >
         <div className="flex-1 relative flex items-center">
-          <Search className="w-4 h-4 text-muted absolute left-3.5 pointer-events-none" />
+          <Search className="w-4 h-4 text-[#555555] absolute left-3.5 pointer-events-none" />
           <input
             type="text"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             placeholder="Search by keyword, language, or interest..."
-            className="w-full pl-10 pr-3 py-2.5 bg-ivory-100 rounded-xl text-xs sm:text-sm text-charcoal placeholder:text-muted focus:outline-none focus:ring-1 focus:ring-burgundy"
+            className="w-full pl-10 pr-3 py-2.5 bg-ivory-100 rounded-xl text-xs sm:text-sm text-black placeholder:text-[#555555] focus:outline-none focus:ring-1 focus:ring-burgundy"
           />
         </div>
         <div className="w-full md:w-48 relative flex items-center">
@@ -55,7 +55,7 @@ export const SearchBar: React.FC<SearchBarProps> = ({
           <select
             value={location}
             onChange={(e) => setLocation(e.target.value)}
-            className="w-full pl-10 pr-8 py-2.5 bg-ivory-100 rounded-xl text-xs sm:text-sm text-charcoal appearance-none focus:outline-none focus:ring-1 focus:ring-burgundy cursor-pointer"
+            className="w-full pl-10 pr-8 py-2.5 bg-ivory-100 rounded-xl text-xs sm:text-sm text-black appearance-none focus:outline-none focus:ring-1 focus:ring-burgundy cursor-pointer font-medium"
           >
             <option value="all">All Enclaves</option>
             {LOCATIONS_DATA.map((loc) => (
@@ -70,7 +70,7 @@ export const SearchBar: React.FC<SearchBarProps> = ({
           <select
             value={category}
             onChange={(e) => setCategory(e.target.value)}
-            className="w-full pl-10 pr-8 py-2.5 bg-ivory-100 rounded-xl text-xs sm:text-sm text-charcoal appearance-none focus:outline-none focus:ring-1 focus:ring-burgundy cursor-pointer"
+            className="w-full pl-10 pr-8 py-2.5 bg-ivory-100 rounded-xl text-xs sm:text-sm text-black appearance-none focus:outline-none focus:ring-1 focus:ring-burgundy cursor-pointer font-medium"
           >
             <option value="all">All Categories</option>
             {CATEGORIES_DATA.map((cat) => (
@@ -105,7 +105,7 @@ export const SearchBar: React.FC<SearchBarProps> = ({
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             placeholder="Companion name, interest, language..."
-            className="w-full pl-12 pr-4 py-3.5 bg-ivory-50 border border-borderCream rounded-2xl text-xs sm:text-sm text-charcoal placeholder:text-muted focus:outline-none focus:border-burgundy focus:ring-1 focus:ring-burgundy transition-all"
+            className="w-full pl-12 pr-4 py-3.5 bg-ivory-50 border border-borderCream rounded-2xl text-xs sm:text-sm text-black placeholder:text-[#555555] focus:outline-none focus:border-burgundy focus:ring-1 focus:ring-burgundy transition-all"
           />
         </div>
 
@@ -115,7 +115,7 @@ export const SearchBar: React.FC<SearchBarProps> = ({
           <select
             value={location}
             onChange={(e) => setLocation(e.target.value)}
-            className="w-full pl-12 pr-8 py-3.5 bg-ivory-50 border border-borderCream rounded-2xl text-xs sm:text-sm text-charcoal appearance-none focus:outline-none focus:border-burgundy focus:ring-1 focus:ring-burgundy transition-all cursor-pointer truncate"
+            className="w-full pl-12 pr-8 py-3.5 bg-ivory-50 border border-borderCream rounded-2xl text-xs sm:text-sm text-black appearance-none focus:outline-none focus:border-burgundy focus:ring-1 focus:ring-burgundy transition-all cursor-pointer truncate font-medium"
           >
             <option value="all">Bangalore Locations</option>
             {LOCATIONS_DATA.map((loc) => (
@@ -132,7 +132,7 @@ export const SearchBar: React.FC<SearchBarProps> = ({
           <select
             value={category}
             onChange={(e) => setCategory(e.target.value)}
-            className="w-full pl-12 pr-8 py-3.5 bg-ivory-50 border border-borderCream rounded-2xl text-xs sm:text-sm text-charcoal appearance-none focus:outline-none focus:border-burgundy focus:ring-1 focus:ring-burgundy transition-all cursor-pointer truncate"
+            className="w-full pl-12 pr-8 py-3.5 bg-ivory-50 border border-borderCream rounded-2xl text-xs sm:text-sm text-black appearance-none focus:outline-none focus:border-burgundy focus:ring-1 focus:ring-burgundy transition-all cursor-pointer truncate font-medium"
           >
             <option value="all">Companionship Category</option>
             {CATEGORIES_DATA.map((cat) => (

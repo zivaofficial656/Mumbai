@@ -40,7 +40,7 @@ export const TESTIMONIALS_DATA: TestimonialItem[] = [
     location: 'Whitefield, Bengaluru',
     date: 'Sample Review Placeholder',
     rating: 5,
-    quote: 'Booking through Bangalore Elite offered complete clarity and peace of mind. Strict etiquette guidelines and transparent communication made the entire experience dignified and trustworthy.',
+    quote: 'Booking through Love offered complete clarity and peace of mind. Strict etiquette guidelines and transparent communication made the entire experience dignified and trustworthy.',
     companionName: 'Suhana Sen',
     category: 'Event Companions',
     isSamplePlaceholder: true

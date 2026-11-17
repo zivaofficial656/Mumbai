@@ -39,7 +39,7 @@ export const TestimonialsSection: React.FC = () => {
 
                 <Quote className="w-8 h-8 text-burgundy-200 mb-2" />
 
-                <p className="text-sm text-charcoal italic leading-relaxed mb-6 font-light">
+                <p className="text-sm text-black italic leading-relaxed mb-6 font-normal">
                   "{t.quote}"
                 </p>
               </div>
@@ -47,10 +47,10 @@ export const TestimonialsSection: React.FC = () => {
               <div className="pt-4 border-t border-borderCream">
                 <div className="flex items-center justify-between">
                   <div>
-                    <h4 className="font-serif text-sm font-bold text-charcoal">
+                    <h4 className="font-serif text-sm font-bold text-black">
                       {t.clientName}
                     </h4>
-                    <span className="text-[11px] text-muted block">
+                    <span className="text-[11px] text-black font-medium block">
                       {t.location}
                     </span>
                   </div>
@@ -58,7 +58,7 @@ export const TestimonialsSection: React.FC = () => {
                     <span className="text-[10px] text-burgundy-700 font-bold block uppercase tracking-wider">
                       Accompanied By
                     </span>
-                    <span className="text-xs font-semibold text-charcoal">
+                    <span className="text-xs font-semibold text-black">
                       {t.companionName}
                     </span>
                   </div>

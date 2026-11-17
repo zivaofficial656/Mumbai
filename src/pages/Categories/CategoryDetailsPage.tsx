@@ -16,8 +16,8 @@ export const CategoryDetailsPage: React.FC = () => {
   if (!category) {
     return (
       <div className="max-w-4xl mx-auto px-4 py-20 text-center">
-        <h2 className="font-serif text-3xl font-bold text-charcoal mb-4">Category Not Found</h2>
-        <p className="text-muted text-sm mb-6 font-light">The requested companionship category does not exist.</p>
+        <h2 className="font-serif text-3xl font-bold text-black mb-4">Category Not Found</h2>
+        <p className="text-black text-sm mb-6 font-normal">The requested companionship category does not exist.</p>
         <Link
           to="/categories"
           className="px-6 py-3 bg-burgundy text-white rounded-full text-xs font-bold uppercase tracking-widest"
@@ -49,7 +49,7 @@ export const CategoryDetailsPage: React.FC = () => {
             <span>Strictly Platonic & Consensual (18+)</span>
           </div>
 
-          <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-charcoal leading-tight">
+          <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-black leading-tight">
             {category.name}
           </h1>
 
@@ -57,7 +57,7 @@ export const CategoryDetailsPage: React.FC = () => {
             "{category.tagline}"
           </p>
 
-          <p className="text-sm sm:text-base text-muted leading-relaxed font-light">
+          <p className="text-sm sm:text-base text-black leading-relaxed font-normal">
             {category.overview}
           </p>
 
@@ -72,45 +72,40 @@ export const CategoryDetailsPage: React.FC = () => {
           </div>
         </div>
 
-        <div className="lg:col-span-5 relative rounded-3xl overflow-hidden aspect-[4/3] bg-charcoal border border-borderCream shadow-md">
+        <div className="lg:col-span-5 relative rounded-3xl overflow-hidden aspect-[4/3] bg-neutral-900 border border-borderCream shadow-md flex items-center justify-center">
           <img
             src={category.image}
             alt={category.name}
-            className="w-full h-full object-cover"
+            className="w-full h-full object-contain object-center"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-charcoal/80 via-transparent to-transparent" />
-          <div className="absolute bottom-4 left-5 right-5 text-white text-xs">
-            <span className="font-bold block text-sm">{category.name} in Bengaluru</span>
-            <span className="text-beige/90 font-light">Verified adult companionship for high-society engagements</span>
-          </div>
         </div>
       </div>
 
       {/* Features & Ideal For Grid */}
       <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
         <div className="bg-ivory-100 rounded-3xl p-6 sm:p-8 border border-borderCream">
-          <h3 className="font-serif text-2xl font-bold text-charcoal mb-4">
+          <h3 className="font-serif text-2xl font-bold text-black mb-4">
             Highlights of this Experience
           </h3>
           <ul className="space-y-3">
             {category.features.map((feat, idx) => (
-              <li key={idx} className="flex items-start gap-3 text-xs sm:text-sm text-charcoal">
+              <li key={idx} className="flex items-start gap-3 text-xs sm:text-sm text-black">
                 <CheckCircle2 className="w-4 h-4 text-burgundy flex-shrink-0 mt-0.5" />
-                <span>{feat}</span>
+                <span className="font-semibold text-black">{feat}</span>
               </li>
             ))}
           </ul>
         </div>
 
         <div className="bg-ivory-100 rounded-3xl p-6 sm:p-8 border border-borderCream">
-          <h3 className="font-serif text-2xl font-bold text-charcoal mb-4">
+          <h3 className="font-serif text-2xl font-bold text-black mb-4">
             Ideal Occasions & Gatherings
           </h3>
           <ul className="space-y-3">
             {category.idealFor.map((item, idx) => (
-              <li key={idx} className="flex items-start gap-3 text-xs sm:text-sm text-charcoal">
+              <li key={idx} className="flex items-start gap-3 text-xs sm:text-sm text-black">
                 <span className="w-2 h-2 rounded-full bg-gold-500 flex-shrink-0 mt-1.5" />
-                <span>{item}</span>
+                <span className="font-semibold text-black">{item}</span>
               </li>
             ))}
           </ul>
@@ -121,10 +116,10 @@ export const CategoryDetailsPage: React.FC = () => {
       <div>
         <div className="flex items-center justify-between mb-8">
           <div>
-            <h2 className="font-serif text-2xl sm:text-3xl font-bold text-charcoal">
+            <h2 className="font-serif text-2xl sm:text-3xl font-bold text-black">
               Companions Specializing in {category.name}
             </h2>
-            <p className="text-xs sm:text-sm text-muted mt-1 font-light">
+            <p className="text-xs sm:text-sm text-black mt-1 font-medium">
               Showing {matchingCompanions.length} editorial companion profile(s)
             </p>
           </div>
@@ -145,7 +140,7 @@ export const CategoryDetailsPage: React.FC = () => {
           </div>
         ) : (
           <div className="text-center py-12 bg-white rounded-3xl border border-borderCream p-8">
-            <p className="text-sm text-muted">No companions currently listed in this specific category.</p>
+            <p className="text-sm text-black font-medium">No companions currently listed in this specific category.</p>
           </div>
         )}
       </div>

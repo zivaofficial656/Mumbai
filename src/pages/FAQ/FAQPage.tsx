@@ -15,7 +15,7 @@ export const FAQPage: React.FC = () => {
         <SectionHeading
           subtitle="Clarity & Compliance"
           title="Frequently Asked Questions"
-          description="Everything you need to know regarding Bangalore Elite: our non-sexual platonic ethos, adult age requirements (18+), booking mechanics, verification standards, and privacy."
+          description="Everything you need to know regarding Love: our non-sexual platonic ethos, adult age requirements (18+), booking mechanics, verification standards, and privacy."
           align="left"
         />
       </div>
@@ -24,16 +24,16 @@ export const FAQPage: React.FC = () => {
 
       {/* Additional Help CTA */}
       <div className="mt-16 bg-white rounded-3xl p-8 border border-borderCream text-center max-w-3xl mx-auto shadow-sm">
-        <HelpCircle className="w-10 h-10 text-gold-600 mx-auto mb-3" />
-        <h3 className="font-serif text-2xl font-bold text-dark mb-2">
+        <HelpCircle className="w-10 h-10 text-burgundy mx-auto mb-3" />
+        <h3 className="font-serif text-2xl font-bold text-black mb-2">
           Still Have Questions?
         </h3>
-        <p className="text-sm text-muted max-w-md mx-auto mb-6">
+        <p className="text-sm text-black max-w-md mx-auto mb-6 font-normal">
           Our concierge team is available to assist you with special requests, custom corporate itineraries, or etiquette clarifications.
         </p>
         <Link
           to="/contact"
-          className="inline-flex items-center gap-2 px-6 py-3 bg-gold-500 hover:bg-gold-600 text-white rounded-xl text-xs sm:text-sm font-semibold transition-all shadow-md"
+          className="inline-flex items-center gap-2 px-8 py-3.5 bg-burgundy hover:bg-burgundy-900 border border-gold-400 text-white rounded-full text-xs font-bold uppercase tracking-widest transition-all shadow-md"
         >
           <span>Contact Concierge Desk</span>
         </Link>

@@ -12,12 +12,12 @@ export const TermsConditionsPage: React.FC = () => {
         <SectionHeading
           subtitle="Statutory Framework"
           title="Terms & Conditions of Directory Access"
-          description="Last updated: February 2025. Please review these contractual terms carefully before using Bangalore Elite."
+          description="Last updated: February 2025. Please review these contractual terms carefully before using Love."
           align="left"
         />
       </div>
 
-      <div className="bg-white rounded-3xl p-6 sm:p-10 border border-gold-300 shadow-luxury space-y-8 text-sm sm:text-base text-charcoal leading-relaxed font-light">
+      <div className="bg-white rounded-3xl p-6 sm:p-10 border border-gold-300 shadow-luxury space-y-8 text-sm sm:text-base text-black leading-relaxed font-normal">
         {/* Crucial Statutory Alert Box */}
         <div className="p-5 rounded-2xl bg-burgundy-50 border border-burgundy-200 text-xs sm:text-sm text-burgundy-950 space-y-2">
           <div className="flex items-center gap-2 font-bold text-burgundy-900">
@@ -25,14 +25,14 @@ export const TermsConditionsPage: React.FC = () => {
             <span className="uppercase tracking-wider">CRITICAL STATUTORY NOTICE: ADULTS ONLY (18+) & NON-SEXUAL PLATFORM</span>
           </div>
           <p>
-            Bangalore Elite is strictly intended for consenting adults aged 18 years and above. The platform functions solely as an introductory directory for lawful, non-sexual social, dining, corporate, and cultural companionship. Any solicitation, provision, or facilitation of sexual acts or commercial sex work is strictly forbidden under the Immoral Traffic (Prevention) Act and applicable Indian penal statutes.
+            Love is strictly intended for consenting adults aged 18 years and above. The platform functions solely as an introductory directory for lawful, non-sexual social, dining, corporate, and cultural companionship. Any solicitation, provision, or facilitation of sexual acts or commercial sex work is strictly forbidden under the Immoral Traffic (Prevention) Act and applicable Indian penal statutes.
           </p>
         </div>
 
         <section className="space-y-3">
           <h2 className="font-serif text-2xl font-bold text-burgundy">1. Acceptance of Terms</h2>
           <p>
-            By accessing, browsing, or submitting an enquiry through Bangalore Elite ("the Platform"), you acknowledge and agree to be bound by these Terms and Conditions. If you do not accept these terms in their entirety, you must immediately terminate your use of the Platform.
+            By accessing, browsing, or submitting an enquiry through Love ("the Platform"), you acknowledge and agree to be bound by these Terms and Conditions. If you do not accept these terms in their entirety, you must immediately terminate your use of the Platform.
           </p>
         </section>
 
@@ -62,7 +62,7 @@ export const TermsConditionsPage: React.FC = () => {
         <section className="space-y-3">
           <h2 className="font-serif text-2xl font-bold text-burgundy">4. Fictional Demo Profiles & Verification Disclosure</h2>
           <p>
-            To uphold the highest ethical standards of transparency, users are notified that profiles currently displayed on Bangalore Elite are fictional demo previews designed to showcase the platform interface. Bangalore Elite will never represent demo entries as genuine individuals, nor advertise unverified profiles as having passed identity verification without actual, rigorous multi-step governmental checks.
+            To uphold the highest ethical standards of transparency, users are notified that profiles currently displayed on Love are fictional demo previews designed to showcase the platform interface. Love will never represent demo entries as genuine individuals, nor advertise unverified profiles as having passed identity verification without actual, rigorous multi-step governmental checks.
           </p>
         </section>
 
@@ -76,7 +76,7 @@ export const TermsConditionsPage: React.FC = () => {
         <section className="space-y-3">
           <h2 className="font-serif text-2xl font-bold text-burgundy">6. Voluntary, Consent-Based Directory Participation</h2>
           <p>
-            All listings on Bangalore Elite are entirely voluntary. Companions are independent adults who retain total discretion to accept or decline any engagement, establish their own conversational comfort zones, and withdraw from any session if platform terms are breached.
+            All listings on Love are entirely voluntary. Companions are independent adults who retain total discretion to accept or decline any engagement, establish their own conversational comfort zones, and withdraw from any session if platform terms are breached.
           </p>
         </section>
 
@@ -85,9 +85,9 @@ export const TermsConditionsPage: React.FC = () => {
           <p>
             In accordance with the Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, any listed individual or user may lodge a complaint, request instant profile delisting, or report harassment via our Grievance Desk at:
           </p>
-          <div className="p-5 rounded-2xl bg-ivory-100 border border-borderCream text-xs text-charcoal space-y-1">
+          <div className="p-5 rounded-2xl bg-ivory-100 border border-borderCream text-xs text-black space-y-1">
             <p><strong>Grievance Officer:</strong> Compliance & Safety Officer</p>
-            <p><strong>Email:</strong> safety@bangalore-elite.in</p>
+            <p><strong>Email:</strong> safety@love.in</p>
             <p><strong>Address:</strong> Lavelle Road, Bengaluru 560001, Karnataka, India</p>
             <p><strong>Response Time:</strong> Acknowledged within 24 hours.</p>
           </div>

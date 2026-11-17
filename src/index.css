@@ -6,12 +6,18 @@
   html {
     scroll-behavior: smooth;
     font-family: 'Inter', system-ui, -apple-system, sans-serif;
-    color: #252222;
-    background-color: #F8F4EC;
+    color: #000000;
+    background-color: #FAF8F3;
   }
 
-  h1, h2, h3, h4, .font-serif {
+  h1, h2, h3, h4, h5, h6, .font-serif {
     font-family: 'Playfair Display', Georgia, serif;
+    color: #000000;
+  }
+
+  input::placeholder, textarea::placeholder {
+    color: #555555;
+    opacity: 1;
   }
 }
 
@@ -37,11 +43,11 @@
 }
 
 ::-webkit-scrollbar-track {
-  background: #F8F4EC;
+  background: #FAF8F3;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #C6A15B;
+  background: #A98240;
   border-radius: 4px;
 }
 

@@ -8,7 +8,7 @@ export const FloatingContactDock: React.FC = () => {
 
   // Direct WhatsApp concierge link with prefilled enquiry text
   const whatsappUrl = `https://wa.me/919876543210?text=${encodeURIComponent(
-    'Hello Bangalore Elite Concierge, I would like to check availability and enquire about companions in Bangalore.'
+    'Hello Love Concierge, I would like to check availability and enquire about companions in Bangalore.'
   )}`;
 
   return (
@@ -36,14 +36,18 @@ export const FloatingContactDock: React.FC = () => {
             <span className="truncate">Call Desk</span>
           </a>
 
-          {/* Book Online / Enquiry Trigger */}
+          {/* Book Online / Enquiry Trigger with Logo */}
           <button
             onClick={() => setIsModalOpen(true)}
-            className="p-2.5 rounded-full bg-gold-500 hover:bg-gold-600 text-charcoal font-bold shadow-md transition-all flex items-center justify-center"
+            className="w-10 h-10 rounded-full bg-white border border-gold-400 p-1 shadow-md hover:scale-105 transition-all flex items-center justify-center flex-shrink-0 overflow-hidden"
             title="Book Online Enquiry"
             aria-label="Book Online Enquiry"
           >
-            <Sparkles className="w-4 h-4 text-charcoal" />
+            <img
+              src="/images/Love Lady Heart Silhouette Logo.png"
+              alt="Love"
+              className="w-full h-full object-contain object-center"
+            />
           </button>
         </div>
       </div>

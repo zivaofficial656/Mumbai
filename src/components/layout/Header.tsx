@@ -28,8 +28,10 @@ export const Header: React.FC = () => {
 
   const navLinks = [
     { name: 'Companions', path: '/companions' },
+    { name: 'Gallery', path: '/gallery' },
     { name: 'Categories', path: '/categories' },
     { name: 'Locations', path: '/locations' },
+    { name: 'Services', path: '/services' },
     { name: 'About', path: '/about' },
     { name: 'Contact', path: '/contact' },
   ];
@@ -44,22 +46,13 @@ export const Header: React.FC = () => {
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between">
-          {/* Brand Identity: Monogram & Serif Typography */}
-          <Link to="/" className="flex items-center gap-3 group focus:outline-none">
-            <div className="w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-burgundy border border-gold-400 flex items-center justify-center text-gold-300 group-hover:scale-105 transition-transform shadow-md">
-              <span className="font-serif text-xl font-bold tracking-tighter italic">BE</span>
-            </div>
-            <div className="flex flex-col">
-              <div className="flex items-center gap-1.5">
-                <span className="font-serif text-lg sm:text-2xl font-bold tracking-wider text-charcoal group-hover:text-burgundy transition-colors leading-none">
-                  BANGALORE ELITE
-                </span>
-                <span className="w-1.5 h-1.5 rounded-full bg-gold-500"></span>
-              </div>
-              <span className="text-[9px] sm:text-[10px] tracking-[0.28em] text-burgundy-700 uppercase font-semibold mt-1">
-                Exclusive Companionship Directory
-              </span>
-            </div>
+          {/* Brand Identity: Love Logo */}
+          <Link to="/" className="flex items-center group focus:outline-none" aria-label="Love">
+            <img
+              src="/images/Love Lady Heart Silhouette Logo.png"
+              alt="Love"
+              className="h-10 sm:h-12 w-auto object-contain object-left group-hover:opacity-90 transition-opacity"
+            />
           </Link>
 
           {/* Desktop Navigation */}
@@ -69,10 +62,10 @@ export const Header: React.FC = () => {
                 key={link.name}
                 to={link.path}
                 className={({ isActive }) =>
-                  `px-4 py-2 rounded-full text-xs uppercase tracking-widest font-medium transition-all ${
+                  `px-4 py-2 rounded-full text-xs uppercase tracking-widest font-semibold transition-all ${
                     isActive
                       ? 'text-burgundy font-bold bg-burgundy-50 border border-burgundy-200'
-                      : 'text-charcoal hover:text-burgundy hover:bg-beige/40'
+                      : 'text-black hover:text-burgundy hover:bg-ivory-200'
                   }`
                 }
               >
@@ -86,15 +79,15 @@ export const Header: React.FC = () => {
             {/* Search Trigger */}
             <button
               onClick={() => setSearchOpen(!searchOpen)}
-              className="p-2.5 rounded-full border border-borderCream bg-white text-charcoal hover:text-burgundy hover:border-gold-400 transition-all shadow-sm"
+              className="p-2.5 rounded-full border border-borderCream bg-white text-black hover:text-burgundy hover:border-gold-400 transition-all shadow-sm"
               aria-label="Toggle Directory Search"
             >
               <Search className="w-4 h-4" />
             </button>
 
             {/* 18+ Adult Badge */}
-            <span className="hidden sm:inline-flex items-center gap-1 px-3 py-1 rounded-full bg-burgundy-50 border border-burgundy-200 text-[11px] font-semibold text-burgundy-800">
-              <Shield className="w-3 h-3 text-burgundy-700" />
+            <span className="hidden sm:inline-flex items-center gap-1 px-3 py-1 rounded-full bg-burgundy-50 border border-burgundy-200 text-[11px] font-bold text-black">
+              <Shield className="w-3 h-3 text-burgundy" />
               <span>18+ Adult</span>
             </span>
 
@@ -110,7 +103,7 @@ export const Header: React.FC = () => {
             {/* Mobile Hamburger Toggle */}
             <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="lg:hidden p-2.5 rounded-xl border border-borderCream bg-white text-charcoal hover:text-burgundy transition-colors"
+              className="lg:hidden p-2.5 rounded-xl border border-borderCream bg-white text-black hover:text-burgundy transition-colors"
               aria-label="Toggle Menu"
             >
               {mobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
@@ -129,7 +122,7 @@ export const Header: React.FC = () => {
                 onChange={(e) => setNavSearchQuery(e.target.value)}
                 placeholder="Search by companion name, interest, area (e.g., Indiranagar, wine, art, gala)..."
                 autoFocus
-                className="w-full pl-10 pr-28 py-2.5 bg-white border border-gold-300 rounded-xl text-xs sm:text-sm text-charcoal placeholder:text-muted focus:outline-none focus:ring-1 focus:ring-burgundy shadow-sm"
+                className="w-full pl-10 pr-28 py-2.5 bg-white border border-gold-300 rounded-xl text-xs sm:text-sm text-black placeholder:text-[#555555] focus:outline-none focus:ring-1 focus:ring-burgundy shadow-sm"
               />
               <button
                 type="submit"
@@ -145,6 +138,16 @@ export const Header: React.FC = () => {
       {/* Mobile Drawer */}
       {mobileMenuOpen && (
         <div className="lg:hidden border-t border-borderCream bg-ivory/98 backdrop-blur-md px-5 py-6 shadow-2xl animate-fade-in">
+          <div className="flex items-center justify-between pb-4 mb-3 border-b border-borderCream">
+            <img
+              src="/images/Love Lady Heart Silhouette Logo.png"
+              alt="Love"
+              className="h-9 w-auto object-contain object-left"
+            />
+            <span className="text-[10px] uppercase tracking-widest text-burgundy font-bold px-2.5 py-1 rounded-full bg-burgundy-50 border border-burgundy-200">
+              18+ Adult Directory
+            </span>
+          </div>
           <nav className="flex flex-col space-y-2.5">
             {navLinks.map((link) => (
               <NavLink
@@ -155,7 +158,7 @@ export const Header: React.FC = () => {
                   `px-4 py-3 rounded-xl text-sm font-semibold tracking-wide uppercase transition-colors flex items-center justify-between ${
                     isActive
                       ? 'bg-burgundy text-white shadow-sm'
-                      : 'text-charcoal hover:bg-beige/50'
+                      : 'text-black hover:bg-beige/50'
                   }`
                 }
               >
@@ -164,9 +167,9 @@ export const Header: React.FC = () => {
               </NavLink>
             ))}
             <div className="pt-4 mt-2 border-t border-borderCream flex flex-col gap-3">
-              <div className="flex items-center justify-between px-2 text-xs text-muted">
+              <div className="flex items-center justify-between px-2 text-xs text-black font-semibold">
                 <span>Directory Classification:</span>
-                <span className="font-semibold text-burgundy">Strictly Platonic 18+</span>
+                <span className="font-bold text-burgundy">Strictly Platonic 18+</span>
               </div>
               <Link
                 to="/contact"

@@ -21,7 +21,7 @@ export const CATEGORIES_DATA: CategoryItem[] = [
       'Discreet high-society gatherings',
       'Bespoke city discovery walks in Bangalore'
     ],
-    overview: 'Independent companions on Bangalore Elite are autonomous, cultivated adults offering polite, engaging, and strictly platonic companionship for clients who value intellectual resonance and personal charm.'
+    overview: 'Independent companions on Love are autonomous, cultivated adults offering polite, engaging, and strictly platonic companionship for clients who value intellectual resonance and personal charm.'
   },
   {
     id: 'social-companions',

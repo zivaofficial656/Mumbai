@@ -46,7 +46,7 @@ export const FAQAccordion: React.FC<FAQAccordionProps> = ({
             className={`px-4 py-2 rounded-full text-xs font-semibold uppercase tracking-wider flex items-center gap-1.5 transition-all ${
               activeCategory === tab.key
                 ? 'bg-burgundy text-white shadow-md border border-gold-400/50'
-                : 'bg-white border border-borderCream text-charcoal hover:border-gold-400'
+                : 'bg-white border border-borderCream text-black font-bold hover:border-gold-400'
             }`}
           >
             {tab.icon}
@@ -74,12 +74,12 @@ export const FAQAccordion: React.FC<FAQAccordionProps> = ({
                 aria-expanded={isOpen}
                 className="w-full py-4 sm:py-5 px-5 sm:px-6 text-left flex items-center justify-between gap-4 focus:outline-none"
               >
-                <span className="font-serif text-base sm:text-lg font-bold text-charcoal">
+                <span className="font-serif text-base sm:text-lg font-bold text-black">
                   {item.question}
                 </span>
                 <span
                   className={`w-8 h-8 rounded-full border border-borderCream flex items-center justify-center flex-shrink-0 transition-transform duration-300 ${
-                    isOpen ? 'rotate-180 bg-burgundy-50 border-burgundy-200 text-burgundy' : 'text-muted'
+                    isOpen ? 'rotate-180 bg-burgundy-50 border-burgundy-200 text-burgundy' : 'text-black'
                   }`}
                 >
                   <ChevronDown className="w-4 h-4" />
@@ -87,7 +87,7 @@ export const FAQAccordion: React.FC<FAQAccordionProps> = ({
               </button>
 
               {isOpen && (
-                <div className="px-5 sm:px-6 pb-5 pt-1 text-sm text-muted leading-relaxed border-t border-borderCream/60 animate-fade-in font-light">
+                <div className="px-5 sm:px-6 pb-5 pt-1 text-sm text-black leading-relaxed border-t border-borderCream/60 animate-fade-in font-normal">
                   <p>{item.answer}</p>
                 </div>
               )}

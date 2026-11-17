@@ -12,7 +12,7 @@ export const ContactPage: React.FC = () => {
       <div className="mt-4 mb-12">
         <SectionHeading
           subtitle="Discreet Communication"
-          title="Connect with Bangalore Elite Concierge"
+          title="Connect with Love Concierge"
           description="Have an enquiry about a private gala, executive delegate hosting, schedule alignment, or safety reporting? Our dedicated concierge operates in complete confidence."
           align="left"
         />
@@ -22,35 +22,41 @@ export const ContactPage: React.FC = () => {
         {/* Contact Information & Concierge Protocols (5 Cols) */}
         <div className="lg:col-span-5 space-y-6">
           <div className="bg-white rounded-3xl p-6 sm:p-8 border border-gold-300 shadow-luxury space-y-6">
-            <div className="flex items-center gap-2">
-              <span className="w-2.5 h-2.5 rounded-full bg-burgundy"></span>
-              <h3 className="font-serif text-2xl font-bold text-charcoal">
+            <div className="flex items-center gap-3">
+              <div className="w-10 h-10 rounded-full bg-white border border-gold-400 p-0.5 flex items-center justify-center shadow-sm overflow-hidden flex-shrink-0">
+                <img
+                  src="/images/Love Lady Heart Silhouette Logo.png"
+                  alt="Love"
+                  className="w-full h-full object-contain object-center"
+                />
+              </div>
+              <h3 className="font-serif text-2xl font-bold text-black">
                 Concierge Desk
               </h3>
             </div>
 
-            <div className="space-y-4 text-xs sm:text-sm text-charcoal">
+            <div className="space-y-4 text-xs sm:text-sm text-black">
               <div className="flex items-start gap-3">
                 <MapPin className="w-5 h-5 text-burgundy flex-shrink-0 mt-0.5" />
                 <div>
-                  <strong className="block text-charcoal font-bold">Central Enclave Operations:</strong>
-                  <span className="text-muted font-light">Lavelle Road & UB City Corridor, Bengaluru 560001, Karnataka, India</span>
+                  <strong className="block text-black font-bold">Central Enclave Operations:</strong>
+                  <span className="text-black font-normal">Lavelle Road & UB City Corridor, Bengaluru 560001, Karnataka, India</span>
                 </div>
               </div>
 
               <div className="flex items-start gap-3">
                 <Mail className="w-5 h-5 text-burgundy flex-shrink-0 mt-0.5" />
                 <div>
-                  <strong className="block text-charcoal font-bold">Client Inquiries:</strong>
-                  <span className="text-muted font-light">concierge@bangalore-elite.in</span>
+                  <strong className="block text-black font-bold">Client Inquiries:</strong>
+                  <span className="text-black font-normal">concierge@love.in</span>
                 </div>
               </div>
 
               <div className="flex items-start gap-3">
                 <Clock className="w-5 h-5 text-burgundy flex-shrink-0 mt-0.5" />
                 <div>
-                  <strong className="block text-charcoal font-bold">Concierge Operating Hours:</strong>
-                  <span className="text-muted font-light">Daily: 10:00 AM – 10:00 PM IST (Response time ~4 hours)</span>
+                  <strong className="block text-black font-bold">Concierge Operating Hours:</strong>
+                  <span className="text-black font-normal">Daily: 10:00 AM – 10:00 PM IST (Response time ~4 hours)</span>
                 </div>
               </div>
             </div>
@@ -72,11 +78,11 @@ export const ContactPage: React.FC = () => {
               <AlertCircle className="w-4 h-4 text-burgundy" />
               <span>Safety & Profile Removal Desk</span>
             </div>
-            <h4 className="font-serif text-lg font-bold text-charcoal">
+            <h4 className="font-serif text-lg font-bold text-black">
               Immediate Removal Request
             </h4>
-            <p className="text-xs text-muted leading-relaxed font-light">
-              Any listed companion or individual requesting profile edits, temporary pause, or immediate deletion can email <a href="mailto:safety@bangalore-elite.in" className="text-burgundy underline font-bold">safety@bangalore-elite.in</a>. All removal requests are processed within 24 hours without question.
+            <p className="text-xs text-black leading-relaxed font-normal">
+              Any listed companion or individual requesting profile edits, temporary pause, or immediate deletion can email <a href="mailto:safety@love.in" className="text-burgundy underline font-bold">safety@love.in</a>. All removal requests are processed within 24 hours without question.
             </p>
           </div>
         </div>

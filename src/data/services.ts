@@ -1,4 +1,5 @@
 import { ServiceItem } from '../types';
+import { siteImages } from './images';
 
 export const SERVICES_DATA: ServiceItem[] = [
   {
@@ -7,6 +8,7 @@ export const SERVICES_DATA: ServiceItem[] = [
     subtitle: 'Gourmet evenings at Bangalore’s premier culinary tables',
     description: 'Share exceptional gastronomy at Michelin-calibrated dining spaces, chef tables, or bespoke rooftop lounges with an attentive, well-mannered companion who appreciates vintage wines and unhurried dialogue.',
     icon: 'Utensils',
+    image: siteImages.services.fineDining,
     features: [
       'Sommelier and wine-pairing conversation',
       'Flawless white-tablecloth etiquette',
@@ -22,6 +24,7 @@ export const SERVICES_DATA: ServiceItem[] = [
     subtitle: 'Graceful attendance at weddings, soirees, and charity auctions',
     description: 'Arrive at grand Indian wedding receptions, society balls, and cultural fundraisers with a captivating companion whose poise, styling, and effortless charisma command natural admiration.',
     icon: 'Sparkles',
+    image: siteImages.services.socialGalas,
     features: [
       'Traditional luxury ethnic wear or haute couture cocktail dress',
       'Cultivated conversational ease among prominent circles',
@@ -37,6 +40,7 @@ export const SERVICES_DATA: ServiceItem[] = [
     subtitle: 'Astute representation for conferences and executive dinners',
     description: 'For business leaders, venture capitalists, and foreign visiting delegations needing an articulate companion who navigates tech terminology, boardroom nuance, and executive dinners with discretion.',
     icon: 'Briefcase',
+    image: siteImages.services.corporateHospitality,
     features: [
       'Strict client confidentiality and NDA adherence',
       'Understanding of tech startup & corporate ecosystem',
@@ -52,6 +56,7 @@ export const SERVICES_DATA: ServiceItem[] = [
     subtitle: 'Art, architecture, and live theatrical performances',
     description: 'Immerse yourself in Bangalore’s thriving artistic heritage. From classical violin performances at Chowdiah Hall to avant-garde dramas at Ranga Shankara and private modern art gallery viewings.',
     icon: 'Landmark',
+    image: siteImages.services.culturalHeritage,
     features: [
       'In-depth knowledge of Indian art history and Kannada culture',
       'Patron of performing arts, theatre, and music festivals',
@@ -67,6 +72,7 @@ export const SERVICES_DATA: ServiceItem[] = [
     subtitle: 'Cultured co-travelers for nature reserves and plantation villas',
     description: 'Discover the lush serenity of Coorg, Chikmagalur, Kabini, or the historic architecture of Mysore with a companion who shares your curiosity for nature, wellness, and quiet countryside elegance.',
     icon: 'Compass',
+    image: siteImages.services.weekendRetreats,
     features: [
       'Separate luxury suite accommodation mandatory',
       'Coordinated travel itineraries and activity planning',
@@ -82,6 +88,7 @@ export const SERVICES_DATA: ServiceItem[] = [
     subtitle: 'Thoughtful, peaceful dialogue in quiet luxury environments',
     description: 'Sometimes all one seeks is intellectual companionship—someone with genuine warmth, emotional intelligence, and broad worldview to converse with over artisan coffee or peaceful garden walks.',
     icon: 'HeartHandshake',
+    image: siteImages.services.privateCelebrations,
     features: [
       'Attentive listening and non-judgmental presence',
       'Rich dialogue spanning books, psychology, travel, and philosophy',

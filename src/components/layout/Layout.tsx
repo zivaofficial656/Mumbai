@@ -8,7 +8,7 @@ import { FloatingContactDock } from './FloatingContactDock';
 
 export const Layout: React.FC = () => {
   return (
-    <div className="min-h-screen flex flex-col bg-ivory text-charcoal selection:bg-burgundy selection:text-white pb-16 sm:pb-0">
+    <div className="min-h-screen flex flex-col bg-ivory text-black selection:bg-burgundy selection:text-white pb-16 sm:pb-0">
       <ScrollToTop />
       <AgeVerificationBanner />
       <Header />

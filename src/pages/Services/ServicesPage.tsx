@@ -45,43 +45,52 @@ export const ServicesPage: React.FC = () => {
         {SERVICES_DATA.map((srv) => (
           <div
             key={srv.id}
-            className="bg-white rounded-3xl p-7 border border-borderCream hover:border-gold-400 shadow-luxury hover:shadow-luxury-hover transition-all duration-300 flex flex-col justify-between"
+            className="group bg-white rounded-3xl p-6 sm:p-7 border border-borderCream hover:border-gold-400 shadow-luxury hover:shadow-luxury-hover transition-all duration-300 flex flex-col justify-between"
           >
             <div>
-              <div className="w-14 h-14 rounded-2xl bg-burgundy-50 border border-burgundy-200 flex items-center justify-center mb-5">
-                {serviceIcons[srv.icon] || <Sparkles className="w-6 h-6 text-burgundy" />}
+              {/* Service Local Image Banner (No Cropping) */}
+              <div className="relative h-52 rounded-2xl overflow-hidden mb-5 bg-neutral-900 border border-borderCream flex items-center justify-center">
+                <img
+                  src={srv.image}
+                  alt={srv.title}
+                  loading="lazy"
+                  className="w-full h-full object-contain object-center transition-transform duration-500 group-hover:scale-102"
+                />
+                <div className="absolute top-3 left-3 w-10 h-10 rounded-xl bg-white/95 backdrop-blur-md border border-gold-300 flex items-center justify-center shadow-md">
+                  {serviceIcons[srv.icon] || <Sparkles className="w-5 h-5 text-burgundy" />}
+                </div>
               </div>
 
-              <span className="text-[10px] font-bold uppercase tracking-widest text-burgundy-700 block mb-1">
+              <span className="text-[10px] font-bold uppercase tracking-widest text-burgundy block mb-1">
                 {srv.subtitle}
               </span>
 
-              <h3 className="font-serif text-2xl font-bold text-charcoal mb-3">
+              <h3 className="font-serif text-2xl font-bold text-black mb-3">
                 {srv.title}
               </h3>
 
-              <p className="text-sm text-muted leading-relaxed mb-6 font-light">
+              <p className="text-sm text-black leading-relaxed mb-6 font-normal">
                 {srv.description}
               </p>
 
               <div className="space-y-2 mb-6">
-                <span className="text-xs font-bold uppercase tracking-wider text-charcoal block">Key Highlights:</span>
+                <span className="text-xs font-bold uppercase tracking-wider text-black block">Key Highlights:</span>
                 {srv.features.map((feat, idx) => (
-                  <div key={idx} className="flex items-start gap-2.5 text-xs text-charcoal">
+                  <div key={idx} className="flex items-start gap-2.5 text-xs text-black">
                     <CheckCircle2 className="w-3.5 h-3.5 text-gold-600 flex-shrink-0 mt-0.5" />
-                    <span>{feat}</span>
+                    <span className="font-semibold text-black">{feat}</span>
                   </div>
                 ))}
               </div>
 
-              <div className="p-3.5 bg-ivory-100 rounded-2xl border border-borderCream mb-6 text-xs text-muted">
-                <strong className="text-charcoal font-semibold">Ideal For:</strong> {srv.idealFor}
+              <div className="p-3.5 bg-ivory-100 rounded-2xl border border-borderCream mb-6 text-xs text-black">
+                <strong className="text-black font-bold">Ideal For:</strong> {srv.idealFor}
               </div>
             </div>
 
             <div className="pt-4 border-t border-borderCream flex items-center justify-between">
               <div>
-                <span className="text-[10px] uppercase font-bold tracking-wider text-muted block">Fee Guide</span>
+                <span className="text-[10px] uppercase font-bold tracking-wider text-black block">Fee Guide</span>
                 <span className="text-xs font-bold text-burgundy">{srv.pricingEstimate}</span>
               </div>
               <button
@@ -105,16 +114,16 @@ export const ServicesPage: React.FC = () => {
           <h3 className="font-serif text-2xl sm:text-3xl font-bold text-white">
             Zero Tolerance for Sexual Solicitation or Exploitation
           </h3>
-          <p className="text-xs sm:text-sm text-beige/90 leading-relaxed font-light">
-            All services offered through Bangalore Elite are strictly non-sexual, platonic, and public-venue oriented. Clients attempting to solicit sexual services or violate physical personal space will face immediate termination of service with permanent blacklisting.
+          <p className="text-xs sm:text-sm text-ivory/95 leading-relaxed font-normal">
+            All services offered through Love are strictly non-sexual, platonic, and public-venue oriented. Clients attempting to solicit sexual services or violate physical personal space will face immediate termination of service with permanent blacklisting.
           </p>
         </div>
 
         <button
           onClick={() => setIsModalOpen(true)}
-          className="px-8 py-4 bg-gold-500 hover:bg-gold-600 border border-gold-300 text-charcoal rounded-full text-xs font-bold uppercase tracking-widest transition-all shadow-md hover:shadow-glow-gold flex items-center gap-2 flex-shrink-0"
+          className="px-8 py-4 bg-gold-500 hover:bg-gold-600 border border-gold-300 text-black font-bold rounded-full text-xs uppercase tracking-widest transition-all shadow-md hover:shadow-glow-gold flex items-center gap-2 flex-shrink-0"
         >
-          <PhoneCall className="w-4 h-4 text-charcoal" />
+          <PhoneCall className="w-4 h-4 text-black" />
           <span>Connect with Concierge</span>
         </button>
       </div>

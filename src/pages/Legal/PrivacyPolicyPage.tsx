@@ -11,16 +11,16 @@ export const PrivacyPolicyPage: React.FC = () => {
         <SectionHeading
           subtitle="Data Protection & Discretion"
           title="Privacy Policy"
-          description="Last updated: February 2025. Bangalore Elite is committed to complete discretion, data confidentiality, and transparent information stewardship."
+          description="Last updated: February 2025. Love is committed to complete discretion, data confidentiality, and transparent information stewardship."
           align="left"
         />
       </div>
 
-      <div className="bg-white rounded-3xl p-6 sm:p-10 border border-gold-300 shadow-luxury space-y-8 text-sm sm:text-base text-charcoal leading-relaxed font-light">
+      <div className="bg-white rounded-3xl p-6 sm:p-10 border border-gold-300 shadow-luxury space-y-8 text-sm sm:text-base text-black leading-relaxed font-normal">
         <section className="space-y-3">
           <h2 className="font-serif text-2xl font-bold text-burgundy">1. Commitment to Absolute Discretion</h2>
           <p>
-            Bangalore Elite ("we", "our", or "platform") respects the sensitive nature of companionship services. We have structured our directory architecture to collect the minimum possible personal data required to connect clients with independent companions for lawful, platonic social and dining engagements.
+            Love ("we", "our", or "platform") respects the sensitive nature of companionship services. We have structured our directory architecture to collect the minimum possible personal data required to connect clients with independent companions for lawful, platonic social and dining engagements.
           </p>
         </section>
 
@@ -49,7 +49,7 @@ export const PrivacyPolicyPage: React.FC = () => {
             <li>Ensuring compliance with platform safety rules and our 18+ adult age restriction.</li>
             <li>Responding to direct client support, safety desk reports, or removal requests.</li>
           </ul>
-          <p className="font-semibold text-charcoal">
+          <p className="font-semibold text-black">
             We never sell, rent, commercialize, or share user data with third-party advertising brokers.
           </p>
         </section>
@@ -57,7 +57,7 @@ export const PrivacyPolicyPage: React.FC = () => {
         <section className="space-y-3">
           <h2 className="font-serif text-2xl font-bold text-burgundy">5. Companion Profile Removal & "Right to be Forgotten"</h2>
           <p>
-            Any companion or listed individual has an absolute and irrevocable right to have their profile, photograph, or information edited, deactivated, or completely erased immediately. To request expedited removal, email our direct Safety Desk at <a href="mailto:safety@bangalore-elite.in" className="text-burgundy underline font-bold">safety@bangalore-elite.in</a>. All requests are processed within 24 hours.
+            Any companion or listed individual has an absolute and irrevocable right to have their profile, photograph, or information edited, deactivated, or completely erased immediately. To request expedited removal, email our direct Safety Desk at <a href="mailto:safety@love.in" className="text-burgundy underline font-bold">safety@love.in</a>. All requests are processed within 24 hours.
           </p>
         </section>
 
@@ -71,7 +71,7 @@ export const PrivacyPolicyPage: React.FC = () => {
         <section className="space-y-3">
           <h2 className="font-serif text-2xl font-bold text-burgundy">7. Contact the Data Protection Officer</h2>
           <p>
-            For inquiries regarding privacy, data erasure, or our security framework, please contact our Data Governance Officer at <span className="font-bold text-charcoal">privacy@bangalore-elite.in</span>.
+            For inquiries regarding privacy, data erasure, or our security framework, please contact our Data Governance Officer at <span className="font-bold text-black">privacy@love.in</span>.
           </p>
         </section>
       </div>

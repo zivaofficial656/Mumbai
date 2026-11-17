@@ -34,8 +34,8 @@ export const CategoriesPage: React.FC = () => {
         <h3 className="font-serif text-2xl sm:text-3xl font-bold text-white mb-2">
           Strictly Non-Sexual, Consensual Adult Engagements
         </h3>
-        <p className="text-sm text-beige/90 leading-relaxed max-w-3xl font-light">
-          Bangalore Elite does not broker, market, or permit commercial sex work, prostitution, or physical solicitation. All listed companions offer solely public conversational, dining, and social accompaniment between consenting adults. Violation of boundaries results in immediate banishment and potential reporting.
+        <p className="text-sm text-ivory/95 leading-relaxed max-w-3xl font-normal">
+          Love does not broker, market, or permit commercial sex work, prostitution, or physical solicitation. All listed companions offer solely public conversational, dining, and social accompaniment between consenting adults. Violation of boundaries results in immediate banishment and potential reporting.
         </p>
       </div>
     </div>

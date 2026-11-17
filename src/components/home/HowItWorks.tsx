@@ -51,15 +51,15 @@ export const HowItWorks: React.FC = () => {
                 {item.step}
               </span>
 
-              <h3 className="font-serif text-xl font-bold text-charcoal mb-3">
+              <h3 className="font-serif text-xl font-bold text-black mb-3">
                 {item.title}
               </h3>
 
-              <p className="text-sm text-muted leading-relaxed mb-6 font-light">
+              <p className="text-sm text-black leading-relaxed mb-6 font-normal">
                 {item.description}
               </p>
 
-              <span className="text-[10px] font-bold uppercase tracking-widest text-burgundy-700 flex items-center gap-1.5">
+              <span className="text-[10px] font-bold uppercase tracking-widest text-burgundy flex items-center gap-1.5">
                 <Sparkles className="w-3 h-3 text-gold-500" />
                 <span>Protocol Step {index + 1}</span>
               </span>

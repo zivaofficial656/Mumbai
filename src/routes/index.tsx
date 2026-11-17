@@ -13,6 +13,7 @@ import { AboutPage } from '../pages/About/AboutPage';
 import { GuidesPage } from '../pages/Guides/GuidesPage';
 import { GuideDetailsPage } from '../pages/Guides/GuideDetailsPage';
 import { ContactPage } from '../pages/Contact/ContactPage';
+import { GalleryPage } from '../pages/Gallery/GalleryPage';
 import { FAQPage } from '../pages/FAQ/FAQPage';
 import { PrivacyPolicyPage } from '../pages/Legal/PrivacyPolicyPage';
 import { TermsConditionsPage } from '../pages/Legal/TermsConditionsPage';
@@ -30,6 +31,7 @@ export const AppRoutes: React.FC = () => {
         <Route path="locations" element={<LocationsPage />} />
         <Route path="locations/:slug" element={<LocationDetailsPage />} />
         <Route path="services" element={<ServicesPage />} />
+        <Route path="gallery" element={<GalleryPage />} />
         <Route path="about" element={<AboutPage />} />
         <Route path="guides" element={<GuidesPage />} />
         <Route path="guides/:slug" element={<GuideDetailsPage />} />

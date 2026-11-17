@@ -34,7 +34,7 @@ export const WhyChooseUs: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <SectionHeading
           subtitle="Exclusive Directory Standards"
-          title="The Bangalore Elite Privilege"
+          title="The Love Privilege"
           description="A sophisticated standard of companionship founded on mutual elegance, safety, and uncompromising exclusivity in Bengaluru."
           light
         />
@@ -52,7 +52,7 @@ export const WhyChooseUs: React.FC = () => {
                 <h3 className="font-serif text-xl font-bold text-white mb-3">
                   {item.title}
                 </h3>
-                <p className="text-xs sm:text-sm text-beige/80 leading-relaxed font-light">
+                <p className="text-xs sm:text-sm text-ivory/90 leading-relaxed font-normal">
                   {item.description}
                 </p>
               </div>

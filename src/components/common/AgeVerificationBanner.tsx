@@ -27,26 +27,30 @@ export const AgeVerificationBanner: React.FC = () => {
         {/* Top burgundy banner strip */}
         <div className="absolute top-0 left-0 right-0 h-2 bg-gradient-to-r from-burgundy via-gold-500 to-burgundy" />
 
-        <div className="flex items-center gap-3 mb-5 mt-1">
-          <div className="w-12 h-12 rounded-full bg-burgundy-50 border border-burgundy-200 flex items-center justify-center flex-shrink-0 text-burgundy">
-            <ShieldAlert className="w-6 h-6" />
+        <div className="flex items-center gap-3.5 mb-5 mt-1">
+          <div className="w-14 h-14 rounded-full bg-white border border-gold-400 p-1 flex items-center justify-center flex-shrink-0 shadow-md overflow-hidden">
+            <img
+              src="/images/Love Lady Heart Silhouette Logo.png"
+              alt="Love"
+              className="w-full h-full object-contain object-center"
+            />
           </div>
           <div>
             <span className="text-[10px] font-bold uppercase tracking-widest text-burgundy-700">
               Exclusive 18+ Directory
             </span>
-            <h3 className="font-serif text-2xl text-charcoal font-bold">
+            <h3 className="font-serif text-2xl text-black font-bold">
               Adults Only Verification
             </h3>
           </div>
         </div>
 
-        <div className="space-y-3.5 text-sm text-muted leading-relaxed font-light">
+        <div className="space-y-3.5 text-sm text-black leading-relaxed font-normal">
           <p>
-            Welcome to <strong className="text-charcoal font-semibold">Bangalore Elite</strong>. This platform is a curated luxury directory intended solely for consenting adults aged <strong className="text-burgundy font-semibold">18 years or older</strong>.
+            Welcome to <strong className="text-black font-semibold">Love</strong>. This platform is a curated luxury directory intended solely for consenting adults aged <strong className="text-burgundy font-semibold">18 years or older</strong>.
           </p>
 
-          <div className="p-3.5 bg-ivory-100 border border-borderCream rounded-2xl text-xs space-y-2 text-charcoal">
+          <div className="p-3.5 bg-ivory-100 border border-borderCream rounded-2xl text-xs space-y-2 text-black">
             <div className="flex items-start gap-2.5">
               <Sparkles className="w-4 h-4 text-gold-600 flex-shrink-0 mt-0.5" />
               <span>
@@ -61,7 +65,7 @@ export const AgeVerificationBanner: React.FC = () => {
             </div>
           </div>
 
-          <p className="text-xs text-muted">
+          <p className="text-xs text-black font-medium">
             By entering, you confirm you are at least 18 years old and agree to our{' '}
             <Link to="/terms-and-conditions" className="text-burgundy underline hover:text-burgundy-800 font-medium">
               Terms & Conditions
@@ -83,7 +87,7 @@ export const AgeVerificationBanner: React.FC = () => {
           </button>
           <a
             href="https://www.google.com"
-            className="px-5 py-3.5 border border-borderCream hover:bg-ivory-100 text-charcoal rounded-xl font-medium text-xs text-center transition-colors"
+            className="px-5 py-3.5 border border-borderCream hover:bg-ivory-100 text-black rounded-xl font-medium text-xs text-center transition-colors"
           >
             Exit Site
           </a>

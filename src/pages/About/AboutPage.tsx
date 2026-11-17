@@ -13,20 +13,24 @@ export const AboutPage: React.FC = () => {
       {/* Hero / Mission */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
         <div className="lg:col-span-7 space-y-6">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-burgundy-50 border border-burgundy-200 text-burgundy text-xs font-bold uppercase tracking-wider">
-            <Sparkles className="w-3.5 h-3.5 text-gold-600" />
-            <span>The Bangalore Elite Story</span>
+          <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-white border border-gold-400 text-black text-xs font-bold uppercase tracking-wider shadow-sm">
+            <img
+              src="/images/Love Lady Heart Silhouette Logo.png"
+              alt="Love"
+              className="w-5 h-5 object-contain object-center"
+            />
+            <span>The Story of Love</span>
           </div>
 
-          <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-charcoal leading-tight">
+          <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-black leading-tight">
             Elevating Companionship to an Art of Elegance & Intellect
           </h1>
 
-          <p className="text-base sm:text-lg text-muted leading-relaxed font-light">
-            Founded in Bengaluru, <strong className="text-charcoal font-semibold">Bangalore Elite</strong> was conceived to establish a glamorous, transparent, and exclusive companionship directory for accomplished individuals who value cultivated presence without compromise.
+          <p className="text-base sm:text-lg text-black leading-relaxed font-normal">
+            Founded in Bengaluru, <strong className="text-black font-semibold">Love</strong> was conceived to establish a glamorous, transparent companionship directory for accomplished individuals who value cultivated presence without compromise.
           </p>
 
-          <p className="text-base text-muted leading-relaxed font-light">
+          <p className="text-base text-black leading-relaxed font-normal">
             We set out to remove the opacity and misrepresentation common elsewhere, creating a sophisticated adult-only sanctuary where boundaries are strictly respected, honorariums are transparent, and every encounter is enriched by genuine charisma and intellect.
           </p>
 
@@ -40,7 +44,7 @@ export const AboutPage: React.FC = () => {
             </Link>
             <Link
               to="/contact"
-              className="px-8 py-4 bg-white border border-borderCream hover:bg-ivory-100 text-charcoal rounded-full text-xs font-bold uppercase tracking-widest transition-all shadow-sm"
+              className="px-8 py-4 bg-white border border-gold-400 hover:bg-ivory-100 text-black rounded-full text-xs font-bold uppercase tracking-widest transition-all shadow-sm"
             >
               Contact Concierge Desk
             </Link>
@@ -48,17 +52,19 @@ export const AboutPage: React.FC = () => {
         </div>
 
         <div className="lg:col-span-5 relative">
-          <div className="rounded-[2.5rem] overflow-hidden border border-gold-400 shadow-2xl bg-charcoal">
-            <img
-              src={siteImages.about}
-              alt="Bangalore Elite Culture & Dining"
-              className="w-full aspect-[4/5] object-cover"
-            />
-            <div className="p-6 bg-burgundy-950 text-white border-t border-gold-500/30">
-              <span className="text-[10px] uppercase tracking-widest text-gold-400 font-bold block mb-1">
+          <div className="rounded-[2.5rem] overflow-hidden border border-gold-400 shadow-2xl bg-neutral-900 aspect-[4/5] flex flex-col justify-between">
+            <div className="relative w-full flex-1 overflow-hidden flex items-center justify-center">
+              <img
+                src={siteImages.about}
+                alt="Love Culture & Dining"
+                className="w-full h-full object-contain object-center"
+              />
+            </div>
+            <div className="p-5 bg-burgundy text-white border-t border-gold-400/50">
+              <span className="text-[10px] uppercase tracking-widest text-gold-300 font-bold block mb-1">
                 Directory Creed
               </span>
-              <p className="font-serif text-xl font-bold italic">
+              <p className="font-serif text-lg sm:text-xl font-bold italic">
                 "Magnetic presence. Uncompromising dignity."
               </p>
             </div>
@@ -71,7 +77,7 @@ export const AboutPage: React.FC = () => {
         <SectionHeading
           subtitle="Our Foundation"
           title="The Pillars We Honor"
-          description="Every policy, listing, and interaction on Bangalore Elite is guided by four foundational commitments."
+          description="Every policy, listing, and interaction on Love is guided by four foundational commitments."
         />
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -79,8 +85,8 @@ export const AboutPage: React.FC = () => {
             <div className="w-12 h-12 rounded-2xl bg-burgundy-50 border border-burgundy-200 flex items-center justify-center text-burgundy">
               <ShieldCheck className="w-6 h-6" />
             </div>
-            <h3 className="font-serif text-xl font-bold text-charcoal">Strict Platonic Standard</h3>
-            <p className="text-xs sm:text-sm text-muted leading-relaxed font-light">
+            <h3 className="font-serif text-xl font-bold text-black">Strict Platonic Standard</h3>
+            <p className="text-xs sm:text-sm text-black leading-relaxed font-normal">
               We facilitate solely lawful, non-sexual social, dining, and event companionship. Prostitution, commercial sexual exploitation, and solicitation are strictly barred.
             </p>
           </div>
@@ -89,8 +95,8 @@ export const AboutPage: React.FC = () => {
             <div className="w-12 h-12 rounded-2xl bg-burgundy-50 border border-burgundy-200 flex items-center justify-center text-burgundy">
               <Lock className="w-6 h-6" />
             </div>
-            <h3 className="font-serif text-xl font-bold text-charcoal">Discretion & Privacy</h3>
-            <p className="text-xs sm:text-sm text-muted leading-relaxed font-light">
+            <h3 className="font-serif text-xl font-bold text-black">Discretion & Privacy</h3>
+            <p className="text-xs sm:text-sm text-black leading-relaxed font-normal">
               We never broadcast client identities, telephone records, or private data. Personal information is safeguarded with stringent security protocols.
             </p>
           </div>
@@ -99,8 +105,8 @@ export const AboutPage: React.FC = () => {
             <div className="w-12 h-12 rounded-2xl bg-burgundy-50 border border-burgundy-200 flex items-center justify-center text-burgundy">
               <HeartHandshake className="w-6 h-6" />
             </div>
-            <h3 className="font-serif text-xl font-bold text-charcoal">Voluntary Consent</h3>
-            <p className="text-xs sm:text-sm text-muted leading-relaxed font-light">
+            <h3 className="font-serif text-xl font-bold text-black">Voluntary Consent</h3>
+            <p className="text-xs sm:text-sm text-black leading-relaxed font-normal">
               Every companion retains absolute autonomy to accept, decline, or adjust engagement parameters. Coercion is met with permanent exclusion.
             </p>
           </div>
@@ -109,8 +115,8 @@ export const AboutPage: React.FC = () => {
             <div className="w-12 h-12 rounded-2xl bg-burgundy-50 border border-burgundy-200 flex items-center justify-center text-burgundy">
               <Eye className="w-6 h-6" />
             </div>
-            <h3 className="font-serif text-xl font-bold text-charcoal">Honesty in Verification</h3>
-            <p className="text-xs sm:text-sm text-muted leading-relaxed font-light">
+            <h3 className="font-serif text-xl font-bold text-black">Honesty in Verification</h3>
+            <p className="text-xs sm:text-sm text-black leading-relaxed font-normal">
               We never publish deceptive "100% verified" badges unless government ID inspection has been personally administered. Demo profiles are transparently noted.
             </p>
           </div>
@@ -119,11 +125,11 @@ export const AboutPage: React.FC = () => {
 
       {/* Safety & Profile Removal Statement */}
       <div className="p-8 sm:p-10 rounded-3xl bg-burgundy-50 border border-burgundy-200">
-        <h3 className="font-serif text-2xl font-bold text-burgundy-950 mb-3">
+        <h3 className="font-serif text-2xl font-bold text-black mb-3">
           Protection of Companions & Expedited Removal
         </h3>
-        <p className="text-sm text-charcoal leading-relaxed max-w-4xl mb-4 font-light">
-          Bangalore Elite firmly supports the rights and safety of every listed individual. Any companion wishing to remove their profile, update details, or report misconduct can email our direct Safety Desk at <a href="mailto:safety@bangalore-elite.in" className="text-burgundy font-bold underline">safety@bangalore-elite.in</a> for immediate action within 24 hours.
+        <p className="text-sm text-black leading-relaxed max-w-4xl mb-4 font-normal">
+          Love firmly supports the rights and safety of every listed individual. Any companion wishing to remove their profile, update details, or report misconduct can email our direct Safety Desk at <a href="mailto:safety@love.in" className="text-burgundy font-bold underline">safety@love.in</a> for immediate action within 24 hours.
         </p>
         <span className="text-xs font-bold uppercase tracking-wider text-burgundy-800">
           Strict Compliance with Indian IT Intermediary Rules & Protection Acts
