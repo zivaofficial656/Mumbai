@@ -30,7 +30,11 @@ export const SectionHeading: React.FC<SectionHeadingProps> = ({
           <span className="w-5 h-[1px] bg-gold-500"></span>
           <img
             src="/images/Love Lady Heart Silhouette Logo.png"
-            alt="Love"
+            alt="Love decorative emblem"
+            width={1536}
+            height={1024}
+            loading="lazy"
+            decoding="async"
             className="w-3.5 h-3.5 object-contain object-center inline-block"
           />
           <span className={`text-[11px] uppercase tracking-[0.25em] font-bold ${light ? 'text-gold-300' : 'text-burgundy-700'}`}>

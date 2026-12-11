@@ -50,7 +50,11 @@ export const Header: React.FC = () => {
           <Link to="/" className="flex items-center group focus:outline-none" aria-label="Love">
             <img
               src="/images/Love Lady Heart Silhouette Logo.png"
-              alt="Love"
+              alt="Love — Bengaluru Luxury Companionship Directory logo"
+              width={1536}
+              height={1024}
+              loading="eager"
+              decoding="async"
               className="h-10 sm:h-12 w-auto object-contain object-left group-hover:opacity-90 transition-opacity"
             />
           </Link>
@@ -141,7 +145,11 @@ export const Header: React.FC = () => {
           <div className="flex items-center justify-between pb-4 mb-3 border-b border-borderCream">
             <img
               src="/images/Love Lady Heart Silhouette Logo.png"
-              alt="Love"
+              alt="Love — Bengaluru Luxury Companionship Directory logo"
+              width={1536}
+              height={1024}
+              loading="lazy"
+              decoding="async"
               className="h-9 w-auto object-contain object-left"
             />
             <span className="text-[10px] uppercase tracking-widest text-burgundy font-bold px-2.5 py-1 rounded-full bg-burgundy-50 border border-burgundy-200">

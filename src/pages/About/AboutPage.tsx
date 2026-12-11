@@ -16,7 +16,11 @@ export const AboutPage: React.FC = () => {
           <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-white border border-gold-400 text-black text-xs font-bold uppercase tracking-wider shadow-sm">
             <img
               src="/images/Love Lady Heart Silhouette Logo.png"
-              alt="Love"
+              alt="Love Bengaluru Companionship Directory emblem"
+              width={1536}
+              height={1024}
+              loading="eager"
+              decoding="async"
               className="w-5 h-5 object-contain object-center"
             />
             <span>The Story of Love</span>
@@ -56,7 +60,11 @@ export const AboutPage: React.FC = () => {
             <div className="relative w-full flex-1 overflow-hidden flex items-center justify-center">
               <img
                 src={siteImages.about}
-                alt="Love Culture & Dining"
+                alt="Love Bengaluru boutique lounge lifestyle and cultural dining companionship"
+                width={736}
+                height={920}
+                loading="eager"
+                decoding="async"
                 className="w-full h-full object-contain object-center"
               />
             </div>

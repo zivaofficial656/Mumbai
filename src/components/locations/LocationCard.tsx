@@ -18,8 +18,11 @@ export const LocationCard: React.FC<LocationCardProps> = ({ location, className 
       <div className="relative aspect-[16/11] overflow-hidden bg-neutral-900 flex items-center justify-center">
         <img
           src={location.image}
-          alt={`Bangalore companionship in ${location.name}`}
+          alt={`${location.name}, Bengaluru companionship enclave — ${location.tagline}`}
+          width={800}
+          height={550}
           loading="lazy"
+          decoding="async"
           className="w-full h-full object-contain object-center transition-transform duration-500 group-hover:scale-102"
         />
 

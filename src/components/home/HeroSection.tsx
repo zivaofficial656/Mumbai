@@ -19,7 +19,10 @@ export const HeroSection: React.FC = () => {
             <div className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white border border-gold-400 text-black text-xs font-semibold tracking-wider uppercase shadow-sm">
               <img
                 src="/images/Love Lady Heart Silhouette Logo.png"
-                alt="Love"
+                alt="Love Bengaluru Companionship Directory emblem"
+                width={1536}
+                height={1024}
+                decoding="async"
                 className="w-5 h-5 object-contain object-center"
               />
               <span className="font-bold">Bangalore’s Premier 18+ Adult Directory</span>
@@ -78,7 +81,11 @@ export const HeroSection: React.FC = () => {
               <div className="relative rounded-[2.2rem] overflow-hidden shadow-2xl bg-neutral-900 border border-borderCream aspect-[4/5] flex items-center justify-center">
                 <img
                   src={siteImages.hero}
-                  alt="Love Editorial Companionship"
+                  alt="Aanya Sharma, Bengaluru editorial companion in royal blue polka-dot attire for fine dining and cultural evenings"
+                  width={899}
+                  height={1599}
+                  loading="eager"
+                  decoding="async"
                   className="w-full h-full object-contain object-center"
                 />
 
@@ -86,7 +93,10 @@ export const HeroSection: React.FC = () => {
                 <div className="absolute top-4 right-4 px-3.5 py-1.5 rounded-full bg-black/85 backdrop-blur-md border border-gold-400 text-xs font-semibold text-gold-300 flex items-center gap-2 shadow-md">
                   <img
                     src="/images/Love Lady Heart Silhouette Logo.png"
-                    alt="Love"
+                    alt="Love VIP Members Directory badge"
+                    width={1536}
+                    height={1024}
+                    decoding="async"
                     className="w-4 h-4 object-contain object-center"
                   />
                   <span>VIP Members Directory</span>

@@ -31,7 +31,11 @@ export const AgeVerificationBanner: React.FC = () => {
           <div className="w-14 h-14 rounded-full bg-white border border-gold-400 p-1 flex items-center justify-center flex-shrink-0 shadow-md overflow-hidden">
             <img
               src="/images/Love Lady Heart Silhouette Logo.png"
-              alt="Love"
+              alt="Love 18+ Adult Directory emblem"
+              width={1536}
+              height={1024}
+              loading="eager"
+              decoding="async"
               className="w-full h-full object-contain object-center"
             />
           </div>

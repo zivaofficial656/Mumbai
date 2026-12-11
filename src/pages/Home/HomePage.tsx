@@ -142,7 +142,11 @@ export const HomePage: React.FC = () => {
                 <div className="w-full h-full rounded-full bg-white flex flex-col items-center justify-center text-center p-3 border border-gold-300 shadow-xl overflow-hidden">
                   <img
                     src="/images/Love Lady Heart Silhouette Logo.png"
-                    alt="Love"
+                    alt="Love Bengaluru Companionship Directory seal"
+                    width={1536}
+                    height={1024}
+                    loading="lazy"
+                    decoding="async"
                     className="w-20 h-20 object-contain object-center"
                   />
                   <span className="text-[9px] uppercase tracking-wider text-black font-bold mt-1">Love</span>
@@ -222,7 +226,10 @@ export const HomePage: React.FC = () => {
               <img
                 src={img.path}
                 alt={img.alt}
+                width={600}
+                height={800}
                 loading="lazy"
+                decoding="async"
                 className="w-full h-full object-contain object-center transition-transform duration-500 group-hover:scale-105"
               />
               <div className="absolute inset-x-0 bottom-0 p-2 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity">

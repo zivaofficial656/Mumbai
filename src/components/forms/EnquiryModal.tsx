@@ -93,7 +93,11 @@ export const EnquiryModal: React.FC<EnquiryModalProps> = ({
             <div className="w-16 h-16 rounded-full bg-white border border-gold-400 p-1 flex items-center justify-center mx-auto mb-4 shadow-md overflow-hidden">
               <img
                 src="/images/Love Lady Heart Silhouette Logo.png"
-                alt="Love"
+                alt="Love Concierge enquiry confirmation emblem"
+                width={1536}
+                height={1024}
+                loading="lazy"
+                decoding="async"
                 className="w-full h-full object-contain object-center"
               />
             </div>
@@ -126,7 +130,11 @@ export const EnquiryModal: React.FC<EnquiryModalProps> = ({
               <div className="w-12 h-12 rounded-full bg-white border border-gold-400 p-0.5 flex items-center justify-center flex-shrink-0 shadow-sm overflow-hidden mt-0.5">
                 <img
                   src="/images/Love Lady Heart Silhouette Logo.png"
-                  alt="Love"
+                  alt="Love Concierge emblem"
+                  width={1536}
+                  height={1024}
+                  loading="lazy"
+                  decoding="async"
                   className="w-full h-full object-contain object-center"
                 />
               </div>

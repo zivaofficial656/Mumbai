@@ -13,7 +13,11 @@ export const Footer: React.FC = () => {
             <Link to="/" className="inline-block group focus:outline-none" aria-label="Love">
               <img
                 src="/images/Love Lady Heart Silhouette Logo.png"
-                alt="Love"
+                alt="Love — Bengaluru Luxury Companionship Directory logo"
+                width={1536}
+                height={1024}
+                loading="lazy"
+                decoding="async"
                 className="h-12 sm:h-14 w-auto object-contain object-left group-hover:opacity-90 transition-opacity"
               />
             </Link>

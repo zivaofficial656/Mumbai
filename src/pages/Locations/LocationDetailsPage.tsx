@@ -78,7 +78,11 @@ export const LocationDetailsPage: React.FC = () => {
         <div className="lg:col-span-5 relative rounded-3xl overflow-hidden aspect-[16/11] bg-neutral-900 border border-borderCream shadow-md flex items-center justify-center">
           <img
             src={location.image}
-            alt={location.name}
+            alt={`${location.name}, Bengaluru companionship enclave — ${location.tagline}`}
+            width={800}
+            height={550}
+            loading="eager"
+            decoding="async"
             className="w-full h-full object-contain object-center"
           />
         </div>

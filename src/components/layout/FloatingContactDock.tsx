@@ -45,7 +45,11 @@ export const FloatingContactDock: React.FC = () => {
           >
             <img
               src="/images/Love Lady Heart Silhouette Logo.png"
-              alt="Love"
+              alt="Love Concierge Online Enquiry logo"
+              width={1536}
+              height={1024}
+              loading="lazy"
+              decoding="async"
               className="w-full h-full object-contain object-center"
             />
           </button>

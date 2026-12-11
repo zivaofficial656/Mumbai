@@ -19,8 +19,11 @@ export const ProfileCard: React.FC<ProfileCardProps> = ({ companion, className =
       <div className="relative aspect-[4/5] overflow-hidden bg-neutral-900 flex items-center justify-center">
         <img
           src={companion.image}
-          alt={`Editorial portrait of ${companion.name}`}
+          alt={`${companion.name} — ${companion.tagline} in ${companion.location}, Bengaluru`}
+          width={800}
+          height={1000}
           loading="lazy"
+          decoding="async"
           className="w-full h-full object-contain object-center transition-transform duration-500 group-hover:scale-102"
         />
 
@@ -40,7 +43,11 @@ export const ProfileCard: React.FC<ProfileCardProps> = ({ companion, className =
             <span className="px-2 py-0.5 rounded-full bg-burgundy/95 backdrop-blur-md border border-gold-400/70 text-gold-300 font-bold tracking-wider uppercase text-[9px] flex items-center gap-1">
               <img
                 src="/images/Love Lady Heart Silhouette Logo.png"
-                alt="Love"
+                alt="Love demo profile emblem"
+                width={1536}
+                height={1024}
+                loading="lazy"
+                decoding="async"
                 className="w-3 h-3 object-contain object-center"
               />
               <span>Fictional Demo</span>

@@ -47,7 +47,11 @@ export const GuideDetailsPage: React.FC = () => {
         <div className="relative h-72 sm:h-96 rounded-2xl overflow-hidden bg-neutral-900 border border-borderCream flex items-center justify-center">
           <img
             src={guide.image}
-            alt={guide.title}
+            alt={`${guide.title} — ${guide.category} guide for Bengaluru`}
+            width={800}
+            height={600}
+            loading="eager"
+            decoding="async"
             className="w-full h-full object-contain object-center"
           />
           <span className="absolute bottom-4 left-4 px-3 py-1 rounded-full bg-burgundy/95 backdrop-blur-md border border-gold-400/60 text-xs font-bold text-gold-300 uppercase tracking-wider shadow-sm">

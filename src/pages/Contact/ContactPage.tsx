@@ -26,7 +26,11 @@ export const ContactPage: React.FC = () => {
               <div className="w-10 h-10 rounded-full bg-white border border-gold-400 p-0.5 flex items-center justify-center shadow-sm overflow-hidden flex-shrink-0">
                 <img
                   src="/images/Love Lady Heart Silhouette Logo.png"
-                  alt="Love"
+                  alt="Love Concierge Desk emblem"
+                  width={1536}
+                  height={1024}
+                  loading="lazy"
+                  decoding="async"
                   className="w-full h-full object-contain object-center"
                 />
               </div>

@@ -82,7 +82,11 @@ export const ProfileDetailsPage: React.FC = () => {
           <div className="relative rounded-3xl overflow-hidden bg-neutral-900 border border-gold-400 shadow-2xl aspect-[4/5] flex items-center justify-center">
             <img
               src={galleryImages[activeImageIndex] || companion.image}
-              alt={companion.name}
+              alt={`${companion.name} — ${companion.tagline} (${companion.location}, Bengaluru)`}
+              width={800}
+              height={1000}
+              loading="eager"
+              decoding="async"
               className="w-full h-full object-contain object-center transition-all duration-300"
             />
 
@@ -122,7 +126,11 @@ export const ProfileDetailsPage: React.FC = () => {
                 >
                   <img
                     src={img}
-                    alt={`${companion.name} thumbnail ${idx + 1}`}
+                    alt={`${companion.name} portfolio portrait ${idx + 1} in ${companion.location}, Bengaluru`}
+                    width={300}
+                    height={300}
+                    loading="lazy"
+                    decoding="async"
                     className="w-full h-full object-contain object-center"
                   />
                 </button>
@@ -160,7 +168,11 @@ export const ProfileDetailsPage: React.FC = () => {
             <div className="flex items-center gap-2 text-xs font-bold text-burgundy uppercase tracking-wider">
               <img
                 src="/images/Love Lady Heart Silhouette Logo.png"
-                alt="Love"
+                alt="Love directory verification emblem"
+                width={1536}
+                height={1024}
+                loading="lazy"
+                decoding="async"
                 className="w-5 h-5 object-contain object-center"
               />
               <span>Directory Status: {companion.verificationStatus}</span>

@@ -189,7 +189,10 @@ export const GalleryPage: React.FC = () => {
                 <img
                   src={img.path}
                   alt={img.alt}
+                  width={800}
+                  height={1000}
                   loading="lazy"
+                  decoding="async"
                   onLoad={() => setImagesLoaded((prev) => ({ ...prev, [img.id]: true }))}
                   className="w-full h-full object-contain object-center transition-transform duration-500 group-hover:scale-102"
                 />
@@ -300,6 +303,8 @@ export const GalleryPage: React.FC = () => {
               <img
                 src={activeImage.path}
                 alt={activeImage.alt}
+                loading="eager"
+                decoding="async"
                 className="max-h-[75vh] max-w-[90vw] object-contain object-center rounded-2xl shadow-2xl"
               />
             </div>
