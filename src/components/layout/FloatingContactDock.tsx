@@ -1,10 +1,10 @@
 import React, { useState } from 'react';
-import { Phone, MessageCircle, Sparkles, X, Shield } from 'lucide-react';
+import { Phone, MessageCircle } from 'lucide-react';
 import { EnquiryModal } from '../forms/EnquiryModal';
+import { TELEGRAM_URL, TelegramIcon } from '../common/SocialIcons';
 
 export const FloatingContactDock: React.FC = () => {
   const [isModalOpen, setIsModalOpen] = useState(false);
-  const [isExpanded, setIsExpanded] = useState(false);
 
   // Direct WhatsApp concierge link with prefilled enquiry text
   const whatsappUrl = `https://wa.me/919876543210?text=${encodeURIComponent(
@@ -14,25 +14,41 @@ export const FloatingContactDock: React.FC = () => {
   return (
     <>
       {/* Floating Bottom Bar for Mobile & Desktop */}
-      <div className="fixed bottom-4 left-4 right-4 z-40 max-w-lg mx-auto sm:right-6 sm:left-auto sm:mx-0 animate-fade-in">
+      <div className="fixed bottom-4 left-4 right-4 z-40 max-w-xl mx-auto sm:right-6 sm:left-auto sm:mx-0 animate-fade-in">
         <div className="bg-charcoal/95 backdrop-blur-md border border-gold-400/80 rounded-full p-2 shadow-2xl flex items-center justify-between gap-2">
           {/* Direct WhatsApp Concierge Button */}
           <a
             href={whatsappUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="flex-1 py-2.5 px-3.5 rounded-full bg-[#25D366] hover:bg-[#20ba59] text-white text-xs font-bold uppercase tracking-wider transition-all shadow-md flex items-center justify-center gap-1.5 group"
+            className="flex-1 py-2.5 px-2.5 sm:px-3.5 rounded-full bg-[#25D366] hover:bg-[#20ba59] text-white text-[11px] sm:text-xs font-bold uppercase tracking-wider transition-all shadow-md flex items-center justify-center gap-1.5 group min-w-0"
           >
-            <MessageCircle className="w-4 h-4 fill-white" />
-            <span className="truncate">WhatsApp VIP</span>
+            <MessageCircle className="w-4 h-4 fill-white flex-shrink-0" />
+            <span className="truncate">
+              <span className="sm:hidden">WhatsApp</span>
+              <span className="hidden sm:inline">WhatsApp VIP</span>
+            </span>
+          </a>
+
+          {/* Direct Telegram Concierge Button */}
+          <a
+            href={TELEGRAM_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex-1 py-2.5 px-2.5 sm:px-3.5 rounded-full bg-[#0088cc] hover:bg-[#0077b5] text-white text-[11px] sm:text-xs font-bold uppercase tracking-wider transition-all shadow-md flex items-center justify-center gap-1.5 min-w-0"
+            title="Message on Telegram (@Nitiya_online)"
+            aria-label="Message on Telegram (@Nitiya_online)"
+          >
+            <TelegramIcon className="w-4 h-4 flex-shrink-0" />
+            <span className="truncate">Telegram</span>
           </a>
 
           {/* Direct Phone Call Concierge */}
           <a
             href="tel:+919876543210"
-            className="flex-1 py-2.5 px-3.5 rounded-full bg-burgundy hover:bg-burgundy-900 border border-gold-400 text-white text-xs font-bold uppercase tracking-wider transition-all shadow-md flex items-center justify-center gap-1.5"
+            className="flex-1 py-2.5 px-2.5 sm:px-3.5 rounded-full bg-burgundy hover:bg-burgundy-900 border border-gold-400 text-white text-[11px] sm:text-xs font-bold uppercase tracking-wider transition-all shadow-md flex items-center justify-center gap-1.5 min-w-0"
           >
-            <Phone className="w-4 h-4 text-gold-300" />
+            <Phone className="w-4 h-4 text-gold-300 flex-shrink-0" />
             <span className="truncate">Call Desk</span>
           </a>
 
