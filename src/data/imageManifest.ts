@@ -17,102 +17,102 @@ export interface ManifestImage {
 
 export const IMAGE_MANIFEST: ManifestImage[] = [
   {
-    "id": "img-1-bengaluru-companion-boutique-lounge-casual",
-    "filename": "bengaluru-companion-boutique-lounge-casual.webp",
-    "path": "/images/bengaluru-companion-boutique-lounge-casual.webp",
-    "title": "Boutique Lounge & Cafe Portrait",
-    "alt": "Bengaluru companion in grey denim corset top and wide-leg jeans inside a warm luxury boutique lounge",
-    "category": "lifestyle",
+    "id": "img-1-kolkata-fun-club-indian-escort-in-kolkata-9360886-original",
+    "filename": "kolkata-fun-club-indian-escort-in-kolkata-9360886_original.jpg",
+    "path": "/images/kolkata-fun-club-indian-escort-in-kolkata-9360886_original.jpg",
+    "title": "High-Society Evening Portrait",
+    "alt": "High-Society Evening Portrait - High society companionship portfolio in Mumbai",
+    "category": "portraits",
     "order": 1
   },
   {
-    "id": "img-2-bengaluru-companion-contemporary-street-style",
-    "filename": "bengaluru-companion-contemporary-street-style.webp",
-    "path": "/images/bengaluru-companion-contemporary-street-style.webp",
-    "title": "Contemporary Street-Style Editorial",
-    "alt": "Curly-haired Bengaluru companion in patterned caramel zip top posing against a textured heritage stone wall",
-    "category": "editorial",
+    "id": "img-2-love-lady-heart-silhouette-logo",
+    "filename": "Love Lady Heart Silhouette Logo.png",
+    "path": "/images/Love Lady Heart Silhouette Logo.png",
+    "title": "Love Signature Logo",
+    "alt": "Love Signature Logo - High society companionship portfolio in Mumbai",
+    "category": "branding",
     "order": 2
   },
   {
-    "id": "img-3-bengaluru-companion-evening-lounge-portrait",
-    "filename": "bengaluru-companion-evening-lounge-portrait.webp",
-    "path": "/images/bengaluru-companion-evening-lounge-portrait.webp",
-    "title": "Indiranagar Evening Lounge Portrait",
-    "alt": "Bengaluru evening lounge companion in royal blue polka-dot dress for refined cocktail and dinner conversation",
-    "category": "editorial",
+    "id": "img-3-mumbai-companion-bandra-cafe-portrait",
+    "filename": "mumbai-companion-bandra-cafe-portrait.webp",
+    "path": "/images/mumbai-companion-bandra-cafe-portrait.webp",
+    "title": "Bandra Artisan Cafe Look",
+    "alt": "Mumbai social companion smiling in a warm-lit Bandra boutique cafe setting",
+    "category": "lifestyle",
     "order": 3
   },
   {
-    "id": "img-4-bengaluru-companion-heritage-terrace-lifestyle",
-    "filename": "bengaluru-companion-heritage-terrace-lifestyle.webp",
-    "path": "/images/bengaluru-companion-heritage-terrace-lifestyle.webp",
-    "title": "Heritage Terrace Lifestyle Capture",
-    "alt": "Bengaluru cultural companion in traditional pink embroidered kurti leaning along a terrace railing",
+    "id": "img-4-mumbai-companion-boutique-lounge-casual",
+    "filename": "mumbai-companion-boutique-lounge-casual.webp",
+    "path": "/images/mumbai-companion-boutique-lounge-casual.webp",
+    "title": "Boutique Lounge & Cafe Portrait",
+    "alt": "Mumbai companion in grey denim corset top and wide-leg jeans inside a warm luxury boutique lounge",
     "category": "lifestyle",
     "order": 4
   },
   {
-    "id": "img-5-bengaluru-companion-indiranagar-cafe-portrait",
-    "filename": "bengaluru-companion-indiranagar-cafe-portrait.webp",
-    "path": "/images/bengaluru-companion-indiranagar-cafe-portrait.webp",
-    "title": "Indiranagar Artisan Cafe Look",
-    "alt": "Bengaluru social companion smiling in a warm-lit Indiranagar boutique cafe setting",
-    "category": "lifestyle",
+    "id": "img-5-mumbai-companion-contemporary-street-style",
+    "filename": "mumbai-companion-contemporary-street-style.webp",
+    "path": "/images/mumbai-companion-contemporary-street-style.webp",
+    "title": "Contemporary Street-Style Editorial",
+    "alt": "Curly-haired Mumbai companion in patterned caramel zip top posing against a textured heritage stone wall",
+    "category": "editorial",
     "order": 5
   },
   {
-    "id": "img-6-bengaluru-companion-jayanagar-ethnic-portrait",
-    "filename": "bengaluru-companion-jayanagar-ethnic-portrait.webp",
-    "path": "/images/bengaluru-companion-jayanagar-ethnic-portrait.webp",
-    "title": "Jayanagar Cultural Ethnic Portrait",
-    "alt": "Warm portrait of a Bengaluru companion in pink embroidered ethnic wear suited for Jayanagar cultural outings",
-    "category": "portraits",
+    "id": "img-6-mumbai-companion-evening-lounge-portrait",
+    "filename": "mumbai-companion-evening-lounge-portrait.webp",
+    "path": "/images/mumbai-companion-evening-lounge-portrait.webp",
+    "title": "Bandra Evening Lounge Portrait",
+    "alt": "Mumbai evening lounge companion in royal blue polka-dot dress for refined cocktail and dinner conversation",
+    "category": "editorial",
     "order": 6
   },
   {
-    "id": "img-7-bengaluru-companion-pink-kurti-balcony-portrait",
-    "filename": "bengaluru-companion-pink-kurti-balcony-portrait.webp",
-    "path": "/images/bengaluru-companion-pink-kurti-balcony-portrait.webp",
-    "title": "Pink Embroidered Kurti Balcony Portrait",
-    "alt": "Smiling Bengaluru companion in a pink embroidered kurti on a sunlit terrace balcony",
-    "category": "portraits",
+    "id": "img-7-mumbai-companion-heritage-terrace-lifestyle",
+    "filename": "mumbai-companion-heritage-terrace-lifestyle.webp",
+    "path": "/images/mumbai-companion-heritage-terrace-lifestyle.webp",
+    "title": "Heritage Terrace Lifestyle Capture",
+    "alt": "Mumbai cultural companion in traditional pink embroidered kurti leaning along a terrace railing",
+    "category": "lifestyle",
     "order": 7
   },
   {
-    "id": "img-8-bengaluru-companion-royal-blue-polka-dot-portrait",
-    "filename": "bengaluru-companion-royal-blue-polka-dot-portrait.webp",
-    "path": "/images/bengaluru-companion-royal-blue-polka-dot-portrait.webp",
-    "title": "Royal Blue Polka-Dot Evening Portrait",
-    "alt": "Bengaluru companion portrait in royal blue polka-dot attire with delicate gold pendant for fine dining and evening introductions",
+    "id": "img-8-mumbai-companion-pink-kurti-balcony-portrait",
+    "filename": "mumbai-companion-pink-kurti-balcony-portrait.webp",
+    "path": "/images/mumbai-companion-pink-kurti-balcony-portrait.webp",
+    "title": "Pink Embroidered Kurti Balcony Portrait",
+    "alt": "Smiling Mumbai companion in a pink embroidered kurti on a sunlit terrace balcony",
     "category": "portraits",
     "order": 8
   },
   {
-    "id": "img-9-bengaluru-companion-white-evening-gown-gala",
-    "filename": "bengaluru-companion-white-evening-gown-gala.webp",
-    "path": "/images/bengaluru-companion-white-evening-gown-gala.webp",
-    "title": "White Evening Gown Gala Portrait",
-    "alt": "Curly-haired Bengaluru gala companion in a fitted white evening gown inside a marble luxury foyer",
-    "category": "editorial",
+    "id": "img-9-mumbai-companion-royal-blue-polka-dot-portrait",
+    "filename": "mumbai-companion-royal-blue-polka-dot-portrait.webp",
+    "path": "/images/mumbai-companion-royal-blue-polka-dot-portrait.webp",
+    "title": "Royal Blue Polka-Dot Evening Portrait",
+    "alt": "Mumbai companion portrait in royal blue polka-dot attire with delicate gold pendant for fine dining and evening introductions",
+    "category": "portraits",
     "order": 9
   },
   {
-    "id": "img-10-kolkata-fun-club-indian-escort-in-kolkata-9360886-original",
-    "filename": "kolkata-fun-club-indian-escort-in-kolkata-9360886_original.jpg",
-    "path": "/images/kolkata-fun-club-indian-escort-in-kolkata-9360886_original.jpg",
-    "title": "High-Society Evening Portrait",
-    "alt": "High-Society Evening Portrait - High society companionship portfolio in Bengaluru",
+    "id": "img-10-mumbai-companion-thane-ethnic-portrait",
+    "filename": "mumbai-companion-thane-ethnic-portrait.webp",
+    "path": "/images/mumbai-companion-thane-ethnic-portrait.webp",
+    "title": "Thane Cultural Ethnic Portrait",
+    "alt": "Warm portrait of a Mumbai companion in pink embroidered ethnic wear suited for Thane cultural outings",
     "category": "portraits",
     "order": 10
   },
   {
-    "id": "img-11-love-lady-heart-silhouette-logo",
-    "filename": "Love Lady Heart Silhouette Logo.png",
-    "path": "/images/Love Lady Heart Silhouette Logo.png",
-    "title": "Love Signature Logo",
-    "alt": "Love Signature Logo - High society companionship portfolio in Bengaluru",
-    "category": "branding",
+    "id": "img-11-mumbai-companion-white-evening-gown-gala",
+    "filename": "mumbai-companion-white-evening-gown-gala.webp",
+    "path": "/images/mumbai-companion-white-evening-gown-gala.webp",
+    "title": "White Evening Gown Gala Portrait",
+    "alt": "Curly-haired Mumbai gala companion in a fitted white evening gown inside a marble luxury foyer",
+    "category": "editorial",
     "order": 11
   },
   {
@@ -120,7 +120,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "ravina-escort-in-kolkata-12363844_original.jpg",
     "path": "/images/ravina-escort-in-kolkata-12363844_original.jpg",
     "title": "Luxury Companion Portrait - Ravina",
-    "alt": "Luxury Companion Portrait - Ravina - High society companionship portfolio in Bengaluru",
+    "alt": "Luxury Companion Portrait - Ravina - High society companionship portfolio in Mumbai",
     "category": "portraits",
     "order": 12
   },
@@ -129,7 +129,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "s1.webp",
     "path": "/images/s1.webp",
     "title": "Editorial Portrait No. 1",
-    "alt": "Editorial Portrait No. 1 - High society companionship portfolio in Bengaluru",
+    "alt": "Editorial Portrait No. 1 - High society companionship portfolio in Mumbai",
     "category": "portraits",
     "order": 13
   },
@@ -138,7 +138,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "s2.jpg",
     "path": "/images/s2.jpg",
     "title": "Editorial Portrait No. 2",
-    "alt": "Editorial Portrait No. 2 - High society companionship portfolio in Bengaluru",
+    "alt": "Editorial Portrait No. 2 - High society companionship portfolio in Mumbai",
     "category": "lifestyle",
     "order": 14
   },
@@ -147,7 +147,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "s3.jpg",
     "path": "/images/s3.jpg",
     "title": "Editorial Portrait No. 3",
-    "alt": "Editorial Portrait No. 3 - High society companionship portfolio in Bengaluru",
+    "alt": "Editorial Portrait No. 3 - High society companionship portfolio in Mumbai",
     "category": "editorial",
     "order": 15
   },
@@ -156,7 +156,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "s4.jpg",
     "path": "/images/s4.jpg",
     "title": "Editorial Portrait No. 4",
-    "alt": "Editorial Portrait No. 4 - High society companionship portfolio in Bengaluru",
+    "alt": "Editorial Portrait No. 4 - High society companionship portfolio in Mumbai",
     "category": "portraits",
     "order": 16
   },
@@ -165,7 +165,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "s5.jpg",
     "path": "/images/s5.jpg",
     "title": "Editorial Portrait No. 5",
-    "alt": "Editorial Portrait No. 5 - High society companionship portfolio in Bengaluru",
+    "alt": "Editorial Portrait No. 5 - High society companionship portfolio in Mumbai",
     "category": "lifestyle",
     "order": 17
   },
@@ -174,7 +174,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "s6.jpg",
     "path": "/images/s6.jpg",
     "title": "Editorial Portrait No. 6",
-    "alt": "Editorial Portrait No. 6 - High society companionship portfolio in Bengaluru",
+    "alt": "Editorial Portrait No. 6 - High society companionship portfolio in Mumbai",
     "category": "editorial",
     "order": 18
   },
@@ -183,7 +183,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "s7.jpg",
     "path": "/images/s7.jpg",
     "title": "Editorial Portrait No. 7",
-    "alt": "Editorial Portrait No. 7 - High society companionship portfolio in Bengaluru",
+    "alt": "Editorial Portrait No. 7 - High society companionship portfolio in Mumbai",
     "category": "portraits",
     "order": 19
   },
@@ -192,7 +192,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "s8.jpg",
     "path": "/images/s8.jpg",
     "title": "Editorial Portrait No. 8",
-    "alt": "Editorial Portrait No. 8 - High society companionship portfolio in Bengaluru",
+    "alt": "Editorial Portrait No. 8 - High society companionship portfolio in Mumbai",
     "category": "lifestyle",
     "order": 20
   },
@@ -201,7 +201,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "s9.jpg",
     "path": "/images/s9.jpg",
     "title": "Editorial Portrait No. 9",
-    "alt": "Editorial Portrait No. 9 - High society companionship portfolio in Bengaluru",
+    "alt": "Editorial Portrait No. 9 - High society companionship portfolio in Mumbai",
     "category": "editorial",
     "order": 21
   },
@@ -210,7 +210,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "s10.jpg",
     "path": "/images/s10.jpg",
     "title": "Editorial Portrait No. 10",
-    "alt": "Editorial Portrait No. 10 - High society companionship portfolio in Bengaluru",
+    "alt": "Editorial Portrait No. 10 - High society companionship portfolio in Mumbai",
     "category": "portraits",
     "order": 22
   },
@@ -219,7 +219,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "s12.jpg",
     "path": "/images/s12.jpg",
     "title": "Editorial Portrait No. 12",
-    "alt": "Editorial Portrait No. 12 - High society companionship portfolio in Bengaluru",
+    "alt": "Editorial Portrait No. 12 - High society companionship portfolio in Mumbai",
     "category": "editorial",
     "order": 23
   },
@@ -228,7 +228,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "s13.jpg",
     "path": "/images/s13.jpg",
     "title": "Editorial Portrait No. 13",
-    "alt": "Editorial Portrait No. 13 - High society companionship portfolio in Bengaluru",
+    "alt": "Editorial Portrait No. 13 - High society companionship portfolio in Mumbai",
     "category": "portraits",
     "order": 24
   },
@@ -237,7 +237,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "s14.jpg",
     "path": "/images/s14.jpg",
     "title": "Editorial Portrait No. 14",
-    "alt": "Editorial Portrait No. 14 - High society companionship portfolio in Bengaluru",
+    "alt": "Editorial Portrait No. 14 - High society companionship portfolio in Mumbai",
     "category": "lifestyle",
     "order": 25
   },
@@ -246,7 +246,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "s15.jpg",
     "path": "/images/s15.jpg",
     "title": "Editorial Portrait No. 15",
-    "alt": "Editorial Portrait No. 15 - High society companionship portfolio in Bengaluru",
+    "alt": "Editorial Portrait No. 15 - High society companionship portfolio in Mumbai",
     "category": "editorial",
     "order": 26
   },
@@ -255,7 +255,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "s16.jpg",
     "path": "/images/s16.jpg",
     "title": "Editorial Portrait No. 16",
-    "alt": "Editorial Portrait No. 16 - High society companionship portfolio in Bengaluru",
+    "alt": "Editorial Portrait No. 16 - High society companionship portfolio in Mumbai",
     "category": "portraits",
     "order": 27
   },
@@ -264,7 +264,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "s17.jpg",
     "path": "/images/s17.jpg",
     "title": "Editorial Portrait No. 17",
-    "alt": "Editorial Portrait No. 17 - High society companionship portfolio in Bengaluru",
+    "alt": "Editorial Portrait No. 17 - High society companionship portfolio in Mumbai",
     "category": "lifestyle",
     "order": 28
   },
@@ -273,7 +273,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "s18.jpg",
     "path": "/images/s18.jpg",
     "title": "Editorial Portrait No. 18",
-    "alt": "Editorial Portrait No. 18 - High society companionship portfolio in Bengaluru",
+    "alt": "Editorial Portrait No. 18 - High society companionship portfolio in Mumbai",
     "category": "editorial",
     "order": 29
   },
@@ -282,7 +282,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "s19.jpg",
     "path": "/images/s19.jpg",
     "title": "Editorial Portrait No. 19",
-    "alt": "Editorial Portrait No. 19 - High society companionship portfolio in Bengaluru",
+    "alt": "Editorial Portrait No. 19 - High society companionship portfolio in Mumbai",
     "category": "portraits",
     "order": 30
   },
@@ -291,7 +291,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "s20.jpg",
     "path": "/images/s20.jpg",
     "title": "Editorial Portrait No. 20",
-    "alt": "Editorial Portrait No. 20 - High society companionship portfolio in Bengaluru",
+    "alt": "Editorial Portrait No. 20 - High society companionship portfolio in Mumbai",
     "category": "lifestyle",
     "order": 31
   },
@@ -300,7 +300,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "s21.jpg",
     "path": "/images/s21.jpg",
     "title": "Editorial Portrait No. 21",
-    "alt": "Editorial Portrait No. 21 - High society companionship portfolio in Bengaluru",
+    "alt": "Editorial Portrait No. 21 - High society companionship portfolio in Mumbai",
     "category": "editorial",
     "order": 32
   },
@@ -309,7 +309,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "s22.jpg",
     "path": "/images/s22.jpg",
     "title": "Editorial Portrait No. 22",
-    "alt": "Editorial Portrait No. 22 - High society companionship portfolio in Bengaluru",
+    "alt": "Editorial Portrait No. 22 - High society companionship portfolio in Mumbai",
     "category": "portraits",
     "order": 33
   },
@@ -318,7 +318,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "s23.jpg",
     "path": "/images/s23.jpg",
     "title": "Editorial Portrait No. 23",
-    "alt": "Editorial Portrait No. 23 - High society companionship portfolio in Bengaluru",
+    "alt": "Editorial Portrait No. 23 - High society companionship portfolio in Mumbai",
     "category": "lifestyle",
     "order": 34
   },
@@ -327,7 +327,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "s24.jpg",
     "path": "/images/s24.jpg",
     "title": "Editorial Portrait No. 24",
-    "alt": "Editorial Portrait No. 24 - High society companionship portfolio in Bengaluru",
+    "alt": "Editorial Portrait No. 24 - High society companionship portfolio in Mumbai",
     "category": "editorial",
     "order": 35
   },
@@ -336,7 +336,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "s25.jpg",
     "path": "/images/s25.jpg",
     "title": "Editorial Portrait No. 25",
-    "alt": "Editorial Portrait No. 25 - High society companionship portfolio in Bengaluru",
+    "alt": "Editorial Portrait No. 25 - High society companionship portfolio in Mumbai",
     "category": "portraits",
     "order": 36
   },
@@ -345,7 +345,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "s26.jpg",
     "path": "/images/s26.jpg",
     "title": "Editorial Portrait No. 26",
-    "alt": "Editorial Portrait No. 26 - High society companionship portfolio in Bengaluru",
+    "alt": "Editorial Portrait No. 26 - High society companionship portfolio in Mumbai",
     "category": "lifestyle",
     "order": 37
   },
@@ -354,7 +354,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "s27.jpg",
     "path": "/images/s27.jpg",
     "title": "Editorial Portrait No. 27",
-    "alt": "Editorial Portrait No. 27 - High society companionship portfolio in Bengaluru",
+    "alt": "Editorial Portrait No. 27 - High society companionship portfolio in Mumbai",
     "category": "editorial",
     "order": 38
   },
@@ -363,7 +363,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "s28.jpg",
     "path": "/images/s28.jpg",
     "title": "Editorial Portrait No. 28",
-    "alt": "Editorial Portrait No. 28 - High society companionship portfolio in Bengaluru",
+    "alt": "Editorial Portrait No. 28 - High society companionship portfolio in Mumbai",
     "category": "portraits",
     "order": 39
   },
@@ -372,7 +372,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "s29.jpg",
     "path": "/images/s29.jpg",
     "title": "Editorial Portrait No. 29",
-    "alt": "Editorial Portrait No. 29 - High society companionship portfolio in Bengaluru",
+    "alt": "Editorial Portrait No. 29 - High society companionship portfolio in Mumbai",
     "category": "lifestyle",
     "order": 40
   },
@@ -381,7 +381,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "s30.jpg",
     "path": "/images/s30.jpg",
     "title": "Editorial Portrait No. 30",
-    "alt": "Editorial Portrait No. 30 - High society companionship portfolio in Bengaluru",
+    "alt": "Editorial Portrait No. 30 - High society companionship portfolio in Mumbai",
     "category": "editorial",
     "order": 41
   },
@@ -390,7 +390,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "s31.jpg",
     "path": "/images/s31.jpg",
     "title": "Editorial Portrait No. 31",
-    "alt": "Editorial Portrait No. 31 - High society companionship portfolio in Bengaluru",
+    "alt": "Editorial Portrait No. 31 - High society companionship portfolio in Mumbai",
     "category": "portraits",
     "order": 42
   },
@@ -399,7 +399,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "s32.jpg",
     "path": "/images/s32.jpg",
     "title": "Editorial Portrait No. 32",
-    "alt": "Editorial Portrait No. 32 - High society companionship portfolio in Bengaluru",
+    "alt": "Editorial Portrait No. 32 - High society companionship portfolio in Mumbai",
     "category": "lifestyle",
     "order": 43
   },
@@ -408,7 +408,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "s33.jpg",
     "path": "/images/s33.jpg",
     "title": "Editorial Portrait No. 33",
-    "alt": "Editorial Portrait No. 33 - High society companionship portfolio in Bengaluru",
+    "alt": "Editorial Portrait No. 33 - High society companionship portfolio in Mumbai",
     "category": "editorial",
     "order": 44
   },
@@ -417,7 +417,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "s34.jpg",
     "path": "/images/s34.jpg",
     "title": "Editorial Portrait No. 34",
-    "alt": "Editorial Portrait No. 34 - High society companionship portfolio in Bengaluru",
+    "alt": "Editorial Portrait No. 34 - High society companionship portfolio in Mumbai",
     "category": "portraits",
     "order": 45
   },
@@ -426,7 +426,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "s35.jpg",
     "path": "/images/s35.jpg",
     "title": "Editorial Portrait No. 35",
-    "alt": "Editorial Portrait No. 35 - High society companionship portfolio in Bengaluru",
+    "alt": "Editorial Portrait No. 35 - High society companionship portfolio in Mumbai",
     "category": "lifestyle",
     "order": 46
   },
@@ -435,7 +435,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "s36.jpg",
     "path": "/images/s36.jpg",
     "title": "Editorial Portrait No. 36",
-    "alt": "Editorial Portrait No. 36 - High society companionship portfolio in Bengaluru",
+    "alt": "Editorial Portrait No. 36 - High society companionship portfolio in Mumbai",
     "category": "editorial",
     "order": 47
   },
@@ -444,7 +444,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "s37.jpg",
     "path": "/images/s37.jpg",
     "title": "Editorial Portrait No. 37",
-    "alt": "Editorial Portrait No. 37 - High society companionship portfolio in Bengaluru",
+    "alt": "Editorial Portrait No. 37 - High society companionship portfolio in Mumbai",
     "category": "portraits",
     "order": 48
   },
@@ -453,7 +453,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "s38.jpg",
     "path": "/images/s38.jpg",
     "title": "Editorial Portrait No. 38",
-    "alt": "Editorial Portrait No. 38 - High society companionship portfolio in Bengaluru",
+    "alt": "Editorial Portrait No. 38 - High society companionship portfolio in Mumbai",
     "category": "lifestyle",
     "order": 49
   },
@@ -462,7 +462,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "s39.jpg",
     "path": "/images/s39.jpg",
     "title": "Editorial Portrait No. 39",
-    "alt": "Editorial Portrait No. 39 - High society companionship portfolio in Bengaluru",
+    "alt": "Editorial Portrait No. 39 - High society companionship portfolio in Mumbai",
     "category": "editorial",
     "order": 50
   },
@@ -471,7 +471,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "s40.jpg",
     "path": "/images/s40.jpg",
     "title": "Editorial Portrait No. 40",
-    "alt": "Editorial Portrait No. 40 - High society companionship portfolio in Bengaluru",
+    "alt": "Editorial Portrait No. 40 - High society companionship portfolio in Mumbai",
     "category": "portraits",
     "order": 51
   },
@@ -480,7 +480,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "s41.jpg",
     "path": "/images/s41.jpg",
     "title": "Editorial Portrait No. 41",
-    "alt": "Editorial Portrait No. 41 - High society companionship portfolio in Bengaluru",
+    "alt": "Editorial Portrait No. 41 - High society companionship portfolio in Mumbai",
     "category": "lifestyle",
     "order": 52
   },
@@ -489,7 +489,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "s42.jpg",
     "path": "/images/s42.jpg",
     "title": "Editorial Portrait No. 42",
-    "alt": "Editorial Portrait No. 42 - High society companionship portfolio in Bengaluru",
+    "alt": "Editorial Portrait No. 42 - High society companionship portfolio in Mumbai",
     "category": "editorial",
     "order": 53
   },
@@ -498,7 +498,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "s43.jpg",
     "path": "/images/s43.jpg",
     "title": "Editorial Portrait No. 43",
-    "alt": "Editorial Portrait No. 43 - High society companionship portfolio in Bengaluru",
+    "alt": "Editorial Portrait No. 43 - High society companionship portfolio in Mumbai",
     "category": "portraits",
     "order": 54
   },
@@ -507,7 +507,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "s44.jpg",
     "path": "/images/s44.jpg",
     "title": "Editorial Portrait No. 44",
-    "alt": "Editorial Portrait No. 44 - High society companionship portfolio in Bengaluru",
+    "alt": "Editorial Portrait No. 44 - High society companionship portfolio in Mumbai",
     "category": "lifestyle",
     "order": 55
   },
@@ -516,7 +516,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "s45.jpg",
     "path": "/images/s45.jpg",
     "title": "Editorial Portrait No. 45",
-    "alt": "Editorial Portrait No. 45 - High society companionship portfolio in Bengaluru",
+    "alt": "Editorial Portrait No. 45 - High society companionship portfolio in Mumbai",
     "category": "editorial",
     "order": 56
   },
@@ -525,7 +525,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "s46.jpg",
     "path": "/images/s46.jpg",
     "title": "Editorial Portrait No. 46",
-    "alt": "Editorial Portrait No. 46 - High society companionship portfolio in Bengaluru",
+    "alt": "Editorial Portrait No. 46 - High society companionship portfolio in Mumbai",
     "category": "portraits",
     "order": 57
   },
@@ -534,7 +534,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "s47.jpg",
     "path": "/images/s47.jpg",
     "title": "Editorial Portrait No. 47",
-    "alt": "Editorial Portrait No. 47 - High society companionship portfolio in Bengaluru",
+    "alt": "Editorial Portrait No. 47 - High society companionship portfolio in Mumbai",
     "category": "lifestyle",
     "order": 58
   },
@@ -543,7 +543,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "s48.jpg",
     "path": "/images/s48.jpg",
     "title": "Editorial Portrait No. 48",
-    "alt": "Editorial Portrait No. 48 - High society companionship portfolio in Bengaluru",
+    "alt": "Editorial Portrait No. 48 - High society companionship portfolio in Mumbai",
     "category": "editorial",
     "order": 59
   },
@@ -552,7 +552,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "s49.jpg",
     "path": "/images/s49.jpg",
     "title": "Editorial Portrait No. 49",
-    "alt": "Editorial Portrait No. 49 - High society companionship portfolio in Bengaluru",
+    "alt": "Editorial Portrait No. 49 - High society companionship portfolio in Mumbai",
     "category": "portraits",
     "order": 60
   },
@@ -561,7 +561,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "s50.jpg",
     "path": "/images/s50.jpg",
     "title": "Editorial Portrait No. 50",
-    "alt": "Editorial Portrait No. 50 - High society companionship portfolio in Bengaluru",
+    "alt": "Editorial Portrait No. 50 - High society companionship portfolio in Mumbai",
     "category": "lifestyle",
     "order": 61
   },
@@ -570,7 +570,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "s51.jpg",
     "path": "/images/s51.jpg",
     "title": "Editorial Portrait No. 51",
-    "alt": "Editorial Portrait No. 51 - High society companionship portfolio in Bengaluru",
+    "alt": "Editorial Portrait No. 51 - High society companionship portfolio in Mumbai",
     "category": "editorial",
     "order": 62
   },
@@ -579,7 +579,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "s52.jpg",
     "path": "/images/s52.jpg",
     "title": "Editorial Portrait No. 52",
-    "alt": "Editorial Portrait No. 52 - High society companionship portfolio in Bengaluru",
+    "alt": "Editorial Portrait No. 52 - High society companionship portfolio in Mumbai",
     "category": "portraits",
     "order": 63
   },
@@ -588,7 +588,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "s53.jpg",
     "path": "/images/s53.jpg",
     "title": "Editorial Portrait No. 53",
-    "alt": "Editorial Portrait No. 53 - High society companionship portfolio in Bengaluru",
+    "alt": "Editorial Portrait No. 53 - High society companionship portfolio in Mumbai",
     "category": "lifestyle",
     "order": 64
   },
@@ -597,7 +597,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "s55.jpg",
     "path": "/images/s55.jpg",
     "title": "Editorial Portrait No. 55",
-    "alt": "Editorial Portrait No. 55 - High society companionship portfolio in Bengaluru",
+    "alt": "Editorial Portrait No. 55 - High society companionship portfolio in Mumbai",
     "category": "portraits",
     "order": 65
   },
@@ -606,7 +606,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "s56.jpg",
     "path": "/images/s56.jpg",
     "title": "Editorial Portrait No. 56",
-    "alt": "Editorial Portrait No. 56 - High society companionship portfolio in Bengaluru",
+    "alt": "Editorial Portrait No. 56 - High society companionship portfolio in Mumbai",
     "category": "lifestyle",
     "order": 66
   },
@@ -615,7 +615,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "s57.jpg",
     "path": "/images/s57.jpg",
     "title": "Editorial Portrait No. 57",
-    "alt": "Editorial Portrait No. 57 - High society companionship portfolio in Bengaluru",
+    "alt": "Editorial Portrait No. 57 - High society companionship portfolio in Mumbai",
     "category": "editorial",
     "order": 67
   },
@@ -624,7 +624,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "s58.jpg",
     "path": "/images/s58.jpg",
     "title": "Editorial Portrait No. 58",
-    "alt": "Editorial Portrait No. 58 - High society companionship portfolio in Bengaluru",
+    "alt": "Editorial Portrait No. 58 - High society companionship portfolio in Mumbai",
     "category": "portraits",
     "order": 68
   },
@@ -633,7 +633,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "s59.jpg",
     "path": "/images/s59.jpg",
     "title": "Editorial Portrait No. 59",
-    "alt": "Editorial Portrait No. 59 - High society companionship portfolio in Bengaluru",
+    "alt": "Editorial Portrait No. 59 - High society companionship portfolio in Mumbai",
     "category": "lifestyle",
     "order": 69
   },
@@ -642,7 +642,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "s60.jpg",
     "path": "/images/s60.jpg",
     "title": "Editorial Portrait No. 60",
-    "alt": "Editorial Portrait No. 60 - High society companionship portfolio in Bengaluru",
+    "alt": "Editorial Portrait No. 60 - High society companionship portfolio in Mumbai",
     "category": "editorial",
     "order": 70
   },
@@ -651,7 +651,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "s61.jpg",
     "path": "/images/s61.jpg",
     "title": "Editorial Portrait No. 61",
-    "alt": "Editorial Portrait No. 61 - High society companionship portfolio in Bengaluru",
+    "alt": "Editorial Portrait No. 61 - High society companionship portfolio in Mumbai",
     "category": "portraits",
     "order": 71
   },
@@ -660,7 +660,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "s62.jpg",
     "path": "/images/s62.jpg",
     "title": "Editorial Portrait No. 62",
-    "alt": "Editorial Portrait No. 62 - High society companionship portfolio in Bengaluru",
+    "alt": "Editorial Portrait No. 62 - High society companionship portfolio in Mumbai",
     "category": "lifestyle",
     "order": 72
   },
@@ -669,7 +669,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "s63.jpg",
     "path": "/images/s63.jpg",
     "title": "Editorial Portrait No. 63",
-    "alt": "Editorial Portrait No. 63 - High society companionship portfolio in Bengaluru",
+    "alt": "Editorial Portrait No. 63 - High society companionship portfolio in Mumbai",
     "category": "editorial",
     "order": 73
   },
@@ -678,7 +678,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "s64.jpg",
     "path": "/images/s64.jpg",
     "title": "Editorial Portrait No. 64",
-    "alt": "Editorial Portrait No. 64 - High society companionship portfolio in Bengaluru",
+    "alt": "Editorial Portrait No. 64 - High society companionship portfolio in Mumbai",
     "category": "portraits",
     "order": 74
   },
@@ -687,7 +687,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "s65.jpg",
     "path": "/images/s65.jpg",
     "title": "Editorial Portrait No. 65",
-    "alt": "Editorial Portrait No. 65 - High society companionship portfolio in Bengaluru",
+    "alt": "Editorial Portrait No. 65 - High society companionship portfolio in Mumbai",
     "category": "lifestyle",
     "order": 75
   },
@@ -696,7 +696,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "s66.jpg",
     "path": "/images/s66.jpg",
     "title": "Editorial Portrait No. 66",
-    "alt": "Editorial Portrait No. 66 - High society companionship portfolio in Bengaluru",
+    "alt": "Editorial Portrait No. 66 - High society companionship portfolio in Mumbai",
     "category": "editorial",
     "order": 76
   },
@@ -705,7 +705,7 @@ export const IMAGE_MANIFEST: ManifestImage[] = [
     "filename": "s67.jpg",
     "path": "/images/s67.jpg",
     "title": "Editorial Portrait No. 67",
-    "alt": "Editorial Portrait No. 67 - High society companionship portfolio in Bengaluru",
+    "alt": "Editorial Portrait No. 67 - High society companionship portfolio in Mumbai",
     "category": "portraits",
     "order": 77
   }

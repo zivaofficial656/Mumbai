@@ -13,7 +13,7 @@ export const Footer: React.FC = () => {
             <Link to="/" className="inline-block group focus:outline-none" aria-label="Love">
               <img
                 src="/images/Love Lady Heart Silhouette Logo.png"
-                alt="Love — Bengaluru Luxury Companionship Directory logo"
+                alt="Love — Mumbai Luxury Companionship Directory logo"
                 width={1536}
                 height={1024}
                 loading="lazy"
@@ -23,7 +23,7 @@ export const Footer: React.FC = () => {
             </Link>
 
             <p className="text-xs sm:text-sm text-black leading-relaxed max-w-sm font-normal">
-              Bangalore’s premier high-society companionship directory. Curated introductions for fine dining, cultural galas, executive corporate hospitality, and luxury weekend retreats.
+              Mumbai’s premier high-society companionship directory. Curated introductions for fine dining, cultural galas, executive corporate hospitality, and luxury weekend retreats.
             </p>
 
             <div className="flex items-center gap-2 text-xs text-black font-bold">
@@ -63,7 +63,7 @@ export const Footer: React.FC = () => {
               </li>
               <li>
                 <Link to="/locations" className="text-black hover:text-burgundy transition-colors">
-                  Bangalore Enclaves
+                  Mumbai Locations
                 </Link>
               </li>
               <li>
@@ -92,10 +92,10 @@ export const Footer: React.FC = () => {
           {/* Enclaves */}
           <div>
             <h4 className="font-serif text-base font-bold text-black mb-4 uppercase tracking-widest text-xs">
-              Featured Enclaves
+              Mumbai Service Locations
             </h4>
             <ul className="space-y-2.5 text-xs sm:text-sm text-black font-medium">
-              {LOCATIONS_DATA.slice(0, 7).map((loc) => (
+              {LOCATIONS_DATA.map((loc) => (
                 <li key={loc.id}>
                   <Link
                     to={`/locations/${loc.slug}`}
@@ -140,7 +140,7 @@ export const Footer: React.FC = () => {
               </li>
               <li>
                 <a
-                  href="mailto:safety@bangalore-elite.in"
+                  href="mailto:safety@love.in"
                   className="text-burgundy hover:underline font-bold"
                 >
                   24/7 Profile Removal Desk
@@ -151,7 +151,7 @@ export const Footer: React.FC = () => {
             <div className="space-y-2 text-xs text-black font-medium">
               <div className="flex items-center gap-2">
                 <MapPin className="w-3.5 h-3.5 text-burgundy flex-shrink-0" />
-                <span>Lavelle Road & UB City, Bengaluru</span>
+                <span>Bandra & Lower Parel, Mumbai</span>
               </div>
               <div className="flex items-center gap-2">
                 <Mail className="w-3.5 h-3.5 text-burgundy flex-shrink-0" />

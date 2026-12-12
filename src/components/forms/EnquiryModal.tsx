@@ -20,7 +20,7 @@ export const EnquiryModal: React.FC<EnquiryModalProps> = ({
   onClose,
   companionId,
   companionName,
-  defaultLocation = 'indiranagar',
+  defaultLocation = 'bandra',
 }) => {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [successResult, setSuccessResult] = useState<{ id: string; message: string } | null>(null);
@@ -216,7 +216,7 @@ export const EnquiryModal: React.FC<EnquiryModalProps> = ({
 
                 <div>
                   <label className="block text-xs font-bold uppercase tracking-wider text-black mb-1">
-                    Bangalore Enclave *
+                    Mumbai Location *
                   </label>
                   <select
                     {...register('location')}
@@ -295,7 +295,7 @@ export const EnquiryModal: React.FC<EnquiryModalProps> = ({
                 <textarea
                   rows={2}
                   {...register('specialRequests')}
-                  placeholder="e.g., Lavelle Road fine dining, UB City black-tie gala, Bangalore Tech Summit hosting..."
+                  placeholder="e.g., Bandra fine dining, Lower Parel black-tie gala, Powai executive hosting..."
                   className="w-full px-3.5 py-2.5 bg-ivory-50 border border-borderCream rounded-xl text-xs sm:text-sm text-black placeholder:text-[#555555] focus:outline-none focus:border-burgundy focus:ring-1 focus:ring-burgundy resize-none"
                 />
               </div>

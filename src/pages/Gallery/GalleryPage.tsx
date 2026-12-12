@@ -93,7 +93,7 @@ export const GalleryPage: React.FC = () => {
         <SectionHeading
           subtitle="Complete Visual Archive"
           title="The Love High-Society Gallery"
-          description={`An exhaustive, dynamic showcase of all ${TOTAL_MANIFEST_IMAGES} local editorial portraits, lifestyle moments, and luxury styling assets in Bengaluru. Every single image is rendered in full without cropping.`}
+          description={`An exhaustive, dynamic showcase of all ${TOTAL_MANIFEST_IMAGES} local editorial portraits, lifestyle moments, and luxury styling assets in Mumbai. Every single image is rendered in full without cropping.`}
           align="left"
         />
       </div>

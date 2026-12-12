@@ -8,7 +8,7 @@ export const NotFoundPage: React.FC = () => {
       <div className="w-20 h-20 rounded-full bg-white border border-gold-400 p-2 flex items-center justify-center mx-auto mb-6 shadow-md overflow-hidden">
         <img
           src="/images/Love Lady Heart Silhouette Logo.png"
-          alt="Love Bengaluru Companionship Directory emblem"
+          alt="Love Mumbai Companionship Directory emblem"
           width={1536}
           height={1024}
           loading="eager"

@@ -8,7 +8,7 @@ export const FloatingContactDock: React.FC = () => {
 
   // Direct WhatsApp concierge link with prefilled enquiry text
   const whatsappUrl = `https://wa.me/919876543210?text=${encodeURIComponent(
-    'Hello Love Concierge, I would like to check availability and enquire about companions in Bangalore.'
+    'Hello Love Concierge, I would like to check availability and enquire about companions in Mumbai.'
   )}`;
 
   return (

@@ -36,7 +36,7 @@ export const CategoryCard: React.FC<CategoryCardProps> = ({ category, className 
         <div className="relative h-48 rounded-2xl overflow-hidden mb-4 bg-neutral-900 border border-borderCream flex items-center justify-center">
           <img
             src={category.image}
-            alt={`${category.name} — ${category.tagline} in Bengaluru`}
+            alt={`${category.name} — ${category.tagline} in Mumbai`}
             width={800}
             height={600}
             loading="lazy"

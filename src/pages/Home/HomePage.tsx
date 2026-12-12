@@ -39,10 +39,10 @@ export const HomePage: React.FC = () => {
           <div className="flex items-center justify-between mb-2 px-2">
             <span className="text-[11px] font-bold uppercase tracking-widest text-burgundy flex items-center gap-1.5">
               <MapPin className="w-3.5 h-3.5 text-burgundy" />
-              <span>Filter by Bangalore Enclave:</span>
+              <span>Filter by Mumbai Location:</span>
             </span>
             <Link to="/locations" className="text-[11px] font-bold text-gold-700 hover:text-burgundy uppercase tracking-wider">
-              All 8 Enclaves →
+              All 10 Locations →
             </Link>
           </div>
           <LocationPillsBar
@@ -59,14 +59,14 @@ export const HomePage: React.FC = () => {
             <div className="flex items-center gap-2 mb-2">
               <span className="w-6 h-[1px] bg-gold-500"></span>
               <span className="text-xs uppercase tracking-[0.25em] font-bold text-burgundy-700">
-                Curated Bangalore Roster
+                Curated Mumbai Roster
               </span>
             </div>
             <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-black">
               {selectedLocation === 'all' ? 'Featured Companions' : `Companions in ${LOCATIONS_DATA.find((l) => l.slug === selectedLocation)?.name}`}
             </h2>
             <p className="text-sm sm:text-base text-black font-normal mt-1.5 max-w-xl">
-              Distinguished, articulate companions for high-society galas, fine dining, cultural evenings, and weekend travel in Bengaluru.
+              Distinguished, articulate companions for high-society galas, fine dining, cultural evenings, and weekend travel in Mumbai.
             </p>
           </div>
 
@@ -115,7 +115,7 @@ export const HomePage: React.FC = () => {
               </h3>
 
               <p className="text-sm sm:text-base text-beige/90 leading-relaxed max-w-2xl font-light">
-                Whether hosting global technology founders at the Leela Palace or savoring vintage wine on Lavelle Road, our roster provides dignified, magnetic accompaniment across Bengaluru.
+                Whether hosting global founders in Lower Parel or savoring vintage wine in Bandra, our roster provides dignified, magnetic accompaniment across Mumbai.
               </p>
 
               <div className="pt-2 flex flex-wrap gap-4">
@@ -142,7 +142,7 @@ export const HomePage: React.FC = () => {
                 <div className="w-full h-full rounded-full bg-white flex flex-col items-center justify-center text-center p-3 border border-gold-300 shadow-xl overflow-hidden">
                   <img
                     src="/images/Love Lady Heart Silhouette Logo.png"
-                    alt="Love Bengaluru Companionship Directory seal"
+                    alt="Love Mumbai Companionship Directory seal"
                     width={1536}
                     height={1024}
                     loading="lazy"
@@ -157,16 +157,16 @@ export const HomePage: React.FC = () => {
         </div>
       </section>
 
-      {/* 5. Bangalore Locations (Enclaves) */}
+      {/* 5. Mumbai Locations */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeading
-          subtitle="Bengaluru Enclaves"
+          subtitle="Mumbai Locations"
           title="Explore by Neighborhood"
-          description="From the colonial avenues and UB City rooftops of Central MG Road to the vibrant nightlife corridors of Indiranagar and Koramangala."
+          description="Available across our 10 curated Mumbai service locations — from Bandra, Juhu, and Andheri to Lower Parel, Powai, Thane, and Vashi (Navi Mumbai)."
         />
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-          {LOCATIONS_DATA.slice(0, 8).map((loc) => (
+          {LOCATIONS_DATA.map((loc) => (
             <LocationCard key={loc.id} location={loc} />
           ))}
         </div>
@@ -203,7 +203,7 @@ export const HomePage: React.FC = () => {
               Complete Editorial Gallery
             </h2>
             <p className="text-sm sm:text-base text-black font-normal mt-1.5 max-w-xl">
-              Preview our dynamic collection of all {TOTAL_MANIFEST_IMAGES} local high-fashion portraits, galas, and fine dining lifestyle captures across Bengaluru.
+              Preview our dynamic collection of all {TOTAL_MANIFEST_IMAGES} local high-fashion portraits, galas, and fine dining lifestyle captures across Mumbai.
             </p>
           </div>
 

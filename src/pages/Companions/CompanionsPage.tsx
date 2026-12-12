@@ -78,8 +78,8 @@ export const CompanionsPage: React.FC = () => {
       <div className="mt-4 mb-10">
         <SectionHeading
           subtitle="VIP Adult Portfolio (18+)"
-          title="Bangalore Companions Directory"
-          description="Browse our glamorous collection of articulate, cultured adult companions available for high-society galas, chef degustations, diplomatic gatherings, and weekend plantation retreats in Bengaluru. Strictly platonic and lawful."
+          title="Mumbai Companions Directory"
+          description="Browse our glamorous collection of articulate, cultured adult companions available for high-society galas, chef degustations, diplomatic gatherings, and weekend coastal retreats in Mumbai. Strictly platonic and lawful."
           align="left"
         />
       </div>
@@ -107,7 +107,7 @@ export const CompanionsPage: React.FC = () => {
               onChange={(e) => setSelectedLocation(e.target.value)}
               className="w-full pl-10 pr-8 py-3 bg-ivory-50 border border-borderCream rounded-2xl text-xs sm:text-sm text-black appearance-none focus:outline-none focus:border-burgundy focus:ring-1 focus:ring-burgundy cursor-pointer truncate font-medium"
             >
-              <option value="all">All Bangalore Enclaves</option>
+              <option value="all">All Mumbai Locations</option>
               {LOCATIONS_DATA.map((loc) => (
                 <option key={loc.id} value={loc.slug}>
                   {loc.name}

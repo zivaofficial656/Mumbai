@@ -19,21 +19,21 @@ export const HeroSection: React.FC = () => {
             <div className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white border border-gold-400 text-black text-xs font-semibold tracking-wider uppercase shadow-sm">
               <img
                 src="/images/Love Lady Heart Silhouette Logo.png"
-                alt="Love Bengaluru Companionship Directory emblem"
+                alt="Love Mumbai Companionship Directory emblem"
                 width={1536}
                 height={1024}
                 decoding="async"
                 className="w-5 h-5 object-contain object-center"
               />
-              <span className="font-bold">Bangalore’s Premier 18+ Adult Directory</span>
+              <span className="font-bold">Mumbai’s Premier 18+ Adult Directory</span>
             </div>
 
             <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl tracking-tight text-black font-semibold leading-[1.12]">
-              Discover Bangalore's <span className="italic font-normal text-burgundy">Exclusive</span> Companionship Directory
+              Discover Mumbai's <span className="italic font-normal text-burgundy">Exclusive</span> Companionship Directory
             </h1>
 
             <p className="text-base sm:text-lg text-black max-w-xl mx-auto lg:mx-0 leading-relaxed font-normal">
-              An alluring editorial showcase connecting sophisticated individuals with elegant, articulate, consenting adult companions for fine dining, society galas, cultural outings, and luxury weekend escapes across Bengaluru. Strictly non-sexual and discreet.
+              An alluring editorial showcase connecting sophisticated individuals with elegant, articulate, consenting adult companions for fine dining, society galas, cultural outings, and luxury weekend escapes across Mumbai. Strictly non-sexual and discreet.
             </p>
 
             {/* CTAs */}
@@ -64,8 +64,8 @@ export const HeroSection: React.FC = () => {
                 <span className="text-xs text-black font-semibold">Consenting Adults</span>
               </div>
               <div>
-                <span className="font-serif text-2xl sm:text-3xl font-bold text-burgundy block">8 Enclaves</span>
-                <span className="text-xs text-black font-semibold">Prime Bengaluru</span>
+                <span className="font-serif text-2xl sm:text-3xl font-bold text-burgundy block">10 Locations</span>
+                <span className="text-xs text-black font-semibold">Prime Mumbai</span>
               </div>
             </div>
           </div>
@@ -81,7 +81,7 @@ export const HeroSection: React.FC = () => {
               <div className="relative rounded-[2.2rem] overflow-hidden shadow-2xl bg-neutral-900 border border-borderCream aspect-[4/5] flex items-center justify-center">
                 <img
                   src={siteImages.hero}
-                  alt="Aanya Sharma, Bengaluru editorial companion in royal blue polka-dot attire for fine dining and cultural evenings"
+                  alt="Aanya Sharma, Mumbai editorial companion in royal blue polka-dot attire for fine dining and cultural evenings"
                   width={899}
                   height={1599}
                   loading="eager"
@@ -113,7 +113,7 @@ export const HeroSection: React.FC = () => {
                         Aanya Sharma, 26
                       </h4>
                       <p className="text-xs text-black font-medium">
-                        Art Curator & Dinner Companion • Indiranagar
+                        Art Curator & Dinner Companion • Bandra
                       </p>
                     </div>
                     <div className="flex items-center gap-1 px-3 py-1.5 rounded-xl bg-burgundy text-white text-xs font-bold border border-gold-400 shadow-sm">

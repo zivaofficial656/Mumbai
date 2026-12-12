@@ -14,7 +14,7 @@ export const CategoriesPage: React.FC = () => {
         <SectionHeading
           subtitle="Tailored Accompaniment"
           title="Companionship Formats & Categories"
-          description="Explore our specialized companionship categories curated for Michelin-caliber dinners, red carpet galas, international technology conventions, and luxury plantation retreats in Karnataka. Strictly platonic and lawful."
+          description="Explore our specialized companionship categories curated for Michelin-caliber dinners, red carpet galas, international business conventions, and luxury weekend retreats in Maharashtra. Strictly platonic and lawful."
           align="left"
         />
       </div>

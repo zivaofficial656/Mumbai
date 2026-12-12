@@ -16,7 +16,7 @@ export const AboutPage: React.FC = () => {
           <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-white border border-gold-400 text-black text-xs font-bold uppercase tracking-wider shadow-sm">
             <img
               src="/images/Love Lady Heart Silhouette Logo.png"
-              alt="Love Bengaluru Companionship Directory emblem"
+              alt="Love Mumbai Companionship Directory emblem"
               width={1536}
               height={1024}
               loading="eager"
@@ -31,7 +31,7 @@ export const AboutPage: React.FC = () => {
           </h1>
 
           <p className="text-base sm:text-lg text-black leading-relaxed font-normal">
-            Founded in Bengaluru, <strong className="text-black font-semibold">Love</strong> was conceived to establish a glamorous, transparent companionship directory for accomplished individuals who value cultivated presence without compromise.
+            Founded in Mumbai, <strong className="text-black font-semibold">Love</strong> was conceived to establish a glamorous, transparent companionship directory for accomplished individuals who value cultivated presence without compromise.
           </p>
 
           <p className="text-base text-black leading-relaxed font-normal">
@@ -60,7 +60,7 @@ export const AboutPage: React.FC = () => {
             <div className="relative w-full flex-1 overflow-hidden flex items-center justify-center">
               <img
                 src={siteImages.about}
-                alt="Love Bengaluru boutique lounge lifestyle and cultural dining companionship"
+                alt="Love Mumbai boutique lounge lifestyle and cultural dining companionship"
                 width={736}
                 height={920}
                 loading="eager"

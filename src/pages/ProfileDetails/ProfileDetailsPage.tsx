@@ -82,7 +82,7 @@ export const ProfileDetailsPage: React.FC = () => {
           <div className="relative rounded-3xl overflow-hidden bg-neutral-900 border border-gold-400 shadow-2xl aspect-[4/5] flex items-center justify-center">
             <img
               src={galleryImages[activeImageIndex] || companion.image}
-              alt={`${companion.name} — ${companion.tagline} (${companion.location}, Bengaluru)`}
+              alt={`${companion.name} — ${companion.tagline} (${companion.location}, Mumbai)`}
               width={800}
               height={1000}
               loading="eager"
@@ -126,7 +126,7 @@ export const ProfileDetailsPage: React.FC = () => {
                 >
                   <img
                     src={img}
-                    alt={`${companion.name} portfolio portrait ${idx + 1} in ${companion.location}, Bengaluru`}
+                    alt={`${companion.name} portfolio portrait ${idx + 1} in ${companion.location}, Mumbai`}
                     width={300}
                     height={300}
                     loading="lazy"
@@ -189,7 +189,7 @@ export const ProfileDetailsPage: React.FC = () => {
             <div className="flex flex-wrap items-center gap-2.5 mb-2.5">
               <span className="inline-flex items-center gap-1.5 text-xs font-bold text-black bg-ivory-200 px-3.5 py-1 rounded-full border border-borderCream uppercase tracking-wider">
                 <MapPin className="w-3.5 h-3.5 text-burgundy" />
-                <span>{companion.location}, Bengaluru</span>
+                <span>{companion.location}, Mumbai</span>
               </span>
               <span className="text-xs font-bold text-black bg-ivory-200 px-3.5 py-1 rounded-full border border-borderCream uppercase tracking-wider">
                 {companion.age} Yrs (Adult 18+)
@@ -362,13 +362,13 @@ export const ProfileDetailsPage: React.FC = () => {
         </div>
       </div>
 
-      {/* Similar Profiles In Bengaluru */}
+      {/* Similar Profiles In Mumbai */}
       {relatedCompanions.length > 0 && (
         <div className="mt-20 pt-12 border-t border-borderCream">
           <div className="flex items-center justify-between mb-8">
             <div>
               <h3 className="font-serif text-2xl sm:text-3xl font-bold text-black">
-                Similar Editorial Profiles in Bangalore
+                Similar Editorial Profiles in Mumbai
               </h3>
               <p className="text-xs sm:text-sm text-black mt-1 font-medium">
                 Discover more companions in {companion.location} and related categories.

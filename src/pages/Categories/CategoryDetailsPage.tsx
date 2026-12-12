@@ -75,7 +75,7 @@ export const CategoryDetailsPage: React.FC = () => {
         <div className="lg:col-span-5 relative rounded-3xl overflow-hidden aspect-[4/3] bg-neutral-900 border border-borderCream shadow-md flex items-center justify-center">
           <img
             src={category.image}
-            alt={`${category.name} — ${category.tagline} in Bengaluru`}
+            alt={`${category.name} — ${category.tagline} in Mumbai`}
             width={800}
             height={600}
             loading="eager"

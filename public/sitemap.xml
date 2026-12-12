@@ -131,47 +131,57 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.nitiya.online/locations/indiranagar</loc>
+    <loc>https://www.nitiya.online/locations/andheri</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.nitiya.online/locations/koramangala</loc>
+    <loc>https://www.nitiya.online/locations/bandra</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.nitiya.online/locations/hsr-layout</loc>
+    <loc>https://www.nitiya.online/locations/juhu</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.nitiya.online/locations/whitefield</loc>
+    <loc>https://www.nitiya.online/locations/powai</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.nitiya.online/locations/mg-road</loc>
+    <loc>https://www.nitiya.online/locations/goregaon</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.nitiya.online/locations/jayanagar</loc>
+    <loc>https://www.nitiya.online/locations/malad</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.nitiya.online/locations/marathahalli</loc>
+    <loc>https://www.nitiya.online/locations/borivali</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.nitiya.online/locations/electronic-city</loc>
+    <loc>https://www.nitiya.online/locations/thane</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.nitiya.online/guides/fine-dining-etiquette-bangalore</loc>
+    <loc>https://www.nitiya.online/locations/vashi-navi-mumbai</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.nitiya.online/locations/lower-parel</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.nitiya.online/guides/fine-dining-etiquette-mumbai</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -181,7 +191,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.nitiya.online/guides/weekend-getaways-from-bengaluru</loc>
+    <loc>https://www.nitiya.online/guides/weekend-getaways-from-mumbai</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

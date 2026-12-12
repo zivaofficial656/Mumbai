@@ -28,7 +28,7 @@ export const PrivacyPolicyPage: React.FC = () => {
           <h2 className="font-serif text-2xl font-bold text-burgundy">2. Information We Collect</h2>
           <p>We only collect information voluntarily provided by users, including:</p>
           <ul className="list-disc pl-5 space-y-1.5 text-xs sm:text-sm">
-            <li><strong>Concierge Enquiries:</strong> Full name, contact telephone, email address, preferred Bangalore enclave, and event date.</li>
+            <li><strong>Concierge Enquiries:</strong> Full name, contact telephone, email address, preferred Mumbai location, and event date.</li>
             <li><strong>Age Confirmation:</strong> Affirmative confirmation that the user is at least 18 years of age.</li>
             <li><strong>Technical Analytics:</strong> Anonymized server logs, browser type, and navigation timestamps strictly for platform performance and safety monitoring.</li>
           </ul>

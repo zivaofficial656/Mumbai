@@ -5,14 +5,14 @@ export const SERVICES_DATA: ServiceItem[] = [
   {
     id: 'fine-dining',
     title: 'Fine Dining Accompaniment',
-    subtitle: 'Gourmet evenings at Bangalore’s premier culinary tables',
+    subtitle: 'Gourmet evenings at Mumbai’s premier culinary tables',
     description: 'Share exceptional gastronomy at Michelin-calibrated dining spaces, chef tables, or bespoke rooftop lounges with an attentive, well-mannered companion who appreciates vintage wines and unhurried dialogue.',
     icon: 'Utensils',
     image: siteImages.services.fineDining,
     features: [
       'Sommelier and wine-pairing conversation',
       'Flawless white-tablecloth etiquette',
-      'Curated recommendations for Bangalore’s best dining spots',
+      'Curated recommendations for Mumbai’s best dining spots',
       'Tailored dress code from black-tie to smart casual'
     ],
     idealFor: 'Solo gourmets, celebratory milestone dinners, and high-end restaurant exploration.',
@@ -47,18 +47,18 @@ export const SERVICES_DATA: ServiceItem[] = [
       'Polished executive attire and boardroom decorum',
       'Assistance with hosting international delegates'
     ],
-    idealFor: 'Bangalore Tech Summit, venture dinners, investor conclaves, and corporate galas.',
+    idealFor: 'Mumbai investor summits, venture dinners, fintech conclaves, and corporate galas.',
     pricingEstimate: 'Starting from ₹6,500 / hour (Half & Full-day available)'
   },
   {
     id: 'cultural-heritage',
     title: 'Cultural Tours & Theatre Evenings',
     subtitle: 'Art, architecture, and live theatrical performances',
-    description: 'Immerse yourself in Bangalore’s thriving artistic heritage. From classical violin performances at Chowdiah Hall to avant-garde dramas at Ranga Shankara and private modern art gallery viewings.',
+    description: 'Immerse yourself in Mumbai’s thriving artistic heritage. From intimate theatre performances at Prithvi Theatre in Juhu to classical music recitals and private modern art gallery viewings.',
     icon: 'Landmark',
     image: siteImages.services.culturalHeritage,
     features: [
-      'In-depth knowledge of Indian art history and Kannada culture',
+      'In-depth knowledge of Indian art history and Maharashtra culture',
       'Patron of performing arts, theatre, and music festivals',
       'Serene, contemplative companionship for heritage walks',
       'Discreet and respectful public presence'
@@ -69,8 +69,8 @@ export const SERVICES_DATA: ServiceItem[] = [
   {
     id: 'travel-retreats',
     title: 'Luxury Weekend Retreats',
-    subtitle: 'Cultured co-travelers for nature reserves and plantation villas',
-    description: 'Discover the lush serenity of Coorg, Chikmagalur, Kabini, or the historic architecture of Mysore with a companion who shares your curiosity for nature, wellness, and quiet countryside elegance.',
+    subtitle: 'Cultured co-travelers for coastal villas and hillside resorts',
+    description: 'Discover the lush serenity of Alibaug, Lonavala, Mahabaleshwar, or the vineyard estates of Nashik with a companion who shares your curiosity for nature, wellness, and quiet countryside elegance.',
     icon: 'Compass',
     image: siteImages.services.weekendRetreats,
     features: [

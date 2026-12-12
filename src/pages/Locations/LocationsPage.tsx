@@ -8,13 +8,13 @@ import { Compass, Sparkles } from 'lucide-react';
 export const LocationsPage: React.FC = () => {
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
-      <Breadcrumb items={[{ label: 'Bangalore Enclaves' }]} />
+      <Breadcrumb items={[{ label: 'Mumbai Locations' }]} />
 
       <div className="mt-4 mb-12">
         <SectionHeading
-          subtitle="Silicon Plateau Neighborhoods"
-          title="Bangalore Enclaves & Districts"
-          description="From the colonial avenues and UB City rooftops of MG Road to the cosmopolitan dining scene of Indiranagar and high-tech hotel pavilions of Whitefield, discover companions attuned to Bangalore’s distinct social rhythms."
+          subtitle="Mumbai Service Areas"
+          title="Mumbai Service Locations"
+          description="Explore our 10 curated Mumbai service locations across Andheri, Bandra, Juhu, Powai, Goregaon, Malad, Borivali, Thane, Vashi (Navi Mumbai), and Lower Parel."
           align="left"
         />
       </div>
@@ -33,20 +33,20 @@ export const LocationsPage: React.FC = () => {
             <span>Public Meeting Protocol</span>
           </div>
           <h3 className="font-serif text-2xl sm:text-3xl font-bold text-black">
-            Public Venue Rendezvous Across All Bangalore Enclaves
+            Public Venue Rendezvous Across All Mumbai Locations
           </h3>
           <p className="text-sm text-black leading-relaxed font-normal">
-            For security, mutual peace of mind, and mutual comfort, all initial companionship introductions in Bengaluru must occur in public, verified luxury commercial venues—such as five-star hotel lounges, fine dining bistros, or private social clubs. Private residence meetings for first introductions are strictly prohibited.
+            For security, mutual peace of mind, and mutual comfort, all initial companionship introductions in Mumbai must occur in public, verified luxury commercial venues—such as five-star hotel lounges, fine dining bistros, or private social clubs. Private residence meetings for first introductions are strictly prohibited.
           </p>
         </div>
 
         <div className="lg:col-span-4 bg-ivory-100 p-5 rounded-2xl border border-borderCream text-xs text-black space-y-2">
           <span className="font-bold block text-burgundy uppercase tracking-wider">Top Recommended Spots:</span>
           <ul className="space-y-1.5 text-black font-normal">
-            <li>• UB City Dining Promenade (Central)</li>
-            <li>• The Leela Palace Royal Ballroom (East)</li>
-            <li>• 100 Feet Road Cocktail Lounges (Indiranagar)</li>
-            <li>• The Ritz-Carlton Lantern Terrace (MG Road)</li>
+            <li>• Bandra Waterfront & Fine Dining Lounges</li>
+            <li>• Lower Parel Five-Star Rooftop Salons</li>
+            <li>• Juhu Oceanfront Hospitality Venues</li>
+            <li>• Powai & Vashi (Navi Mumbai) Business Hotels</li>
           </ul>
         </div>
       </div>

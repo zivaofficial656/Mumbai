@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 // Ready for future Node.js & Express backend integration
-const API_BASE_URL = (import.meta as any).env?.VITE_API_URL || 'https://api.bangalore-elite.in/v1';
+const API_BASE_URL = (import.meta as any).env?.VITE_API_URL || 'https://api.nitiya.online/v1';
 
 export const apiClient = axios.create({
   baseURL: API_BASE_URL,

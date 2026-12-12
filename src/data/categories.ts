@@ -19,7 +19,7 @@ export const CATEGORIES_DATA: CategoryItem[] = [
     idealFor: [
       'Private museum & gallery walk-throughs',
       'Discreet high-society gatherings',
-      'Bespoke city discovery walks in Bangalore'
+      'Bespoke city discovery walks in Mumbai'
     ],
     overview: 'Independent companions on Love are autonomous, cultivated adults offering polite, engaging, and strictly platonic companionship for clients who value intellectual resonance and personal charm.'
   },
@@ -42,14 +42,14 @@ export const CATEGORIES_DATA: CategoryItem[] = [
       'Art gallery vernissages and private auctions',
       'Weekend polo club matches and sports clubs'
     ],
-    overview: 'Designed for individuals seeking an elegant, witty, and polished presence by their side during vibrant social gatherings across Bangalore’s premier social clubs.'
+    overview: 'Designed for individuals seeking an elegant, witty, and polished presence by their side during vibrant social gatherings across Mumbai’s premier social clubs.'
   },
   {
     id: 'travel-companions',
     slug: 'travel-companions',
     name: 'Travel Companions',
     tagline: 'Cultured travel partners for luxury weekend getaways and retreats',
-    description: 'Venture beyond Bengaluru with an adventurous, worldly companion. Perfect for weekend getaways to Coorg coffee estates, Kabini wildlife reserves, Chikmagalur plantations, or coastal Gokarna.',
+    description: 'Venture beyond Mumbai with an adventurous, worldly companion. Perfect for weekend getaways to Alibaug coastal villas, Lonavala mountain retreats, Mahabaleshwar estates, or Nashik vineyards.',
     iconName: 'Compass',
     image: siteImages.categories.travel,
     features: [
@@ -59,9 +59,9 @@ export const CATEGORIES_DATA: CategoryItem[] = [
       'Strict adherence to separate accommodations and mutual respect'
     ],
     idealFor: [
-      'Coorg & Chikmagalur luxury plantation retreats',
-      'Heritage explorations in Hampi & Mysore Palaces',
-      'Wellness retreats at Ayurveda sanctuaries'
+      'Alibaug & Lonavala luxury weekend retreats',
+      'Wine tasting escapes in Nashik & Mahabaleshwar',
+      'Wellness retreats at boutique spa sanctuaries'
     ],
     overview: 'Travel companions bring warmth, curiosity, and companionship to domestic and regional itineraries, ensuring your journeys are enriched with memorable conversation and shared adventures.'
   },
@@ -70,7 +70,7 @@ export const CATEGORIES_DATA: CategoryItem[] = [
     slug: 'dinner-companions',
     name: 'Dinner Companions',
     tagline: 'Gourmet conversationalists for five-star dining and culinary journeys',
-    description: 'Elevate your culinary adventures. Whether savoring a 12-course tasting menu at a Michelin-caliber restaurant or exploring Bangalore’s clandestine microbreweries, dine in radiant company.',
+    description: 'Elevate your culinary adventures. Whether savoring a 12-course tasting menu at a Michelin-caliber restaurant or exploring Mumbai’s premier cocktail lounges, dine in radiant company.',
     iconName: 'Utensils',
     image: siteImages.categories.dinner,
     features: [
@@ -122,7 +122,7 @@ export const CATEGORIES_DATA: CategoryItem[] = [
       'Professional host capabilities for international delegation visits'
     ],
     idealFor: [
-      'Bangalore Tech Summit and global conferences',
+      'Mumbai business summits and global conferences',
       'Executive hospitality for visiting overseas board members',
       'Formal corporate banquets and awards ceremonies'
     ],

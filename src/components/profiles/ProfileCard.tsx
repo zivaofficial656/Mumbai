@@ -19,7 +19,7 @@ export const ProfileCard: React.FC<ProfileCardProps> = ({ companion, className =
       <div className="relative aspect-[4/5] overflow-hidden bg-neutral-900 flex items-center justify-center">
         <img
           src={companion.image}
-          alt={`${companion.name} — ${companion.tagline} in ${companion.location}, Bengaluru`}
+          alt={`${companion.name} — ${companion.tagline} in ${companion.location}, Mumbai`}
           width={800}
           height={1000}
           loading="lazy"
@@ -69,7 +69,7 @@ export const ProfileCard: React.FC<ProfileCardProps> = ({ companion, className =
           <div className="flex items-center justify-between gap-2 mb-1.5 text-xs text-black font-semibold">
             <div className="flex items-center gap-1 text-black font-bold">
               <MapPin className="w-3.5 h-3.5 text-burgundy flex-shrink-0" />
-              <span>{companion.location}, Bangalore</span>
+              <span>{companion.location}, Mumbai</span>
             </div>
             <span className="px-2 py-0.5 rounded-full bg-ivory-200 border border-borderCream text-black font-bold text-[10px]">
               {companion.age} Yrs (18+)

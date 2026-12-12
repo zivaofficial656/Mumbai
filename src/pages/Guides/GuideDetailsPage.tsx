@@ -47,7 +47,7 @@ export const GuideDetailsPage: React.FC = () => {
         <div className="relative h-72 sm:h-96 rounded-2xl overflow-hidden bg-neutral-900 border border-borderCream flex items-center justify-center">
           <img
             src={guide.image}
-            alt={`${guide.title} — ${guide.category} guide for Bengaluru`}
+            alt={`${guide.title} — ${guide.category} guide for Mumbai`}
             width={800}
             height={600}
             loading="eager"
@@ -103,7 +103,7 @@ export const GuideDetailsPage: React.FC = () => {
         {/* CTA Footer */}
         <div className="pt-6 border-t border-borderCream flex flex-col sm:flex-row items-center justify-between gap-4">
           <span className="text-xs text-black font-semibold">
-            Ready to explore verified companions in Bangalore?
+            Ready to explore verified companions in Mumbai?
           </span>
           <Link
             to="/companions"

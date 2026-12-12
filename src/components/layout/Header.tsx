@@ -50,7 +50,7 @@ export const Header: React.FC = () => {
           <Link to="/" className="flex items-center group focus:outline-none" aria-label="Love">
             <img
               src="/images/Love Lady Heart Silhouette Logo.png"
-              alt="Love — Bengaluru Luxury Companionship Directory logo"
+              alt="Love — Mumbai Luxury Companionship Directory logo"
               width={1536}
               height={1024}
               loading="eager"
@@ -124,7 +124,7 @@ export const Header: React.FC = () => {
                 type="text"
                 value={navSearchQuery}
                 onChange={(e) => setNavSearchQuery(e.target.value)}
-                placeholder="Search by companion name, interest, area (e.g., Indiranagar, wine, art, gala)..."
+                placeholder="Search by companion name, interest, area (e.g., Bandra, Andheri, wine, gala)..."
                 autoFocus
                 className="w-full pl-10 pr-28 py-2.5 bg-white border border-gold-300 rounded-xl text-xs sm:text-sm text-black placeholder:text-[#555555] focus:outline-none focus:ring-1 focus:ring-burgundy shadow-sm"
               />
@@ -145,7 +145,7 @@ export const Header: React.FC = () => {
           <div className="flex items-center justify-between pb-4 mb-3 border-b border-borderCream">
             <img
               src="/images/Love Lady Heart Silhouette Logo.png"
-              alt="Love — Bengaluru Luxury Companionship Directory logo"
+              alt="Love — Mumbai Luxury Companionship Directory logo"
               width={1536}
               height={1024}
               loading="lazy"

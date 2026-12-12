@@ -18,7 +18,7 @@ export const LocationCard: React.FC<LocationCardProps> = ({ location, className 
       <div className="relative aspect-[16/11] overflow-hidden bg-neutral-900 flex items-center justify-center">
         <img
           src={location.image}
-          alt={`${location.name}, Bengaluru companionship enclave — ${location.tagline}`}
+          alt={`${location.name}, Mumbai companionship location — ${location.tagline}`}
           width={800}
           height={550}
           loading="lazy"
@@ -36,7 +36,7 @@ export const LocationCard: React.FC<LocationCardProps> = ({ location, className 
         <div>
           <div className="flex items-center gap-1.5 text-[10px] text-burgundy uppercase tracking-widest font-bold mb-1">
             <MapPin className="w-3 h-3 text-burgundy" />
-            <span>Bangalore Enclave</span>
+            <span>Mumbai Location</span>
           </div>
 
           <h3 className="font-serif text-2xl font-bold text-black group-hover:text-burgundy transition-colors leading-tight mb-1">

@@ -35,7 +35,7 @@ export const WhyChooseUs: React.FC = () => {
         <SectionHeading
           subtitle="Exclusive Directory Standards"
           title="The Love Privilege"
-          description="A sophisticated standard of companionship founded on mutual elegance, safety, and uncompromising exclusivity in Bengaluru."
+          description="A sophisticated standard of companionship founded on mutual elegance, safety, and uncompromising exclusivity in Mumbai."
           light
         />
 

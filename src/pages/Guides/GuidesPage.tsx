@@ -13,8 +13,8 @@ export const GuidesPage: React.FC = () => {
       <div className="mt-4 mb-12">
         <SectionHeading
           subtitle="Refined Knowledge"
-          title="Bangalore Companionship Guides & Etiquette"
-          description="Essential reading on fine dining decorum, international corporate delegate hosting, high-society gala standards, and safety principles for an elevated companionship experience in Bengaluru."
+          title="Mumbai Companionship Guides & Etiquette"
+          description="Essential reading on fine dining decorum, international corporate delegate hosting, high-society gala standards, and safety principles for an elevated companionship experience in Mumbai."
           align="left"
         />
       </div>
@@ -30,7 +30,7 @@ export const GuidesPage: React.FC = () => {
               <div className="relative h-56 rounded-2xl overflow-hidden mb-5 bg-neutral-900 border border-borderCream flex items-center justify-center">
                 <img
                   src={guide.image}
-                  alt={`${guide.title} — ${guide.category} guide for Bengaluru`}
+                  alt={`${guide.title} — ${guide.category} guide for Mumbai`}
                   width={800}
                   height={600}
                   loading="lazy"

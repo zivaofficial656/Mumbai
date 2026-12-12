@@ -17,12 +17,12 @@ export const LocationDetailsPage: React.FC = () => {
     return (
       <div className="max-w-4xl mx-auto px-4 py-20 text-center">
         <h2 className="font-serif text-3xl font-bold text-black mb-4">Location Not Found</h2>
-        <p className="text-black text-sm mb-6 font-normal">The requested Bangalore location could not be located.</p>
+        <p className="text-black text-sm mb-6 font-normal">The requested Mumbai location could not be located.</p>
         <Link
           to="/locations"
           className="px-6 py-3 bg-burgundy text-white rounded-full text-xs font-bold uppercase tracking-widest"
         >
-          View All Bangalore Locations
+          View All Mumbai Locations
         </Link>
       </div>
     );
@@ -44,7 +44,7 @@ export const LocationDetailsPage: React.FC = () => {
         <div className="lg:col-span-7 space-y-4">
           <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-burgundy-50 border border-burgundy-200 text-xs font-bold text-burgundy uppercase tracking-wider">
             <MapPin className="w-3.5 h-3.5 text-burgundy" />
-            <span>Bengaluru Enclave Guide</span>
+            <span>Mumbai Location Guide</span>
           </div>
 
           <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-black leading-tight">
@@ -78,7 +78,7 @@ export const LocationDetailsPage: React.FC = () => {
         <div className="lg:col-span-5 relative rounded-3xl overflow-hidden aspect-[16/11] bg-neutral-900 border border-borderCream shadow-md flex items-center justify-center">
           <img
             src={location.image}
-            alt={`${location.name}, Bengaluru companionship enclave — ${location.tagline}`}
+            alt={`${location.name}, Mumbai companionship location — ${location.tagline}`}
             width={800}
             height={550}
             loading="eager"

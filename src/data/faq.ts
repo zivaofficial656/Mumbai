@@ -35,7 +35,7 @@ export const FAQ_DATA: FAQItem[] = [
     id: 'faq-6',
     category: 'booking',
     question: 'What is the policy regarding travel companionship and overnight stays?',
-    answer: 'For regional getaways (such as Coorg, Chikmagalur, or Kabini), separate private suites or rooms for the client and companion are strictly mandatory. All travel arrangements, flights, accommodation, and meals are coordinated beforehand with complete mutual consent.'
+    answer: 'For regional getaways (such as Alibaug, Lonavala, or Mahabaleshwar), separate private suites or rooms for the client and companion are strictly mandatory. All travel arrangements, flights, accommodation, and meals are coordinated beforehand with complete mutual consent.'
   },
   {
     id: 'faq-7',
@@ -59,6 +59,6 @@ export const FAQ_DATA: FAQItem[] = [
     id: 'faq-10',
     category: 'safety',
     question: 'How do companions report safety concerns or request profile removal?',
-    answer: 'Any listed individual can request instant profile removal, suspension, or report misconduct 24/7 by contacting our Dedicated Support & Safety Desk at safety@bangalore-elite.in.'
+    answer: 'Any listed individual can request instant profile removal, suspension, or report misconduct 24/7 by contacting our Dedicated Support & Safety Desk at safety@love.in.'
   }
 ];

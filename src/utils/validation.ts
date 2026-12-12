@@ -5,7 +5,7 @@ export const enquiryFormSchema = z.object({
   email: z.string().email('Please enter a valid email address'),
   phone: z.string().regex(/^[0-9+ -]{10,15}$/, 'Please enter a valid phone number (10-15 digits)'),
   companionId: z.string().optional(),
-  location: z.string().min(1, 'Please select a preferred Bangalore location'),
+  location: z.string().min(1, 'Please select a preferred Mumbai location'),
   category: z.string().min(1, 'Please select a companionship category'),
   date: z.string().min(1, 'Please select a preferred date'),
   timeSlot: z.string().optional(),

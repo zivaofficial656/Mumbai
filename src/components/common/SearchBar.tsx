@@ -117,7 +117,7 @@ export const SearchBar: React.FC<SearchBarProps> = ({
             onChange={(e) => setLocation(e.target.value)}
             className="w-full pl-12 pr-8 py-3.5 bg-ivory-50 border border-borderCream rounded-2xl text-xs sm:text-sm text-black appearance-none focus:outline-none focus:border-burgundy focus:ring-1 focus:ring-burgundy transition-all cursor-pointer truncate font-medium"
           >
-            <option value="all">Bangalore Locations</option>
+            <option value="all">Mumbai Locations</option>
             {LOCATIONS_DATA.map((loc) => (
               <option key={loc.id} value={loc.slug}>
                 {loc.name}

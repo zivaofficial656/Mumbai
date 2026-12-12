@@ -35,7 +35,7 @@ export const ServicesPage: React.FC = () => {
         <SectionHeading
           subtitle="Curated Social Engagements"
           title="Companionship Experiences"
-          description="Explore our bespoke accompaniment offerings across Bengaluru. Every service is governed by strict mutual respect, platonic decorum, and total discretion."
+          description="Explore our bespoke accompaniment offerings across Mumbai. Every service is governed by strict mutual respect, platonic decorum, and total discretion."
           align="left"
         />
       </div>
@@ -52,7 +52,7 @@ export const ServicesPage: React.FC = () => {
               <div className="relative h-52 rounded-2xl overflow-hidden mb-5 bg-neutral-900 border border-borderCream flex items-center justify-center">
                 <img
                   src={srv.image}
-                  alt={`${srv.title} — ${srv.subtitle} in Bengaluru`}
+                  alt={`${srv.title} — ${srv.subtitle} in Mumbai`}
                   width={800}
                   height={600}
                   loading="lazy"

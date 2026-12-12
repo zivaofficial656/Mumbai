@@ -31,7 +31,7 @@ export const ContactCTA: React.FC<ContactCTAProps> = ({ onOpenEnquiry }) => {
         </h2>
 
         <p className="text-base sm:text-lg text-ivory/95 max-w-2xl mx-auto mb-10 leading-relaxed font-normal">
-          Whether you are hosting international delegates in Whitefield, planning a milestone dinner along Lavelle Road, or attending an art gala at UB City, our confidential concierge is at your service.
+          Whether you are hosting international delegates in Lower Parel, planning a milestone dinner in Bandra, or attending an art evening in Juhu, our confidential concierge is at your service.
         </p>
 
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4">

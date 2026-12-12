@@ -8,7 +8,7 @@ export const HowItWorks: React.FC = () => {
     {
       step: 'I',
       title: 'Explore Curated Profiles',
-      description: 'Filter through our glamorous portfolio of companions across Bangalore by neighborhood (Indiranagar, Koramangala, MG Road, etc.) and engagement format.',
+      description: 'Filter through our glamorous portfolio of companions across Mumbai by neighborhood (Andheri, Bandra, Juhu, Lower Parel, etc.) and engagement format.',
       icon: <Search className="w-6 h-6 text-burgundy" />,
     },
     {
@@ -31,7 +31,7 @@ export const HowItWorks: React.FC = () => {
         <SectionHeading
           subtitle="Three-Step Protocol"
           title="How to Engage"
-          description="Connecting with distinguished adult companionship in Bengaluru is effortless, discreet, and structured for complete peace of mind."
+          description="Connecting with distinguished adult companionship in Mumbai is effortless, discreet, and structured for complete peace of mind."
         />
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 relative">

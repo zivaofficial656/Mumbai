@@ -10,17 +10,17 @@ export const siteImages = {
   logo: BRAND_LOGO,
 
   // Hero & Editorial Spotlights
-  hero: '/images/bengaluru-companion-royal-blue-polka-dot-portrait.webp',
-  about: '/images/bengaluru-companion-boutique-lounge-casual.webp',
-  spotlight: '/images/bengaluru-companion-white-evening-gown-gala.webp',
+  hero: '/images/mumbai-companion-royal-blue-polka-dot-portrait.webp',
+  about: '/images/mumbai-companion-boutique-lounge-casual.webp',
+  spotlight: '/images/mumbai-companion-white-evening-gown-gala.webp',
 
   // Featured Companion Profiles
   companions: {
     aanya: {
-      primary: '/images/bengaluru-companion-royal-blue-polka-dot-portrait.webp',
+      primary: '/images/mumbai-companion-royal-blue-polka-dot-portrait.webp',
       gallery: [
-        '/images/bengaluru-companion-royal-blue-polka-dot-portrait.webp',
-        '/images/bengaluru-companion-evening-lounge-portrait.webp',
+        '/images/mumbai-companion-royal-blue-polka-dot-portrait.webp',
+        '/images/mumbai-companion-evening-lounge-portrait.webp',
         '/images/s3.jpg',
         '/images/s4.jpg',
       ],
@@ -30,10 +30,10 @@ export const siteImages = {
       gallery: ['/images/s27.jpg', '/images/s28.jpg', '/images/s29.jpg', '/images/s30.jpg'],
     },
     suhana: {
-      primary: '/images/bengaluru-companion-white-evening-gown-gala.webp',
+      primary: '/images/mumbai-companion-white-evening-gown-gala.webp',
       gallery: [
-        '/images/bengaluru-companion-white-evening-gown-gala.webp',
-        '/images/bengaluru-companion-contemporary-street-style.webp',
+        '/images/mumbai-companion-white-evening-gown-gala.webp',
+        '/images/mumbai-companion-contemporary-street-style.webp',
         '/images/s34.jpg',
         '/images/s35.jpg',
       ],
@@ -47,19 +47,19 @@ export const siteImages = {
       gallery: ['/images/s51.jpg', '/images/s52.jpg', '/images/s53.jpg', '/images/s55.jpg'],
     },
     kavya: {
-      primary: '/images/bengaluru-companion-pink-kurti-balcony-portrait.webp',
+      primary: '/images/mumbai-companion-pink-kurti-balcony-portrait.webp',
       gallery: [
-        '/images/bengaluru-companion-pink-kurti-balcony-portrait.webp',
-        '/images/bengaluru-companion-jayanagar-ethnic-portrait.webp',
-        '/images/bengaluru-companion-heritage-terrace-lifestyle.webp',
+        '/images/mumbai-companion-pink-kurti-balcony-portrait.webp',
+        '/images/mumbai-companion-thane-ethnic-portrait.webp',
+        '/images/mumbai-companion-heritage-terrace-lifestyle.webp',
         '/images/s60.jpg',
       ],
     },
     natasha: {
-      primary: '/images/bengaluru-companion-boutique-lounge-casual.webp',
+      primary: '/images/mumbai-companion-boutique-lounge-casual.webp',
       gallery: [
-        '/images/bengaluru-companion-boutique-lounge-casual.webp',
-        '/images/bengaluru-companion-indiranagar-cafe-portrait.webp',
+        '/images/mumbai-companion-boutique-lounge-casual.webp',
+        '/images/mumbai-companion-bandra-cafe-portrait.webp',
         '/images/s62.jpg',
         '/images/s66.jpg',
       ],
@@ -72,34 +72,36 @@ export const siteImages = {
 
   // Companionship Categories
   categories: {
-    independent: '/images/bengaluru-companion-contemporary-street-style.webp',
-    social: '/images/bengaluru-companion-indiranagar-cafe-portrait.webp',
+    independent: '/images/mumbai-companion-contemporary-street-style.webp',
+    social: '/images/mumbai-companion-bandra-cafe-portrait.webp',
     travel: '/images/s14.jpg',
-    dinner: '/images/bengaluru-companion-boutique-lounge-casual.webp',
-    event: '/images/bengaluru-companion-white-evening-gown-gala.webp',
+    dinner: '/images/mumbai-companion-boutique-lounge-casual.webp',
+    event: '/images/mumbai-companion-white-evening-gown-gala.webp',
     professional: '/images/s15.jpg',
   },
 
-  // Bangalore Enclaves & Locations
+  // Mumbai Service Locations
   locations: {
-    indiranagar: '/images/bengaluru-companion-evening-lounge-portrait.webp',
-    koramangala: '/images/s6.jpg',
-    hsrLayout: '/images/s7.jpg',
-    whitefield: '/images/s8.jpg',
-    mgRoad: '/images/s9.jpg',
-    jayanagar: '/images/bengaluru-companion-jayanagar-ethnic-portrait.webp',
-    marathahalli: '/images/s12.jpg',
-    electronicCity: '/images/s13.jpg',
+    andheri: '/images/s7.jpg',
+    bandra: '/images/mumbai-companion-evening-lounge-portrait.webp',
+    juhu: '/images/s9.jpg',
+    powai: '/images/s6.jpg',
+    goregaon: '/images/s12.jpg',
+    malad: '/images/s16.jpg',
+    borivali: '/images/s18.jpg',
+    thane: '/images/mumbai-companion-thane-ethnic-portrait.webp',
+    vashi: '/images/s13.jpg',
+    lowerParel: '/images/s8.jpg',
   },
 
   // Bespoke Services
   services: {
-    fineDining: '/images/bengaluru-companion-indiranagar-cafe-portrait.webp',
-    socialGalas: '/images/bengaluru-companion-white-evening-gown-gala.webp',
+    fineDining: '/images/mumbai-companion-bandra-cafe-portrait.webp',
+    socialGalas: '/images/mumbai-companion-white-evening-gown-gala.webp',
     corporateHospitality: '/images/s22.jpg',
-    culturalHeritage: '/images/bengaluru-companion-pink-kurti-balcony-portrait.webp',
+    culturalHeritage: '/images/mumbai-companion-pink-kurti-balcony-portrait.webp',
     weekendRetreats: '/images/s24.jpg',
-    privateCelebrations: '/images/bengaluru-companion-heritage-terrace-lifestyle.webp',
+    privateCelebrations: '/images/mumbai-companion-heritage-terrace-lifestyle.webp',
   },
 
   // Editorial Guides
@@ -112,15 +114,15 @@ export const siteImages = {
 
   // Additional Local Roster Images (for extended gallery/roster)
   allAvailableImages: [
-    '/images/bengaluru-companion-boutique-lounge-casual.webp',
-    '/images/bengaluru-companion-contemporary-street-style.webp',
-    '/images/bengaluru-companion-evening-lounge-portrait.webp',
-    '/images/bengaluru-companion-heritage-terrace-lifestyle.webp',
-    '/images/bengaluru-companion-indiranagar-cafe-portrait.webp',
-    '/images/bengaluru-companion-jayanagar-ethnic-portrait.webp',
-    '/images/bengaluru-companion-pink-kurti-balcony-portrait.webp',
-    '/images/bengaluru-companion-royal-blue-polka-dot-portrait.webp',
-    '/images/bengaluru-companion-white-evening-gown-gala.webp',
+    '/images/mumbai-companion-boutique-lounge-casual.webp',
+    '/images/mumbai-companion-contemporary-street-style.webp',
+    '/images/mumbai-companion-evening-lounge-portrait.webp',
+    '/images/mumbai-companion-heritage-terrace-lifestyle.webp',
+    '/images/mumbai-companion-bandra-cafe-portrait.webp',
+    '/images/mumbai-companion-thane-ethnic-portrait.webp',
+    '/images/mumbai-companion-pink-kurti-balcony-portrait.webp',
+    '/images/mumbai-companion-royal-blue-polka-dot-portrait.webp',
+    '/images/mumbai-companion-white-evening-gown-gala.webp',
     '/images/kolkata-fun-club-indian-escort-in-kolkata-9360886_original.jpg',
     '/images/ravina-escort-in-kolkata-12363844_original.jpg',
     '/images/s1.webp',
