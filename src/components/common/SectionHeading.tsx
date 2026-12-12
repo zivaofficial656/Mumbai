@@ -1,4 +1,5 @@
 import React from 'react';
+import { BRAND_LOGO, BRAND_LOGO_SRCSET } from '../../data/images';
 
 interface SectionHeadingProps {
   subtitle?: string;
@@ -29,10 +30,12 @@ export const SectionHeading: React.FC<SectionHeadingProps> = ({
         <div className="flex items-center gap-2 mb-3">
           <span className="w-5 h-[1px] bg-gold-500"></span>
           <img
-            src="/images/Love Lady Heart Silhouette Logo.png"
+            src={BRAND_LOGO}
+            srcSet={BRAND_LOGO_SRCSET}
+            sizes="14px"
             alt="Love decorative emblem"
-            width={1536}
-            height={1024}
+            width={160}
+            height={107}
             loading="lazy"
             decoding="async"
             className="w-3.5 h-3.5 object-contain object-center inline-block"

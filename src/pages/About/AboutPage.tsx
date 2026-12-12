@@ -1,9 +1,9 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { ShieldCheck, HeartHandshake, Eye, Sparkles, Lock, ArrowRight } from 'lucide-react';
+import { ShieldCheck, HeartHandshake, Eye, Lock, ArrowRight } from 'lucide-react';
 import { Breadcrumb } from '../../components/common/Breadcrumb';
 import { SectionHeading } from '../../components/common/SectionHeading';
-import { siteImages } from '../../data/images';
+import { siteImages, BRAND_LOGO, BRAND_LOGO_SRCSET, getResponsiveSrcSet } from '../../data/images';
 
 export const AboutPage: React.FC = () => {
   return (
@@ -15,10 +15,12 @@ export const AboutPage: React.FC = () => {
         <div className="lg:col-span-7 space-y-6">
           <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-white border border-gold-400 text-black text-xs font-bold uppercase tracking-wider shadow-sm">
             <img
-              src="/images/Love Lady Heart Silhouette Logo.png"
+              src={BRAND_LOGO}
+              srcSet={BRAND_LOGO_SRCSET}
+              sizes="20px"
               alt="Love Mumbai Companionship Directory emblem"
-              width={1536}
-              height={1024}
+              width={160}
+              height={107}
               loading="eager"
               decoding="async"
               className="w-5 h-5 object-contain object-center"
@@ -60,6 +62,8 @@ export const AboutPage: React.FC = () => {
             <div className="relative w-full flex-1 overflow-hidden flex items-center justify-center">
               <img
                 src={siteImages.about}
+                srcSet={getResponsiveSrcSet(siteImages.about)}
+                sizes="(max-width: 1024px) 400px, 500px"
                 alt="Love Mumbai boutique lounge lifestyle and cultural dining companionship"
                 width={736}
                 height={920}

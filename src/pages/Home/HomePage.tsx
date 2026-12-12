@@ -1,6 +1,6 @@
-import React, { useState } from 'react';
+import React, { useState, lazy, Suspense } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, Sparkles, Star, MapPin, Shield, MessageCircle, Phone } from 'lucide-react';
+import { ArrowRight, Sparkles, MapPin, MessageCircle } from 'lucide-react';
 import { HeroSection } from '../../components/home/HeroSection';
 import { WhyChooseUs } from '../../components/home/WhyChooseUs';
 import { HowItWorks } from '../../components/home/HowItWorks';
@@ -12,12 +12,16 @@ import { ProfileCard } from '../../components/profiles/ProfileCard';
 import { LocationCard } from '../../components/locations/LocationCard';
 import { CategoryCard } from '../../components/categories/CategoryCard';
 import { LocationPillsBar } from '../../components/common/LocationPillsBar';
-import { EnquiryModal } from '../../components/forms/EnquiryModal';
 import { COMPANIONS_DATA } from '../../data/companions';
 import { LOCATIONS_DATA } from '../../data/locations';
 import { CATEGORIES_DATA } from '../../data/categories';
 import { FAQ_DATA } from '../../data/faq';
-import { IMAGE_MANIFEST, TOTAL_MANIFEST_IMAGES } from '../../data/imageManifest';
+import { GALLERY_PREVIEW_IMAGES, TOTAL_MANIFEST_IMAGES } from '../../data/galleryPreview';
+import { BRAND_LOGO, BRAND_LOGO_SRCSET, getResponsiveSrcSet } from '../../data/images';
+
+const EnquiryModal = lazy(() =>
+  import('../../components/forms/EnquiryModal').then((m) => ({ default: m.EnquiryModal }))
+);
 
 export const HomePage: React.FC = () => {
   const [isEnquiryModalOpen, setIsEnquiryModalOpen] = useState(false);
@@ -75,7 +79,7 @@ export const HomePage: React.FC = () => {
               href="https://wa.me/919876543210?text=Hello%20Love,%20I%20would%20like%20to%20check%20availability%20for%20today."
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-[#25D366] hover:bg-[#20ba59] text-white text-xs font-bold uppercase tracking-wider transition-all shadow-sm"
+              className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-[#127A3E] hover:bg-[#0E6332] text-white text-xs font-bold uppercase tracking-wider transition-all shadow-sm"
             >
               <MessageCircle className="w-3.5 h-3.5 fill-white" />
               <span>Instant WhatsApp</span>
@@ -123,7 +127,7 @@ export const HomePage: React.FC = () => {
                   href="https://wa.me/919876543210?text=Hello%20Love%20Concierge,%20I%20would%20like%20to%20consult%20regarding%20an%20upcoming%20engagement."
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="px-8 py-3.5 bg-[#25D366] hover:bg-[#20ba59] text-white font-bold text-xs uppercase tracking-widest rounded-full transition-all shadow-md flex items-center gap-2"
+                  className="px-8 py-3.5 bg-[#127A3E] hover:bg-[#0E6332] text-white font-bold text-xs uppercase tracking-widest rounded-full transition-all shadow-md flex items-center gap-2"
                 >
                   <MessageCircle className="w-4 h-4 fill-white" />
                   <span>Chat on WhatsApp</span>
@@ -141,10 +145,12 @@ export const HomePage: React.FC = () => {
               <div className="w-40 h-40 rounded-full border-2 border-gold-400/60 flex items-center justify-center p-2">
                 <div className="w-full h-full rounded-full bg-white flex flex-col items-center justify-center text-center p-3 border border-gold-300 shadow-xl overflow-hidden">
                   <img
-                    src="/images/Love Lady Heart Silhouette Logo.png"
+                    src={BRAND_LOGO}
+                    srcSet={BRAND_LOGO_SRCSET}
+                    sizes="80px"
                     alt="Love Mumbai Companionship Directory seal"
-                    width={1536}
-                    height={1024}
+                    width={160}
+                    height={107}
                     loading="lazy"
                     decoding="async"
                     className="w-20 h-20 object-contain object-center"
@@ -217,7 +223,7 @@ export const HomePage: React.FC = () => {
         </div>
 
         <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
-          {IMAGE_MANIFEST.slice(0, 6).map((img) => (
+          {GALLERY_PREVIEW_IMAGES.map((img) => (
             <Link
               key={img.id}
               to="/gallery"
@@ -225,9 +231,11 @@ export const HomePage: React.FC = () => {
             >
               <img
                 src={img.path}
+                srcSet={getResponsiveSrcSet(img.path)}
+                sizes="(max-width: 640px) 180px, (max-width: 1024px) 220px, 190px"
                 alt={img.alt}
-                width={600}
-                height={800}
+                width={300}
+                height={400}
                 loading="lazy"
                 decoding="async"
                 className="w-full h-full object-contain object-center transition-transform duration-500 group-hover:scale-105"
@@ -264,11 +272,15 @@ export const HomePage: React.FC = () => {
       {/* 11. Contact CTA */}
       <ContactCTA onOpenEnquiry={() => setIsEnquiryModalOpen(true)} />
 
-      {/* Global Enquiry Modal */}
-      <EnquiryModal
-        isOpen={isEnquiryModalOpen}
-        onClose={() => setIsEnquiryModalOpen(false)}
-      />
+      {/* Global Enquiry Modal (lazy-loaded only when opened) */}
+      {isEnquiryModalOpen && (
+        <Suspense fallback={null}>
+          <EnquiryModal
+            isOpen={isEnquiryModalOpen}
+            onClose={() => setIsEnquiryModalOpen(false)}
+          />
+        </Suspense>
+      )}
     </div>
   );
 };

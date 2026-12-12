@@ -3,6 +3,7 @@ const path = require('path');
 
 const IMAGES_DIR = path.join(__dirname, '..', 'public', 'images');
 const OUTPUT_FILE = path.join(__dirname, '..', 'src', 'data', 'imageManifest.ts');
+const PREVIEW_OUTPUT_FILE = path.join(__dirname, '..', 'src', 'data', 'galleryPreview.ts');
 
 const IMAGE_EXTENSIONS = new Set(['.jpg', '.jpeg', '.png', '.webp', '.avif', '.gif', '.svg']);
 
@@ -115,6 +116,8 @@ function generateManifest() {
   const allEntries = fs.readdirSync(IMAGES_DIR);
   const imageFiles = allEntries
     .filter((file) => {
+      const fullPath = path.join(IMAGES_DIR, file);
+      if (!fs.statSync(fullPath).isFile()) return false;
       const ext = path.extname(file).toLowerCase();
       return IMAGE_EXTENSIONS.has(ext);
     })
@@ -179,6 +182,18 @@ export const getImagesByCategory = (category: ManifestImage['category']): Manife
   }
 
   fs.writeFileSync(OUTPUT_FILE, fileContent, 'utf-8');
+
+  const previewContent = `/**
+ * AUTO-GENERATED FILE — DO NOT EDIT DIRECTLY
+ * Lightweight 6-item preview slice for HomePage to avoid bundling the full manifest.
+ */
+import type { ManifestImage } from './imageManifest';
+
+export const GALLERY_PREVIEW_IMAGES: ManifestImage[] = ${JSON.stringify(manifest.slice(0, 6), null, 2)};
+
+export const TOTAL_MANIFEST_IMAGES = ${manifest.length};
+`;
+  fs.writeFileSync(PREVIEW_OUTPUT_FILE, previewContent, 'utf-8');
   console.log(`Successfully generated image manifest at: ${OUTPUT_FILE} (${manifest.length} images)`);
 }
 

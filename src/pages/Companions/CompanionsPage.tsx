@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { useSearchParams } from 'react-router-dom';
-import { Search, MapPin, Tag, SlidersHorizontal, RefreshCcw, Sparkles } from 'lucide-react';
+import { Search, MapPin, Tag, SlidersHorizontal, RefreshCcw } from 'lucide-react';
 import { COMPANIONS_DATA } from '../../data/companions';
 import { LOCATIONS_DATA } from '../../data/locations';
 import { CATEGORIES_DATA } from '../../data/categories';
@@ -105,6 +105,7 @@ export const CompanionsPage: React.FC = () => {
             <select
               value={selectedLocation}
               onChange={(e) => setSelectedLocation(e.target.value)}
+              aria-label="Filter by Mumbai Location"
               className="w-full pl-10 pr-8 py-3 bg-ivory-50 border border-borderCream rounded-2xl text-xs sm:text-sm text-black appearance-none focus:outline-none focus:border-burgundy focus:ring-1 focus:ring-burgundy cursor-pointer truncate font-medium"
             >
               <option value="all">All Mumbai Locations</option>
@@ -122,6 +123,7 @@ export const CompanionsPage: React.FC = () => {
             <select
               value={selectedCategory}
               onChange={(e) => setSelectedCategory(e.target.value)}
+              aria-label="Filter by Engagement Category"
               className="w-full pl-10 pr-8 py-3 bg-ivory-50 border border-borderCream rounded-2xl text-xs sm:text-sm text-black appearance-none focus:outline-none focus:border-burgundy focus:ring-1 focus:ring-burgundy cursor-pointer truncate font-medium"
             >
               <option value="all">All Engagement Categories</option>

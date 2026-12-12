@@ -2,7 +2,8 @@ import React from 'react';
 import { Breadcrumb } from '../../components/common/Breadcrumb';
 import { SectionHeading } from '../../components/common/SectionHeading';
 import { ContactForm } from '../../components/forms/ContactForm';
-import { MapPin, Mail, Clock, ShieldCheck, AlertCircle, Sparkles } from 'lucide-react';
+import { MapPin, Mail, Clock, ShieldCheck, AlertCircle } from 'lucide-react';
+import { BRAND_LOGO, BRAND_LOGO_SRCSET } from '../../data/images';
 
 export const ContactPage: React.FC = () => {
   return (
@@ -25,10 +26,12 @@ export const ContactPage: React.FC = () => {
             <div className="flex items-center gap-3">
               <div className="w-10 h-10 rounded-full bg-white border border-gold-400 p-0.5 flex items-center justify-center shadow-sm overflow-hidden flex-shrink-0">
                 <img
-                  src="/images/Love Lady Heart Silhouette Logo.png"
+                  src={BRAND_LOGO}
+                  srcSet={BRAND_LOGO_SRCSET}
+                  sizes="40px"
                   alt="Love Concierge Desk emblem"
-                  width={1536}
-                  height={1024}
+                  width={160}
+                  height={107}
                   loading="lazy"
                   decoding="async"
                   className="w-full h-full object-contain object-center"

@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { Search, MapPin, Tag, ArrowRight, Sparkles } from 'lucide-react';
+import { Search, MapPin, Tag, ArrowRight } from 'lucide-react';
 import { LOCATIONS_DATA } from '../../data/locations';
 import { CATEGORIES_DATA } from '../../data/categories';
 
@@ -55,6 +55,7 @@ export const SearchBar: React.FC<SearchBarProps> = ({
           <select
             value={location}
             onChange={(e) => setLocation(e.target.value)}
+            aria-label="Filter by Mumbai Location"
             className="w-full pl-10 pr-8 py-2.5 bg-ivory-100 rounded-xl text-xs sm:text-sm text-black appearance-none focus:outline-none focus:ring-1 focus:ring-burgundy cursor-pointer font-medium"
           >
             <option value="all">All Enclaves</option>
@@ -70,6 +71,7 @@ export const SearchBar: React.FC<SearchBarProps> = ({
           <select
             value={category}
             onChange={(e) => setCategory(e.target.value)}
+            aria-label="Filter by Companionship Category"
             className="w-full pl-10 pr-8 py-2.5 bg-ivory-100 rounded-xl text-xs sm:text-sm text-black appearance-none focus:outline-none focus:ring-1 focus:ring-burgundy cursor-pointer font-medium"
           >
             <option value="all">All Categories</option>
@@ -115,6 +117,7 @@ export const SearchBar: React.FC<SearchBarProps> = ({
           <select
             value={location}
             onChange={(e) => setLocation(e.target.value)}
+            aria-label="Filter by Mumbai Location"
             className="w-full pl-12 pr-8 py-3.5 bg-ivory-50 border border-borderCream rounded-2xl text-xs sm:text-sm text-black appearance-none focus:outline-none focus:border-burgundy focus:ring-1 focus:ring-burgundy transition-all cursor-pointer truncate font-medium"
           >
             <option value="all">Mumbai Locations</option>
@@ -132,6 +135,7 @@ export const SearchBar: React.FC<SearchBarProps> = ({
           <select
             value={category}
             onChange={(e) => setCategory(e.target.value)}
+            aria-label="Filter by Companionship Category"
             className="w-full pl-12 pr-8 py-3.5 bg-ivory-50 border border-borderCream rounded-2xl text-xs sm:text-sm text-black appearance-none focus:outline-none focus:border-burgundy focus:ring-1 focus:ring-burgundy transition-all cursor-pointer truncate font-medium"
           >
             <option value="all">Companionship Category</option>

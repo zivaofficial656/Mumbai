@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
-import { ShieldAlert, Check, AlertCircle, Sparkles } from 'lucide-react';
+import { Check, Sparkles } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import { BRAND_LOGO, BRAND_LOGO_SRCSET } from '../../data/images';
 
 export const AgeVerificationBanner: React.FC = () => {
   const [hasAcknowledged, setHasAcknowledged] = useState<boolean>(true);
@@ -30,10 +31,12 @@ export const AgeVerificationBanner: React.FC = () => {
         <div className="flex items-center gap-3.5 mb-5 mt-1">
           <div className="w-14 h-14 rounded-full bg-white border border-gold-400 p-1 flex items-center justify-center flex-shrink-0 shadow-md overflow-hidden">
             <img
-              src="/images/Love Lady Heart Silhouette Logo.png"
+              src={BRAND_LOGO}
+              srcSet={BRAND_LOGO_SRCSET}
+              sizes="48px"
               alt="Love 18+ Adult Directory emblem"
-              width={1536}
-              height={1024}
+              width={160}
+              height={107}
               loading="eager"
               decoding="async"
               className="w-full h-full object-contain object-center"

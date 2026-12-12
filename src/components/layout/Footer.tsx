@@ -1,7 +1,8 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { ShieldCheck, Mail, MapPin, AlertCircle, Sparkles } from 'lucide-react';
+import { Mail, MapPin, AlertCircle, Sparkles } from 'lucide-react';
 import { LOCATIONS_DATA } from '../../data/locations';
+import { BRAND_LOGO, BRAND_LOGO_SRCSET } from '../../data/images';
 
 export const Footer: React.FC = () => {
   return (
@@ -12,10 +13,12 @@ export const Footer: React.FC = () => {
           <div className="lg:col-span-2 space-y-5">
             <Link to="/" className="inline-block group focus:outline-none" aria-label="Love">
               <img
-                src="/images/Love Lady Heart Silhouette Logo.png"
+                src={BRAND_LOGO}
+                srcSet={BRAND_LOGO_SRCSET}
+                sizes="84px"
                 alt="Love — Mumbai Luxury Companionship Directory logo"
-                width={1536}
-                height={1024}
+                width={160}
+                height={107}
                 loading="lazy"
                 decoding="async"
                 className="h-12 sm:h-14 w-auto object-contain object-left group-hover:opacity-90 transition-opacity"
@@ -42,9 +45,9 @@ export const Footer: React.FC = () => {
 
           {/* Directory Navigation */}
           <div>
-            <h4 className="font-serif text-base font-bold text-black mb-4 uppercase tracking-widest text-xs">
+            <h2 className="font-serif font-bold text-black mb-4 uppercase tracking-widest text-xs">
               Directory
-            </h4>
+            </h2>
             <ul className="space-y-2.5 text-xs sm:text-sm text-black font-medium">
               <li>
                 <Link to="/companions" className="text-black hover:text-burgundy transition-colors">
@@ -91,9 +94,9 @@ export const Footer: React.FC = () => {
 
           {/* Enclaves */}
           <div>
-            <h4 className="font-serif text-base font-bold text-black mb-4 uppercase tracking-widest text-xs">
+            <h2 className="font-serif font-bold text-black mb-4 uppercase tracking-widest text-xs">
               Mumbai Service Locations
-            </h4>
+            </h2>
             <ul className="space-y-2.5 text-xs sm:text-sm text-black font-medium">
               {LOCATIONS_DATA.map((loc) => (
                 <li key={loc.id}>
@@ -119,9 +122,9 @@ export const Footer: React.FC = () => {
 
           {/* Concierge & Safety Desk */}
           <div>
-            <h4 className="font-serif text-base font-bold text-black mb-4 uppercase tracking-widest text-xs">
+            <h2 className="font-serif font-bold text-black mb-4 uppercase tracking-widest text-xs">
               Concierge & Safety
-            </h4>
+            </h2>
             <ul className="space-y-2.5 text-xs sm:text-sm text-black font-medium mb-6">
               <li>
                 <Link to="/contact" className="text-black hover:text-burgundy transition-colors">

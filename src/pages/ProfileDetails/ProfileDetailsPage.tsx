@@ -3,7 +3,6 @@ import { useParams, Link, useNavigate } from 'react-router-dom';
 import { 
   MapPin, 
   Star, 
-  ShieldCheck, 
   CheckCircle2, 
   Clock, 
   Globe, 
@@ -16,6 +15,7 @@ import {
   Phone
 } from 'lucide-react';
 import { COMPANIONS_DATA } from '../../data/companions';
+import { BRAND_LOGO, BRAND_LOGO_SRCSET } from '../../data/images';
 import { Breadcrumb } from '../../components/common/Breadcrumb';
 import { ProfileCard } from '../../components/profiles/ProfileCard';
 import { EnquiryModal } from '../../components/forms/EnquiryModal';
@@ -148,7 +148,7 @@ export const ProfileDetailsPage: React.FC = () => {
                 href={whatsappUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex-1 py-3 px-4 rounded-full bg-[#25D366] hover:bg-[#20ba59] text-white font-bold text-xs uppercase tracking-wider transition-all shadow-sm flex items-center justify-center gap-2"
+                className="flex-1 py-3 px-4 rounded-full bg-[#127A3E] hover:bg-[#0E6332] text-white font-bold text-xs uppercase tracking-wider transition-all shadow-sm flex items-center justify-center gap-2"
               >
                 <MessageCircle className="w-4 h-4 fill-white" />
                 <span>Chat on WhatsApp</span>
@@ -167,10 +167,12 @@ export const ProfileDetailsPage: React.FC = () => {
           <div className="bg-ivory-100 rounded-3xl p-5 border border-gold-300 space-y-2">
             <div className="flex items-center gap-2 text-xs font-bold text-burgundy uppercase tracking-wider">
               <img
-                src="/images/Love Lady Heart Silhouette Logo.png"
+                src={BRAND_LOGO}
+                srcSet={BRAND_LOGO_SRCSET}
+                sizes="20px"
                 alt="Love directory verification emblem"
-                width={1536}
-                height={1024}
+                width={160}
+                height={107}
                 loading="lazy"
                 decoding="async"
                 className="w-5 h-5 object-contain object-center"
@@ -241,7 +243,7 @@ export const ProfileDetailsPage: React.FC = () => {
                 href={whatsappUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex-1 py-3.5 px-6 rounded-full bg-[#25D366] hover:bg-[#20ba59] text-white font-bold text-xs uppercase tracking-widest transition-all shadow-md flex items-center justify-center gap-2"
+                className="flex-1 py-3.5 px-6 rounded-full bg-[#127A3E] hover:bg-[#0E6332] text-white font-bold text-xs uppercase tracking-widest transition-all shadow-md flex items-center justify-center gap-2"
               >
                 <MessageCircle className="w-4 h-4 fill-white" />
                 <span>Book via WhatsApp</span>

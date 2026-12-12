@@ -1,7 +1,11 @@
-import React, { useState } from 'react';
+import React, { useState, lazy, Suspense } from 'react';
 import { Phone, MessageCircle } from 'lucide-react';
-import { EnquiryModal } from '../forms/EnquiryModal';
 import { TELEGRAM_URL, TelegramIcon } from '../common/SocialIcons';
+import { BRAND_LOGO, BRAND_LOGO_SRCSET } from '../../data/images';
+
+const EnquiryModal = lazy(() =>
+  import('../forms/EnquiryModal').then((m) => ({ default: m.EnquiryModal }))
+);
 
 export const FloatingContactDock: React.FC = () => {
   const [isModalOpen, setIsModalOpen] = useState(false);
@@ -21,7 +25,7 @@ export const FloatingContactDock: React.FC = () => {
             href={whatsappUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="flex-1 py-2.5 px-2.5 sm:px-3.5 rounded-full bg-[#25D366] hover:bg-[#20ba59] text-white text-[11px] sm:text-xs font-bold uppercase tracking-wider transition-all shadow-md flex items-center justify-center gap-1.5 group min-w-0"
+            className="flex-1 py-2.5 px-2.5 sm:px-3.5 rounded-full bg-[#127A3E] hover:bg-[#0E6332] text-white text-[11px] sm:text-xs font-bold uppercase tracking-wider transition-all shadow-md flex items-center justify-center gap-1.5 group min-w-0"
           >
             <MessageCircle className="w-4 h-4 fill-white flex-shrink-0" />
             <span className="truncate">
@@ -35,7 +39,7 @@ export const FloatingContactDock: React.FC = () => {
             href={TELEGRAM_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="flex-1 py-2.5 px-2.5 sm:px-3.5 rounded-full bg-[#0088cc] hover:bg-[#0077b5] text-white text-[11px] sm:text-xs font-bold uppercase tracking-wider transition-all shadow-md flex items-center justify-center gap-1.5 min-w-0"
+            className="flex-1 py-2.5 px-2.5 sm:px-3.5 rounded-full bg-[#006DA3] hover:bg-[#005885] text-white text-[11px] sm:text-xs font-bold uppercase tracking-wider transition-all shadow-md flex items-center justify-center gap-1.5 min-w-0"
             title="Message on Telegram (@Nitiya_online)"
             aria-label="Message on Telegram (@Nitiya_online)"
           >
@@ -60,10 +64,12 @@ export const FloatingContactDock: React.FC = () => {
             aria-label="Book Online Enquiry"
           >
             <img
-              src="/images/Love Lady Heart Silhouette Logo.png"
+              src={BRAND_LOGO}
+              srcSet={BRAND_LOGO_SRCSET}
+              sizes="40px"
               alt="Love Concierge Online Enquiry logo"
-              width={1536}
-              height={1024}
+              width={160}
+              height={107}
               loading="lazy"
               decoding="async"
               className="w-full h-full object-contain object-center"
@@ -72,11 +78,15 @@ export const FloatingContactDock: React.FC = () => {
         </div>
       </div>
 
-      {/* Global Enquiry Modal */}
-      <EnquiryModal
-        isOpen={isModalOpen}
-        onClose={() => setIsModalOpen(false)}
-      />
+      {/* Global Enquiry Modal (lazy-loaded only when opened) */}
+      {isModalOpen && (
+        <Suspense fallback={null}>
+          <EnquiryModal
+            isOpen={isModalOpen}
+            onClose={() => setIsModalOpen(false)}
+          />
+        </Suspense>
+      )}
     </>
   );
 };

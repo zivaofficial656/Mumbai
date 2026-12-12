@@ -1,6 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { PhoneCall, ShieldCheck, ArrowRight, Sparkles } from 'lucide-react';
+import { PhoneCall, ArrowRight } from 'lucide-react';
+import { BRAND_LOGO, BRAND_LOGO_SRCSET } from '../../data/images';
 
 interface ContactCTAProps {
   onOpenEnquiry?: () => void;
@@ -15,10 +16,12 @@ export const ContactCTA: React.FC<ContactCTAProps> = ({ onOpenEnquiry }) => {
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
         <div className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-gold-400/50 text-gold-300 text-xs font-semibold uppercase tracking-widest mb-6">
           <img
-            src="/images/Love Lady Heart Silhouette Logo.png"
+            src={BRAND_LOGO}
+            srcSet={BRAND_LOGO_SRCSET}
+            sizes="20px"
             alt="Love Private Concierge emblem"
-            width={1536}
-            height={1024}
+            width={160}
+            height={107}
             loading="lazy"
             decoding="async"
             className="w-5 h-5 object-contain object-center"

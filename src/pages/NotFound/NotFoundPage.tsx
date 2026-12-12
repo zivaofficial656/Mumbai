@@ -1,16 +1,19 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Home, Compass } from 'lucide-react';
+import { Home } from 'lucide-react';
+import { BRAND_LOGO, BRAND_LOGO_SRCSET } from '../../data/images';
 
 export const NotFoundPage: React.FC = () => {
   return (
     <div className="max-w-3xl mx-auto px-4 py-24 sm:py-32 text-center">
       <div className="w-20 h-20 rounded-full bg-white border border-gold-400 p-2 flex items-center justify-center mx-auto mb-6 shadow-md overflow-hidden">
         <img
-          src="/images/Love Lady Heart Silhouette Logo.png"
+          src={BRAND_LOGO}
+          srcSet={BRAND_LOGO_SRCSET}
+          sizes="80px"
           alt="Love Mumbai Companionship Directory emblem"
-          width={1536}
-          height={1024}
+          width={160}
+          height={107}
           loading="eager"
           decoding="async"
           className="w-full h-full object-contain object-center"

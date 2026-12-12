@@ -1,8 +1,8 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Sparkles, Shield, ArrowRight, Star, Heart } from 'lucide-react';
+import { ArrowRight, Star } from 'lucide-react';
 import { SearchBar } from '../common/SearchBar';
-import { siteImages } from '../../data/images';
+import { siteImages, BRAND_LOGO, BRAND_LOGO_SRCSET, getResponsiveSrcSet } from '../../data/images';
 
 export const HeroSection: React.FC = () => {
   return (
@@ -18,10 +18,13 @@ export const HeroSection: React.FC = () => {
           <div className="lg:col-span-7 space-y-6 sm:space-y-8 text-center lg:text-left">
             <div className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white border border-gold-400 text-black text-xs font-semibold tracking-wider uppercase shadow-sm">
               <img
-                src="/images/Love Lady Heart Silhouette Logo.png"
+                src={BRAND_LOGO}
+                srcSet={BRAND_LOGO_SRCSET}
+                sizes="20px"
                 alt="Love Mumbai Companionship Directory emblem"
-                width={1536}
-                height={1024}
+                width={160}
+                height={107}
+                loading="eager"
                 decoding="async"
                 className="w-5 h-5 object-contain object-center"
               />
@@ -81,10 +84,13 @@ export const HeroSection: React.FC = () => {
               <div className="relative rounded-[2.2rem] overflow-hidden shadow-2xl bg-neutral-900 border border-borderCream aspect-[4/5] flex items-center justify-center">
                 <img
                   src={siteImages.hero}
+                  srcSet={getResponsiveSrcSet(siteImages.hero)}
+                  sizes="(max-width: 1024px) 270px, 345px"
                   alt="Aanya Sharma, Mumbai editorial companion in royal blue polka-dot attire for fine dining and cultural evenings"
-                  width={899}
-                  height={1599}
+                  width={450}
+                  height={800}
                   loading="eager"
+                  fetchPriority="high"
                   decoding="async"
                   className="w-full h-full object-contain object-center"
                 />
@@ -92,10 +98,13 @@ export const HeroSection: React.FC = () => {
                 {/* Top Badge */}
                 <div className="absolute top-4 right-4 px-3.5 py-1.5 rounded-full bg-black/85 backdrop-blur-md border border-gold-400 text-xs font-semibold text-gold-300 flex items-center gap-2 shadow-md">
                   <img
-                    src="/images/Love Lady Heart Silhouette Logo.png"
+                    src={BRAND_LOGO}
+                    srcSet={BRAND_LOGO_SRCSET}
+                    sizes="16px"
                     alt="Love VIP Members Directory badge"
-                    width={1536}
-                    height={1024}
+                    width={160}
+                    height={107}
+                    loading="eager"
                     decoding="async"
                     className="w-4 h-4 object-contain object-center"
                   />
@@ -109,9 +118,9 @@ export const HeroSection: React.FC = () => {
                       <span className="text-[10px] uppercase font-bold tracking-widest text-burgundy block">
                         Featured Editorial Profile
                       </span>
-                      <h4 className="font-serif text-lg font-bold text-black">
+                      <p className="font-serif text-lg font-bold text-black">
                         Aanya Sharma, 26
-                      </h4>
+                      </p>
                       <p className="text-xs text-black font-medium">
                         Art Curator & Dinner Companion • Bandra
                       </p>

@@ -2,6 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { MapPin, Users, ArrowRight, Sparkles } from 'lucide-react';
 import { LocationItem } from '../../types';
+import { getResponsiveSrcSet } from '../../data/images';
 
 interface LocationCardProps {
   location: LocationItem;
@@ -18,9 +19,11 @@ export const LocationCard: React.FC<LocationCardProps> = ({ location, className 
       <div className="relative aspect-[16/11] overflow-hidden bg-neutral-900 flex items-center justify-center">
         <img
           src={location.image}
+          srcSet={getResponsiveSrcSet(location.image)}
+          sizes="(max-width: 640px) 380px, (max-width: 1024px) 300px, 298px"
           alt={`${location.name}, Mumbai companionship location — ${location.tagline}`}
-          width={800}
-          height={550}
+          width={400}
+          height={275}
           loading="lazy"
           decoding="async"
           className="w-full h-full object-contain object-center transition-transform duration-500 group-hover:scale-102"

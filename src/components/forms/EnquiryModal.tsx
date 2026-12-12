@@ -1,11 +1,12 @@
 import React, { useState } from 'react';
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
-import { X, CheckCircle2, ShieldCheck, AlertCircle, Sparkles } from 'lucide-react';
+import { X, ShieldCheck, AlertCircle, Sparkles } from 'lucide-react';
 import { enquiryFormSchema, EnquiryFormValues } from '../../utils/validation';
 import { enquiryService } from '../../services/enquiryService';
 import { LOCATIONS_DATA } from '../../data/locations';
 import { CATEGORIES_DATA } from '../../data/categories';
+import { BRAND_LOGO, BRAND_LOGO_SRCSET } from '../../data/images';
 
 interface EnquiryModalProps {
   isOpen: boolean;
@@ -92,10 +93,12 @@ export const EnquiryModal: React.FC<EnquiryModalProps> = ({
           <div className="text-center py-8">
             <div className="w-16 h-16 rounded-full bg-white border border-gold-400 p-1 flex items-center justify-center mx-auto mb-4 shadow-md overflow-hidden">
               <img
-                src="/images/Love Lady Heart Silhouette Logo.png"
+                src={BRAND_LOGO}
+                srcSet={BRAND_LOGO_SRCSET}
+                sizes="56px"
                 alt="Love Concierge enquiry confirmation emblem"
-                width={1536}
-                height={1024}
+                width={160}
+                height={107}
                 loading="lazy"
                 decoding="async"
                 className="w-full h-full object-contain object-center"
@@ -129,10 +132,12 @@ export const EnquiryModal: React.FC<EnquiryModalProps> = ({
             <div className="mb-6 flex items-start gap-3.5">
               <div className="w-12 h-12 rounded-full bg-white border border-gold-400 p-0.5 flex items-center justify-center flex-shrink-0 shadow-sm overflow-hidden mt-0.5">
                 <img
-                  src="/images/Love Lady Heart Silhouette Logo.png"
+                  src={BRAND_LOGO}
+                  srcSet={BRAND_LOGO_SRCSET}
+                  sizes="44px"
                   alt="Love Concierge emblem"
-                  width={1536}
-                  height={1024}
+                  width={160}
+                  height={107}
                   loading="lazy"
                   decoding="async"
                   className="w-full h-full object-contain object-center"

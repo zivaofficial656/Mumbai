@@ -11,6 +11,7 @@ import {
   CheckCircle2
 } from 'lucide-react';
 import { CategoryItem } from '../../types';
+import { getResponsiveSrcSet } from '../../data/images';
 
 interface CategoryCardProps {
   category: CategoryItem;
@@ -36,9 +37,11 @@ export const CategoryCard: React.FC<CategoryCardProps> = ({ category, className 
         <div className="relative h-48 rounded-2xl overflow-hidden mb-4 bg-neutral-900 border border-borderCream flex items-center justify-center">
           <img
             src={category.image}
+            srcSet={getResponsiveSrcSet(category.image)}
+            sizes="(max-width: 768px) 380px, 380px"
             alt={`${category.name} — ${category.tagline} in Mumbai`}
-            width={800}
-            height={600}
+            width={400}
+            height={300}
             loading="lazy"
             decoding="async"
             className="w-full h-full object-contain object-center transition-transform duration-500 group-hover:scale-102"

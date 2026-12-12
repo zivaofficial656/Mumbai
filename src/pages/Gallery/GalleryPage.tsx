@@ -4,24 +4,21 @@ import { SectionHeading } from '../../components/common/SectionHeading';
 import { IMAGE_MANIFEST, ManifestImage, TOTAL_MANIFEST_IMAGES } from '../../data/imageManifest';
 import {
   Search,
-  SlidersHorizontal,
   Maximize2,
   X,
   ChevronLeft,
   ChevronRight,
-  Sparkles,
   MessageCircle,
   Eye,
-  Filter,
   Layers,
   Image as ImageIcon
 } from 'lucide-react';
+import { getResponsiveSrcSet } from '../../data/images';
 
 export const GalleryPage: React.FC = () => {
   const [selectedCategory, setSelectedCategory] = useState<string>('all');
   const [searchQuery, setSearchQuery] = useState<string>('');
   const [activeLightboxIndex, setActiveLightboxIndex] = useState<number | null>(null);
-  const [imagesLoaded, setImagesLoaded] = useState<Record<string, boolean>>({});
 
   // Filter images
   const filteredImages = useMemo(() => {
@@ -188,12 +185,13 @@ export const GalleryPage: React.FC = () => {
               <div className="relative aspect-[4/5] bg-neutral-900 flex items-center justify-center overflow-hidden">
                 <img
                   src={img.path}
+                  srcSet={getResponsiveSrcSet(img.path)}
+                  sizes="(max-width: 640px) 380px, (max-width: 1024px) 300px, 280px"
                   alt={img.alt}
-                  width={800}
-                  height={1000}
+                  width={400}
+                  height={500}
                   loading="lazy"
                   decoding="async"
-                  onLoad={() => setImagesLoaded((prev) => ({ ...prev, [img.id]: true }))}
                   className="w-full h-full object-contain object-center transition-transform duration-500 group-hover:scale-102"
                 />
 
@@ -339,7 +337,7 @@ export const GalleryPage: React.FC = () => {
                 )}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="px-5 py-2.5 rounded-full bg-[#25D366] hover:bg-[#20ba59] text-white font-bold uppercase tracking-wider text-xs transition-all shadow-md flex items-center gap-2"
+                className="px-5 py-2.5 rounded-full bg-[#127A3E] hover:bg-[#0E6332] text-white font-bold uppercase tracking-wider text-xs transition-all shadow-md flex items-center gap-2"
               >
                 <MessageCircle className="w-4 h-4 fill-white" />
                 <span>Enquire via WhatsApp</span>

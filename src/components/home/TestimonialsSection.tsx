@@ -1,5 +1,5 @@
 import React from 'react';
-import { Star, Quote, AlertCircle, Sparkles } from 'lucide-react';
+import { Star, Quote, AlertCircle } from 'lucide-react';
 import { TESTIMONIALS_DATA } from '../../data/testimonials';
 import { SectionHeading } from '../common/SectionHeading';
 
@@ -47,9 +47,9 @@ export const TestimonialsSection: React.FC = () => {
               <div className="pt-4 border-t border-borderCream">
                 <div className="flex items-center justify-between">
                   <div>
-                    <h4 className="font-serif text-sm font-bold text-black">
+                    <h3 className="font-serif text-sm font-bold text-black">
                       {t.clientName}
-                    </h4>
+                    </h3>
                     <span className="text-[11px] text-black font-medium block">
                       {t.location}
                     </span>

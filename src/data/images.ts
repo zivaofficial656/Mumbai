@@ -1,9 +1,23 @@
 /**
  * Centralized Image Configuration for Love
- * All assets reference local files from /public/images/
+ * All assets reference optimized local WebP files from /public/images/
  */
 
-export const BRAND_LOGO = '/images/Love Lady Heart Silhouette Logo.png';
+export const BRAND_LOGO = '/images/love-lady-heart-silhouette-logo.webp';
+export const BRAND_LOGO_SRCSET =
+  '/images/responsive/love-lady-heart-silhouette-logo-160w.webp 160w, /images/responsive/love-lady-heart-silhouette-logo-320w.webp 320w';
+
+export const getResponsiveSrcSet = (imagePath: string): string | undefined => {
+  if (!imagePath.startsWith('/images/') || !imagePath.endsWith('.webp')) {
+    return undefined;
+  }
+  if (imagePath === BRAND_LOGO) {
+    return BRAND_LOGO_SRCSET;
+  }
+  const filename = imagePath.slice('/images/'.length);
+  const base = filename.slice(0, -'.webp'.length);
+  return `/images/responsive/${base}-400w.webp 400w, ${imagePath} 900w`;
+};
 
 export const siteImages = {
   // Brand Identity
@@ -21,30 +35,30 @@ export const siteImages = {
       gallery: [
         '/images/mumbai-companion-royal-blue-polka-dot-portrait.webp',
         '/images/mumbai-companion-evening-lounge-portrait.webp',
-        '/images/s3.jpg',
-        '/images/s4.jpg',
+        '/images/s3.webp',
+        '/images/s4.webp',
       ],
     },
     mira: {
-      primary: '/images/s27.jpg',
-      gallery: ['/images/s27.jpg', '/images/s28.jpg', '/images/s29.jpg', '/images/s30.jpg'],
+      primary: '/images/s27.webp',
+      gallery: ['/images/s27.webp', '/images/s28.webp', '/images/s29.webp', '/images/s30.webp'],
     },
     suhana: {
       primary: '/images/mumbai-companion-white-evening-gown-gala.webp',
       gallery: [
         '/images/mumbai-companion-white-evening-gown-gala.webp',
         '/images/mumbai-companion-contemporary-street-style.webp',
-        '/images/s34.jpg',
-        '/images/s35.jpg',
+        '/images/s34.webp',
+        '/images/s35.webp',
       ],
     },
     rhea: {
-      primary: '/images/s46.jpg',
-      gallery: ['/images/s46.jpg', '/images/s47.jpg', '/images/s48.jpg', '/images/s49.jpg'],
+      primary: '/images/s46.webp',
+      gallery: ['/images/s46.webp', '/images/s47.webp', '/images/s48.webp', '/images/s49.webp'],
     },
     tara: {
-      primary: '/images/s51.jpg',
-      gallery: ['/images/s51.jpg', '/images/s52.jpg', '/images/s53.jpg', '/images/s55.jpg'],
+      primary: '/images/s51.webp',
+      gallery: ['/images/s51.webp', '/images/s52.webp', '/images/s53.webp', '/images/s55.webp'],
     },
     kavya: {
       primary: '/images/mumbai-companion-pink-kurti-balcony-portrait.webp',
@@ -52,7 +66,7 @@ export const siteImages = {
         '/images/mumbai-companion-pink-kurti-balcony-portrait.webp',
         '/images/mumbai-companion-thane-ethnic-portrait.webp',
         '/images/mumbai-companion-heritage-terrace-lifestyle.webp',
-        '/images/s60.jpg',
+        '/images/s60.webp',
       ],
     },
     natasha: {
@@ -60,13 +74,13 @@ export const siteImages = {
       gallery: [
         '/images/mumbai-companion-boutique-lounge-casual.webp',
         '/images/mumbai-companion-bandra-cafe-portrait.webp',
-        '/images/s62.jpg',
-        '/images/s66.jpg',
+        '/images/s62.webp',
+        '/images/s66.webp',
       ],
     },
     ananya: {
-      primary: '/images/s43.jpg',
-      gallery: ['/images/s43.jpg', '/images/s39.jpg', '/images/s41.jpg', '/images/s42.jpg'],
+      primary: '/images/s43.webp',
+      gallery: ['/images/s43.webp', '/images/s39.webp', '/images/s41.webp', '/images/s42.webp'],
     },
   },
 
@@ -74,121 +88,41 @@ export const siteImages = {
   categories: {
     independent: '/images/mumbai-companion-contemporary-street-style.webp',
     social: '/images/mumbai-companion-bandra-cafe-portrait.webp',
-    travel: '/images/s14.jpg',
+    travel: '/images/s14.webp',
     dinner: '/images/mumbai-companion-boutique-lounge-casual.webp',
     event: '/images/mumbai-companion-white-evening-gown-gala.webp',
-    professional: '/images/s15.jpg',
+    professional: '/images/s15.webp',
   },
 
   // Mumbai Service Locations
   locations: {
-    andheri: '/images/s7.jpg',
+    andheri: '/images/s7.webp',
     bandra: '/images/mumbai-companion-evening-lounge-portrait.webp',
-    juhu: '/images/s9.jpg',
-    powai: '/images/s6.jpg',
-    goregaon: '/images/s12.jpg',
-    malad: '/images/s16.jpg',
-    borivali: '/images/s18.jpg',
+    juhu: '/images/s9.webp',
+    powai: '/images/s6.webp',
+    goregaon: '/images/s12.webp',
+    malad: '/images/s16.webp',
+    borivali: '/images/s18.webp',
     thane: '/images/mumbai-companion-thane-ethnic-portrait.webp',
-    vashi: '/images/s13.jpg',
-    lowerParel: '/images/s8.jpg',
+    vashi: '/images/s13.webp',
+    lowerParel: '/images/s8.webp',
   },
 
   // Bespoke Services
   services: {
     fineDining: '/images/mumbai-companion-bandra-cafe-portrait.webp',
     socialGalas: '/images/mumbai-companion-white-evening-gown-gala.webp',
-    corporateHospitality: '/images/s22.jpg',
+    corporateHospitality: '/images/s22.webp',
     culturalHeritage: '/images/mumbai-companion-pink-kurti-balcony-portrait.webp',
-    weekendRetreats: '/images/s24.jpg',
+    weekendRetreats: '/images/s24.webp',
     privateCelebrations: '/images/mumbai-companion-heritage-terrace-lifestyle.webp',
   },
 
   // Editorial Guides
   guides: {
-    fineDiningEtiquette: '/images/s26.jpg',
-    corporateConventions: '/images/s31.jpg',
-    luxuryRetreats: '/images/s32.jpg',
-    safetyStandards: '/images/s36.jpg',
+    fineDiningEtiquette: '/images/s26.webp',
+    corporateConventions: '/images/s31.webp',
+    luxuryRetreats: '/images/s32.webp',
+    safetyStandards: '/images/s36.webp',
   },
-
-  // Additional Local Roster Images (for extended gallery/roster)
-  allAvailableImages: [
-    '/images/mumbai-companion-boutique-lounge-casual.webp',
-    '/images/mumbai-companion-contemporary-street-style.webp',
-    '/images/mumbai-companion-evening-lounge-portrait.webp',
-    '/images/mumbai-companion-heritage-terrace-lifestyle.webp',
-    '/images/mumbai-companion-bandra-cafe-portrait.webp',
-    '/images/mumbai-companion-thane-ethnic-portrait.webp',
-    '/images/mumbai-companion-pink-kurti-balcony-portrait.webp',
-    '/images/mumbai-companion-royal-blue-polka-dot-portrait.webp',
-    '/images/mumbai-companion-white-evening-gown-gala.webp',
-    '/images/kolkata-fun-club-indian-escort-in-kolkata-9360886_original.jpg',
-    '/images/ravina-escort-in-kolkata-12363844_original.jpg',
-    '/images/s1.webp',
-    '/images/s2.jpg',
-    '/images/s3.jpg',
-    '/images/s4.jpg',
-    '/images/s5.jpg',
-    '/images/s6.jpg',
-    '/images/s7.jpg',
-    '/images/s8.jpg',
-    '/images/s9.jpg',
-    '/images/s10.jpg',
-    '/images/s12.jpg',
-    '/images/s13.jpg',
-    '/images/s14.jpg',
-    '/images/s15.jpg',
-    '/images/s16.jpg',
-    '/images/s17.jpg',
-    '/images/s18.jpg',
-    '/images/s19.jpg',
-    '/images/s20.jpg',
-    '/images/s21.jpg',
-    '/images/s22.jpg',
-    '/images/s23.jpg',
-    '/images/s24.jpg',
-    '/images/s25.jpg',
-    '/images/s26.jpg',
-    '/images/s27.jpg',
-    '/images/s28.jpg',
-    '/images/s29.jpg',
-    '/images/s30.jpg',
-    '/images/s31.jpg',
-    '/images/s32.jpg',
-    '/images/s33.jpg',
-    '/images/s34.jpg',
-    '/images/s35.jpg',
-    '/images/s36.jpg',
-    '/images/s37.jpg',
-    '/images/s38.jpg',
-    '/images/s39.jpg',
-    '/images/s40.jpg',
-    '/images/s41.jpg',
-    '/images/s42.jpg',
-    '/images/s43.jpg',
-    '/images/s44.jpg',
-    '/images/s45.jpg',
-    '/images/s46.jpg',
-    '/images/s47.jpg',
-    '/images/s48.jpg',
-    '/images/s49.jpg',
-    '/images/s50.jpg',
-    '/images/s51.jpg',
-    '/images/s52.jpg',
-    '/images/s53.jpg',
-    '/images/s55.jpg',
-    '/images/s56.jpg',
-    '/images/s57.jpg',
-    '/images/s58.jpg',
-    '/images/s59.jpg',
-    '/images/s60.jpg',
-    '/images/s61.jpg',
-    '/images/s62.jpg',
-    '/images/s63.jpg',
-    '/images/s64.jpg',
-    '/images/s65.jpg',
-    '/images/s66.jpg',
-    '/images/s67.jpg',
-  ]
 };

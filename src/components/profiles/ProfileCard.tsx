@@ -1,7 +1,8 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { MapPin, Star, ArrowUpRight, ShieldAlert, Sparkles, MessageCircle, Phone } from 'lucide-react';
+import { MapPin, Star, ArrowUpRight, MessageCircle, Phone } from 'lucide-react';
 import { Companion } from '../../types';
+import { BRAND_LOGO, BRAND_LOGO_SRCSET, getResponsiveSrcSet } from '../../data/images';
 
 interface ProfileCardProps {
   companion: Companion;
@@ -19,9 +20,11 @@ export const ProfileCard: React.FC<ProfileCardProps> = ({ companion, className =
       <div className="relative aspect-[4/5] overflow-hidden bg-neutral-900 flex items-center justify-center">
         <img
           src={companion.image}
+          srcSet={getResponsiveSrcSet(companion.image)}
+          sizes="(max-width: 640px) 380px, (max-width: 1024px) 300px, 280px"
           alt={`${companion.name} — ${companion.tagline} in ${companion.location}, Mumbai`}
-          width={800}
-          height={1000}
+          width={400}
+          height={500}
           loading="lazy"
           decoding="async"
           className="w-full h-full object-contain object-center transition-transform duration-500 group-hover:scale-102"
@@ -42,10 +45,12 @@ export const ProfileCard: React.FC<ProfileCardProps> = ({ companion, className =
             )}
             <span className="px-2 py-0.5 rounded-full bg-burgundy/95 backdrop-blur-md border border-gold-400/70 text-gold-300 font-bold tracking-wider uppercase text-[9px] flex items-center gap-1">
               <img
-                src="/images/Love Lady Heart Silhouette Logo.png"
+                src={BRAND_LOGO}
+                srcSet={BRAND_LOGO_SRCSET}
+                sizes="12px"
                 alt="Love demo profile emblem"
-                width={1536}
-                height={1024}
+                width={160}
+                height={107}
                 loading="lazy"
                 decoding="async"
                 className="w-3 h-3 object-contain object-center"
@@ -125,7 +130,7 @@ export const ProfileCard: React.FC<ProfileCardProps> = ({ companion, className =
               href={whatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex-1 py-2.5 px-3 rounded-full bg-[#25D366] hover:bg-[#20ba59] text-white text-[11px] font-bold uppercase tracking-wider transition-all shadow-sm flex items-center justify-center gap-1.5"
+              className="flex-1 py-2.5 px-3 rounded-full bg-[#127A3E] hover:bg-[#0E6332] text-white text-[11px] font-bold uppercase tracking-wider transition-all shadow-sm flex items-center justify-center gap-1.5"
               title={`WhatsApp inquiry for ${companion.name}`}
             >
               <MessageCircle className="w-3.5 h-3.5 fill-white" />
