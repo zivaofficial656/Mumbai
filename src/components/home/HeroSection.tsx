@@ -28,15 +28,15 @@ export const HeroSection: React.FC = () => {
                 decoding="async"
                 className="w-5 h-5 object-contain object-center"
               />
-              <span className="font-bold">Mumbai’s Premier 18+ Adult Directory</span>
+              <span className="font-bold">Mumbai’s 18+ Adult Escort Directory</span>
             </div>
 
             <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl tracking-tight text-black font-semibold leading-[1.12]">
-              Discover Mumbai's <span className="italic font-normal text-burgundy">Exclusive</span> Companionship Directory
+              Mumbai <span className="italic font-normal text-burgundy">Adult Escort</span> &amp; Female Companion Directory
             </h1>
 
             <p className="text-base sm:text-lg text-black max-w-xl mx-auto lg:mx-0 leading-relaxed font-normal">
-              An alluring editorial showcase connecting sophisticated individuals with elegant, articulate, consenting adult companions for fine dining, society galas, cultural outings, and luxury weekend escapes across Mumbai. Strictly non-sexual and discreet.
+              An editorial Mumbai adult escort directory connecting consenting 18+ adults with independent escort Mumbai and private female companion Mumbai profiles for fine dining, society galas, corporate hosting, and private companionship across 10 Mumbai locations.
             </p>
 
             {/* CTAs */}
@@ -60,7 +60,7 @@ export const HeroSection: React.FC = () => {
             <div className="pt-6 grid grid-cols-3 gap-4 border-t border-borderCream text-left max-w-lg mx-auto lg:mx-0">
               <div>
                 <span className="font-serif text-2xl sm:text-3xl font-bold text-burgundy block">100%</span>
-                <span className="text-xs text-black font-semibold">Platonic & Lawful</span>
+                <span className="text-xs text-black font-semibold">Lawful &amp; Discreet</span>
               </div>
               <div>
                 <span className="font-serif text-2xl sm:text-3xl font-bold text-burgundy block">18+</span>
@@ -86,7 +86,7 @@ export const HeroSection: React.FC = () => {
                   src={siteImages.hero}
                   srcSet={getResponsiveSrcSet(siteImages.hero)}
                   sizes="(max-width: 1024px) 270px, 345px"
-                  alt="Aanya Sharma, Mumbai editorial companion in royal blue polka-dot attire for fine dining and cultural evenings"
+                  alt="Aanya Sharma — Private female companion and premium escort profile in Bandra, Mumbai for fine dining and cultural evenings"
                   width={450}
                   height={800}
                   loading="eager"

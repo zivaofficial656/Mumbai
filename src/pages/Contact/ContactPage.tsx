@@ -13,8 +13,8 @@ export const ContactPage: React.FC = () => {
       <div className="mt-4 mb-12">
         <SectionHeading
           subtitle="Discreet Communication"
-          title="Connect with Love Concierge"
-          description="Have an enquiry about a private gala, executive delegate hosting, schedule alignment, or safety reporting? Our dedicated concierge operates in complete confidence."
+          title="Mumbai Escort Contact &amp; Concierge Desk"
+          description="Reach our Mumbai escort contact desk for confidential 18+ adult companion enquiries, private female companion Mumbai scheduling, or 24-hour profile removal requests."
           align="left"
         />
       </div>

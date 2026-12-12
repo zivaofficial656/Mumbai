@@ -12,89 +12,117 @@ import { GUIDES_DATA } from '../../data/guides';
 
 const BASE_URL = 'https://www.nitiya.online';
 
-function getPageSeo(pathname: string): { title: string; description: string } {
-  const defaultSeo = {
-    title: 'Love — Premium Companionship Directory | Mumbai',
+interface PageSeo {
+  title: string;
+  description: string;
+  keywords: string;
+  isNotFound?: boolean;
+}
+
+const DEFAULT_KEYWORDS =
+  'Call Girl Mumbai, Call Girls in Mumbai, Mumbai Adult Escort Directory, Mumbai Escort Services, Female Escort Mumbai, Independent Escort Mumbai, Premium Escort Mumbai, Adult Companion Mumbai, Private Female Companion Mumbai, Mumbai Escort Contact, Mumbai Escort Directory';
+
+function getPageSeo(rawPathname: string): PageSeo {
+  const pathname = rawPathname.length > 1 ? rawPathname.replace(/\/+$/, '') : rawPathname;
+
+  const defaultSeo: PageSeo = {
+    title: 'Mumbai Adult Escort Directory & Call Girls in Mumbai | Nitiya',
     description:
-      "Love is Mumbai's premier companionship directory for social events, fine dining, corporate hospitality, and travel engagements across Andheri, Bandra, Juhu, Powai, Goregaon, Malad, Borivali, Thane, Vashi (Navi Mumbai), and Lower Parel. Strictly non-sexual companionship.",
+      'Explore Nitiya, a Mumbai adult escort directory for 18+ consenting adults. Browse independent escort Mumbai, female escort Mumbai, and private female companion profiles across Andheri, Bandra, Juhu, Powai, Goregaon, Malad, Borivali, Thane, Vashi (Navi Mumbai), and Lower Parel.',
+    keywords: `${DEFAULT_KEYWORDS}, Andheri, Bandra, Juhu, Powai, Goregaon, Malad, Borivali, Thane, Vashi (Navi Mumbai), Lower Parel`,
   };
 
   if (pathname === '/') return defaultSeo;
   if (pathname === '/companions') {
     return {
-      title: 'Mumbai Companions Directory | Love',
+      title: 'Call Girls in Mumbai & Female Escort Directory | Nitiya',
       description:
-        'Browse articulate, cultured adult companions in Mumbai across Andheri, Bandra, Juhu, Powai, Goregaon, Malad, Borivali, Thane, Vashi (Navi Mumbai), and Lower Parel.',
+        'Browse independent escort Mumbai, female escort Mumbai, and private female companion Mumbai profiles across Andheri, Bandra, Juhu, Powai, Goregaon, Malad, Borivali, Thane, Vashi (Navi Mumbai), and Lower Parel for consenting 18+ adults.',
+      keywords:
+        'Call Girl Mumbai, Call Girls in Mumbai, Female Escort Mumbai, Independent Escort Mumbai, Private Female Companion Mumbai, Mumbai Adult Escort Directory',
     };
   }
   if (pathname === '/locations') {
     return {
-      title: 'Mumbai Service Locations | Love',
+      title: 'Mumbai & Nearby Escort Services — 10 Locations | Nitiya',
       description:
-        'Explore our 10 curated Mumbai service locations: Andheri, Bandra, Juhu, Powai, Goregaon, Malad, Borivali, Thane, Vashi (Navi Mumbai), and Lower Parel.',
+        'Explore lawful escort services and female escort listings across 10 locations: Andheri, Bandra, Juhu, Powai, Goregaon, Malad, Borivali, Thane, Vashi (Navi Mumbai), and Lower Parel.',
+      keywords:
+        'Call Girl in Andheri, Bandra Escort Services, Female Escort Juhu, Powai Escort Services, Goregaon Escort Services, Malad Escort Services, Borivali Escort Services, Thane Escort Services, Vashi Escort Services, Lower Parel Escort Services',
     };
   }
   if (pathname === '/categories') {
     return {
-      title: 'Companionship Categories in Mumbai | Love',
+      title: 'Independent & Premium Escort Categories Mumbai | Nitiya',
       description:
-        'Explore specialized platonic companionship categories in Mumbai including dinner, social, event, travel, independent, and professional companions.',
+        'Explore premium escort Mumbai, independent escort Mumbai, and adult companion Mumbai categories including dinner, social, event, travel, and private female companionship.',
+      keywords:
+        'Independent Escort Mumbai, Premium Escort Mumbai, Adult Companion Mumbai, Female Escort Mumbai, Mumbai Adult Escort Directory',
     };
   }
   if (pathname === '/services') {
     return {
-      title: 'Companionship Services & Experiences in Mumbai | Love',
+      title: 'Mumbai Escort Services & Private Companion Booking | Nitiya',
       description:
-        'Bespoke non-sexual accompaniment across Mumbai for fine dining, social galas, corporate hospitality, cultural evenings, and weekend retreats.',
+        'Explore lawful Mumbai escort services and premium escort Mumbai companionship for fine dining, social galas, corporate hospitality, and weekend retreats for consenting 18+ adults.',
+      keywords:
+        'Mumbai Escort Services, Premium Escort Mumbai, Adult Companion Mumbai, Private Female Companion Mumbai, Mumbai Escort Directory',
     };
   }
   if (pathname === '/gallery') {
     return {
-      title: 'Editorial Image Gallery — Mumbai | Love',
+      title: 'Editorial Gallery — Female Escort & Companion Portraits Mumbai | Nitiya',
       description:
-        'Explore our editorial portfolio gallery showcasing high-society portraits and lifestyle styling across Mumbai.',
+        'Explore editorial portraits from our Mumbai adult escort directory showcasing fashion, fine dining, and evening companionship styling across Mumbai.',
+      keywords: 'Mumbai Adult Escort Directory, Female Escort Mumbai, Adult Companion Mumbai, Premium Escort Mumbai',
     };
   }
   if (pathname === '/guides') {
     return {
-      title: 'Mumbai Companionship Guides & Etiquette | Love',
+      title: 'Mumbai Adult Companion & Escort Etiquette Guides | Nitiya',
       description:
-        'Guides on fine dining etiquette, corporate summit hosting, luxury weekend retreats, and safety standards in Mumbai.',
+        'Guides on fine dining etiquette, executive event hosting, weekend retreats, and lawful 18+ adult companionship standards in Mumbai.',
+      keywords: 'Mumbai Escort Services, Adult Companion Mumbai, Mumbai Escort Directory',
     };
   }
   if (pathname === '/about') {
     return {
-      title: 'About Love — Mumbai Companionship Directory',
+      title: 'About Nitiya — Mumbai Adult Escort & Companion Directory',
       description:
-        'Learn about Love in Mumbai: our strictly platonic, 18+ adult-only standards, discretion commitments, and transparent directory ethos.',
+        'Learn about Nitiya, a transparent 18+ Mumbai adult escort directory committed to lawful standards, mutual discretion, and consenting adult companionship.',
+      keywords: 'Mumbai Adult Escort Directory, Mumbai Escort Directory, Adult Companion Mumbai, Premium Escort Mumbai',
     };
   }
   if (pathname === '/contact') {
     return {
-      title: 'Contact Mumbai Concierge | Love',
+      title: 'Mumbai Escort Contact & Concierge Enquiries | Nitiya',
       description:
-        'Connect confidentially with the Love Mumbai concierge desk for schedule alignment, private enquiries, or safety support.',
+        'Use our Mumbai escort contact desk for confidential 18+ adult companion enquiries, private female companion Mumbai scheduling, or 24-hour profile removal requests.',
+      keywords: 'Mumbai Escort Contact, Mumbai Escort Services, Private Female Companion Mumbai, Call Girl Mumbai',
     };
   }
   if (pathname === '/faq') {
     return {
-      title: 'Frequently Asked Questions — Mumbai | Love',
+      title: 'Mumbai Adult Escort Directory FAQ & Compliance | Nitiya',
       description:
-        'Answers on 18+ compliance, strictly non-sexual companionship standards, venue policies, and booking procedures in Mumbai.',
+        'Frequently asked questions about 18+ consenting adult compliance, Mumbai escort services, venue guidelines, and directory transparency.',
+      keywords: 'Mumbai Adult Escort Directory, Mumbai Escort Services, Call Girls in Mumbai',
     };
   }
   if (pathname === '/privacy-policy') {
     return {
-      title: 'Privacy Policy | Love Mumbai',
+      title: 'Privacy Policy | Nitiya Mumbai Adult Escort Directory',
       description:
-        'Read how Love protects client discretion, privacy, and personal data across Mumbai enquiries.',
+        'Read how Nitiya protects client discretion, privacy, and personal data across Mumbai adult companion enquiries.',
+      keywords: 'Mumbai Adult Escort Directory, Mumbai Escort Contact, Privacy Policy',
     };
   }
   if (pathname === '/terms-and-conditions') {
     return {
-      title: 'Terms & Conditions | Love Mumbai',
+      title: 'Terms & Conditions | Nitiya Mumbai Adult Escort Directory',
       description:
-        'Statutory terms, 18+ adult compliance, and non-sexual code of conduct governing Love in Mumbai, Maharashtra.',
+        'Statutory terms, 18+ consenting adult compliance, and lawful conduct guidelines governing Nitiya in Mumbai, Maharashtra.',
+      keywords: 'Mumbai Adult Escort Directory, Terms and Conditions, Mumbai',
     };
   }
 
@@ -102,9 +130,11 @@ function getPageSeo(pathname: string): { title: string; description: string } {
     const slug = pathname.replace('/locations/', '');
     const loc = LOCATIONS_DATA.find((l) => l.slug === slug);
     if (loc) {
+      const shortName = loc.name.replace(/\s*\(.*?\)/g, '');
       return {
-        title: `Companions in ${loc.name}, Mumbai | Love`,
-        description: `${loc.tagline} in ${loc.name}, Mumbai. ${loc.description}`,
+        title: `Call Girl in ${shortName} & ${shortName} Escort Services | Nitiya`,
+        description: `Explore Female Escort ${shortName}, ${shortName} Escort Services, and adult companionship listings in ${loc.name}. ${loc.tagline} — ${loc.highlight}.`,
+        keywords: `Call Girl in ${shortName}, ${shortName} Escort Services, Female Escort ${shortName}, Adult Companion ${shortName}, ${loc.name} Mumbai Escort Directory`,
       };
     }
   }
@@ -114,8 +144,9 @@ function getPageSeo(pathname: string): { title: string; description: string } {
     const cat = CATEGORIES_DATA.find((c) => c.slug === slug);
     if (cat) {
       return {
-        title: `${cat.name} in Mumbai | Love`,
+        title: `${cat.name} & Female Escort Mumbai | Nitiya`,
         description: `${cat.tagline} in Mumbai. ${cat.description}`,
+        keywords: `${cat.name} Mumbai, Female Escort Mumbai, Adult Companion Mumbai, Premium Escort Mumbai`,
       };
     }
   }
@@ -125,8 +156,9 @@ function getPageSeo(pathname: string): { title: string; description: string } {
     const comp = COMPANIONS_DATA.find((c) => c.id === id);
     if (comp) {
       return {
-        title: `${comp.name} (${comp.location}, Mumbai) | Love`,
-        description: `${comp.tagline} — Available in ${comp.location}, Mumbai for strictly platonic companionship.`,
+        title: `${comp.name} — Private Female Companion in ${comp.location}, Mumbai | Nitiya`,
+        description: `${comp.tagline} — Available in ${comp.location}, Mumbai for consenting 18+ adult companionship, dining, and events.`,
+        keywords: `${comp.name}, Private Female Companion ${comp.location}, Female Escort ${comp.location} Mumbai, Adult Companion Mumbai`,
       };
     }
   }
@@ -136,21 +168,28 @@ function getPageSeo(pathname: string): { title: string; description: string } {
     const guide = GUIDES_DATA.find((g) => g.slug === slug);
     if (guide) {
       return {
-        title: `${guide.title} | Love Mumbai`,
+        title: `${guide.title} | Nitiya Mumbai`,
         description: guide.summary,
+        keywords: `${guide.category}, Mumbai Escort Services, Adult Companion Mumbai`,
       };
     }
   }
 
-  return defaultSeo;
+  return {
+    title: '404 — Page Not Found | Nitiya Mumbai',
+    description: 'The requested page could not be found on Nitiya Mumbai.',
+    keywords: DEFAULT_KEYWORDS,
+    isNotFound: true,
+  };
 }
 
 export const Layout: React.FC = () => {
   const { pathname } = useLocation();
 
   useEffect(() => {
-    const { title, description } = getPageSeo(pathname);
-    const canonicalUrl = `${BASE_URL}${pathname === '/' ? '/' : pathname}`;
+    const { title, description, keywords, isNotFound } = getPageSeo(pathname);
+    const normalizedPath = pathname.length > 1 ? pathname.replace(/\/+$/, '') : pathname;
+    const canonicalUrl = `${BASE_URL}${normalizedPath}`;
 
     document.title = title;
 
@@ -160,11 +199,24 @@ export const Layout: React.FC = () => {
     };
 
     setMeta('meta[name="description"]', description);
+    setMeta('meta[name="keywords"]', keywords);
     setMeta('meta[property="og:title"]', title);
     setMeta('meta[property="og:description"]', description);
     setMeta('meta[property="og:url"]', canonicalUrl);
     setMeta('meta[name="twitter:title"]', title);
     setMeta('meta[name="twitter:description"]', description);
+
+    let robotsMeta = document.querySelector('meta[name="robots"]');
+    if (isNotFound) {
+      if (!robotsMeta) {
+        robotsMeta = document.createElement('meta');
+        robotsMeta.setAttribute('name', 'robots');
+        document.head.appendChild(robotsMeta);
+      }
+      robotsMeta.setAttribute('content', 'noindex, nofollow');
+    } else if (robotsMeta) {
+      robotsMeta.setAttribute('content', 'index, follow');
+    }
 
     const canonicalEl = document.querySelector('link[rel="canonical"]');
     if (canonicalEl) {

@@ -67,10 +67,10 @@ export const HomePage: React.FC = () => {
               </span>
             </div>
             <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-black">
-              {selectedLocation === 'all' ? 'Featured Companions' : `Companions in ${LOCATIONS_DATA.find((l) => l.slug === selectedLocation)?.name}`}
+              {selectedLocation === 'all' ? 'Featured Adult Companions & Escorts' : `Companions in ${LOCATIONS_DATA.find((l) => l.slug === selectedLocation)?.name}`}
             </h2>
             <p className="text-sm sm:text-base text-black font-normal mt-1.5 max-w-xl">
-              Distinguished, articulate companions for high-society galas, fine dining, cultural evenings, and weekend travel in Mumbai.
+              Explore call girls in Mumbai, independent escort Mumbai, and private female companion Mumbai profiles for fine dining, society galas, cultural evenings, and executive travel across Mumbai.
             </p>
           </div>
 
@@ -167,8 +167,8 @@ export const HomePage: React.FC = () => {
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeading
           subtitle="Mumbai Locations"
-          title="Explore by Neighborhood"
-          description="Available across our 10 curated Mumbai service locations — from Bandra, Juhu, and Andheri to Lower Parel, Powai, Thane, and Vashi (Navi Mumbai)."
+          title="Mumbai Escort Services by Location"
+          description="Browse female escort and call girl directory listings across our 10 Mumbai & nearby service areas — Andheri, Bandra, Juhu, Powai, Goregaon, Malad, Borivali, Thane, Vashi (Navi Mumbai), and Lower Parel."
         />
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -183,8 +183,8 @@ export const HomePage: React.FC = () => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeading
             subtitle="Diverse Engagements"
-            title="Curated Companionship Categories"
-            description="Our directory focuses strictly on lawful, non-sexual adult companionship tailored to your social, culinary, and professional itineraries."
+            title="Mumbai Escort &amp; Companion Categories"
+            description="Our Mumbai adult escort directory offers consenting 18+ adults refined female companion introductions tailored to social, culinary, and professional itineraries."
           />
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">

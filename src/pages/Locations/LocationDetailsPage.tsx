@@ -29,6 +29,7 @@ export const LocationDetailsPage: React.FC = () => {
   }
 
   const companionsInLocation = COMPANIONS_DATA.filter((c) => c.locationSlug === location.slug);
+  const shortLocationName = location.name.replace(/\s*\(.*?\)/g, '');
 
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
@@ -48,7 +49,7 @@ export const LocationDetailsPage: React.FC = () => {
           </div>
 
           <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-black leading-tight">
-            Companions in {location.name}
+            {shortLocationName} Escort Services &amp; Call Girl in {location.name}
           </h1>
 
           <p className="text-sm sm:text-base font-semibold text-burgundy italic">
@@ -78,7 +79,7 @@ export const LocationDetailsPage: React.FC = () => {
         <div className="lg:col-span-5 relative rounded-3xl overflow-hidden aspect-[16/11] bg-neutral-900 border border-borderCream shadow-md flex items-center justify-center">
           <img
             src={location.image}
-            alt={`${location.name}, Mumbai companionship location — ${location.tagline}`}
+            alt={`Female Escort ${shortLocationName} and ${shortLocationName} Escort Services in ${location.name} — ${location.tagline}`}
             width={800}
             height={550}
             loading="eager"
@@ -114,7 +115,7 @@ export const LocationDetailsPage: React.FC = () => {
         <div className="flex items-center justify-between mb-8">
           <div>
             <h2 className="font-serif text-2xl sm:text-3xl font-bold text-black">
-              Available Profiles in {location.name}
+              Female Escort {shortLocationName} &amp; Companion Profiles
             </h2>
             <p className="text-xs sm:text-sm text-black mt-1 font-medium">
               Showing {companionsInLocation.length} profile(s) serving {location.name}
@@ -140,6 +141,34 @@ export const LocationDetailsPage: React.FC = () => {
             <p className="text-sm text-black font-medium">No demo companions currently listed specifically in {location.name}.</p>
           </div>
         )}
+      </div>
+
+      {/* Other Mumbai Service Locations (Internal Links across all 10 locations) */}
+      <div className="mt-16 pt-10 border-t border-borderCream">
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-5">
+          <h2 className="font-serif text-xl sm:text-2xl font-bold text-black">
+            Explore Other Mumbai Service Locations
+          </h2>
+          <div className="flex flex-wrap gap-4 text-xs font-bold uppercase tracking-wider">
+            <Link to="/services" className="text-burgundy hover:underline">
+              Mumbai Escort Services →
+            </Link>
+            <Link to="/contact" className="text-burgundy hover:underline">
+              Female Companion Booking →
+            </Link>
+          </div>
+        </div>
+        <div className="flex flex-wrap gap-2.5">
+          {LOCATIONS_DATA.filter((l) => l.slug !== location.slug).map((other) => (
+            <Link
+              key={other.id}
+              to={`/locations/${other.slug}`}
+              className="px-4 py-2 rounded-full bg-white border border-borderCream hover:border-gold-400 text-xs font-semibold text-black hover:text-burgundy transition-colors shadow-sm"
+            >
+              {other.name}
+            </Link>
+          ))}
+        </div>
       </div>
 
       <EnquiryModal

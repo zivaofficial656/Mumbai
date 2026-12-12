@@ -78,8 +78,8 @@ export const CompanionsPage: React.FC = () => {
       <div className="mt-4 mb-10">
         <SectionHeading
           subtitle="VIP Adult Portfolio (18+)"
-          title="Mumbai Companions Directory"
-          description="Browse our glamorous collection of articulate, cultured adult companions available for high-society galas, chef degustations, diplomatic gatherings, and weekend coastal retreats in Mumbai. Strictly platonic and lawful."
+          title="Call Girls in Mumbai &amp; Female Escort Directory"
+          description="Browse female escort Mumbai, independent escort Mumbai, and private female companion Mumbai profiles across our 10 Mumbai locations for fine dining, galas, corporate hosting, and private social engagements for consenting 18+ adults."
           align="left"
         />
       </div>

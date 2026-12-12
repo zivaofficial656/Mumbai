@@ -26,7 +26,7 @@ export const Footer: React.FC = () => {
             </Link>
 
             <p className="text-xs sm:text-sm text-black leading-relaxed max-w-sm font-normal">
-              Mumbai’s premier high-society companionship directory. Curated introductions for fine dining, cultural galas, executive corporate hospitality, and luxury weekend retreats.
+              Mumbai’s adult escort directory and companion platform for consenting 18+ adults. Curated introductions for fine dining, cultural galas, executive corporate hospitality, and luxury weekend retreats across our 10 Mumbai locations.
             </p>
 
             <div className="flex items-center gap-2 text-xs text-black font-bold">

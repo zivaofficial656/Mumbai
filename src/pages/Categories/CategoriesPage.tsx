@@ -13,8 +13,8 @@ export const CategoriesPage: React.FC = () => {
       <div className="mt-4 mb-12">
         <SectionHeading
           subtitle="Tailored Accompaniment"
-          title="Companionship Formats & Categories"
-          description="Explore our specialized companionship categories curated for Michelin-caliber dinners, red carpet galas, international business conventions, and luxury weekend retreats in Maharashtra. Strictly platonic and lawful."
+          title="Independent &amp; Premium Escort Categories in Mumbai"
+          description="Explore premium escort Mumbai and adult companion Mumbai categories curated for fine dining, red carpet galas, business conventions, and weekend retreats across Mumbai for consenting 18+ adults."
           align="left"
         />
       </div>

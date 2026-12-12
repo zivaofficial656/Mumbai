@@ -33,9 +33,9 @@ export const ServicesPage: React.FC = () => {
 
       <div className="mt-4 mb-12">
         <SectionHeading
-          subtitle="Curated Social Engagements"
-          title="Companionship Experiences"
-          description="Explore our bespoke accompaniment offerings across Mumbai. Every service is governed by strict mutual respect, platonic decorum, and total discretion."
+          subtitle="Curated Adult Engagements"
+          title="Mumbai Escort Services &amp; Companion Experiences"
+          description="Explore Mumbai escort services and premium escort Mumbai companionship experiences for fine dining, social galas, corporate hospitality, and weekend retreats—governed by mutual consent (18+), applicable laws, and total discretion."
           align="left"
         />
       </div>

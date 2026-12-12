@@ -22,7 +22,7 @@ export const ProfileCard: React.FC<ProfileCardProps> = ({ companion, className =
           src={companion.image}
           srcSet={getResponsiveSrcSet(companion.image)}
           sizes="(max-width: 640px) 380px, (max-width: 1024px) 300px, 280px"
-          alt={`${companion.name} — ${companion.tagline} in ${companion.location}, Mumbai`}
+          alt={`${companion.name} — ${companion.tagline} | Female companion in ${companion.location}, Mumbai`}
           width={400}
           height={500}
           loading="lazy"

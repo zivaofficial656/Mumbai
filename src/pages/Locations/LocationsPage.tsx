@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import { LOCATIONS_DATA } from '../../data/locations';
 import { LocationCard } from '../../components/locations/LocationCard';
 import { Breadcrumb } from '../../components/common/Breadcrumb';
@@ -13,8 +14,8 @@ export const LocationsPage: React.FC = () => {
       <div className="mt-4 mb-12">
         <SectionHeading
           subtitle="Mumbai Service Areas"
-          title="Mumbai Service Locations"
-          description="Explore our 10 curated Mumbai service locations across Andheri, Bandra, Juhu, Powai, Goregaon, Malad, Borivali, Thane, Vashi (Navi Mumbai), and Lower Parel."
+          title="Mumbai Escort Services & Companion Locations"
+          description="Explore call girl and female escort Mumbai listings across our 10 curated locations: Andheri, Bandra, Juhu, Powai, Goregaon, Malad, Borivali, Thane, Vashi (Navi Mumbai), and Lower Parel."
           align="left"
         />
       </div>
@@ -38,6 +39,17 @@ export const LocationsPage: React.FC = () => {
           <p className="text-sm text-black leading-relaxed font-normal">
             For security, mutual peace of mind, and mutual comfort, all initial companionship introductions in Mumbai must occur in public, verified luxury commercial venues—such as five-star hotel lounges, fine dining bistros, or private social clubs. Private residence meetings for first introductions are strictly prohibited.
           </p>
+          <div className="pt-2 flex flex-wrap gap-4 text-xs font-bold uppercase tracking-wider">
+            <Link to="/companions" className="text-burgundy hover:underline">
+              Browse Companion Profiles →
+            </Link>
+            <Link to="/services" className="text-burgundy hover:underline">
+              Explore Mumbai Escort Services →
+            </Link>
+            <Link to="/contact" className="text-burgundy hover:underline">
+              Mumbai Escort Contact →
+            </Link>
+          </div>
         </div>
 
         <div className="lg:col-span-4 bg-ivory-100 p-5 rounded-2xl border border-borderCream text-xs text-black space-y-2">
