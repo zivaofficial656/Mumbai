@@ -2,7 +2,7 @@ import React from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { GUIDES_DATA } from '../../data/guides';
 import { Breadcrumb } from '../../components/common/Breadcrumb';
-import { Clock, ArrowLeft, CheckCircle2, ShieldCheck, Sparkles } from 'lucide-react';
+import { Clock, ArrowLeft, CheckCircle2, ShieldCheck } from 'lucide-react';
 
 export const GuideDetailsPage: React.FC = () => {
   const { slug } = useParams<{ slug: string }>();

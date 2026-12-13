@@ -1,7 +1,7 @@
 import React from 'react';
 import { useNavigate } from 'react-router-dom';
 import { MapPin, Sparkles } from 'lucide-react';
-import { LOCATIONS_DATA } from '../../data/locations';
+import { LOCATION_OPTIONS } from '../../data/directoryOptions';
 
 interface LocationPillsBarProps {
   activeLocation?: string;
@@ -43,7 +43,7 @@ export const LocationPillsBar: React.FC<LocationPillsBarProps> = ({
           <span>All Enclaves</span>
         </button>
 
-        {LOCATIONS_DATA.map((loc) => {
+        {LOCATION_OPTIONS.map((loc) => {
           const isActive = activeLocation === loc.slug;
           return (
             <button

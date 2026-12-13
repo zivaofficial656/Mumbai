@@ -2,7 +2,8 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { MapPin, Star, ArrowUpRight, MessageCircle, Phone } from 'lucide-react';
 import { Companion } from '../../types';
-import { BRAND_LOGO, BRAND_LOGO_SRCSET, getResponsiveSrcSet } from '../../data/images';
+import { BRAND_LOGO } from '../../data/images';
+import { ResponsivePicture } from '../common/ResponsivePicture';
 
 interface ProfileCardProps {
   companion: Companion;
@@ -18,9 +19,8 @@ export const ProfileCard: React.FC<ProfileCardProps> = ({ companion, className =
     >
       {/* Complete Image Container (No Cropping, Neutral Background) */}
       <div className="relative aspect-[4/5] overflow-hidden bg-neutral-900 flex items-center justify-center">
-        <img
+        <ResponsivePicture
           src={companion.image}
-          srcSet={getResponsiveSrcSet(companion.image)}
           sizes="(max-width: 640px) 380px, (max-width: 1024px) 300px, 280px"
           alt={`${companion.name} — ${companion.tagline} | Female companion in ${companion.location}, Mumbai`}
           width={400}
@@ -35,8 +35,8 @@ export const ProfileCard: React.FC<ProfileCardProps> = ({ companion, className =
           <div className="flex flex-col gap-1 items-start">
             {companion.isAvailableToday ? (
               <span className="px-2.5 py-1 rounded-full bg-emerald-950/95 backdrop-blur-md border border-emerald-400 text-emerald-300 font-bold tracking-wider uppercase text-[9px] shadow-md flex items-center gap-1.5">
-                <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-                <span>Available Today</span>
+                <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" aria-hidden="true" />
+                Available Today
               </span>
             ) : (
               <span className="px-2.5 py-1 rounded-full bg-black/85 backdrop-blur-md border border-white/20 text-white font-semibold tracking-wider uppercase text-[9px]">
@@ -44,9 +44,8 @@ export const ProfileCard: React.FC<ProfileCardProps> = ({ companion, className =
               </span>
             )}
             <span className="px-2 py-0.5 rounded-full bg-burgundy/95 backdrop-blur-md border border-gold-400/70 text-gold-300 font-bold tracking-wider uppercase text-[9px] flex items-center gap-1">
-              <img
+              <ResponsivePicture
                 src={BRAND_LOGO}
-                srcSet={BRAND_LOGO_SRCSET}
                 sizes="12px"
                 alt="Love demo profile emblem"
                 width={160}
@@ -123,38 +122,39 @@ export const ProfileCard: React.FC<ProfileCardProps> = ({ companion, className =
         </div>
 
         {/* Action Buttons: Direct WhatsApp + View Profile */}
-        <div className="pt-3 border-t border-borderCream space-y-2">
-          <div className="flex items-center gap-2">
-            {/* Direct WhatsApp Button */}
-            <a
-              href={whatsappUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex-1 py-2.5 px-3 rounded-full bg-[#127A3E] hover:bg-[#0E6332] text-white text-[11px] font-bold uppercase tracking-wider transition-all shadow-sm flex items-center justify-center gap-1.5"
-              title={`WhatsApp inquiry for ${companion.name}`}
-            >
-              <MessageCircle className="w-3.5 h-3.5 fill-white" />
-              <span>WhatsApp</span>
-            </a>
+        <div className="pt-3 border-t border-borderCream flex items-center gap-2">
+          {/* Direct WhatsApp Button */}
+          <a
+            href={whatsappUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={`WhatsApp enquiry for ${companion.name}`}
+            className="flex-1 py-2.5 px-3 rounded-full bg-[#127A3E] hover:bg-[#0E6332] text-white text-[11px] font-bold uppercase tracking-wider transition-all shadow-sm flex items-center justify-center gap-1.5"
+            title={`WhatsApp inquiry for ${companion.name}`}
+          >
+            <MessageCircle className="w-3.5 h-3.5 fill-white" aria-hidden="true" />
+            WhatsApp
+          </a>
 
-            {/* Direct Call Concierge */}
-            <a
-              href="tel:+919876543210"
-              className="p-2.5 rounded-full border border-gold-300 bg-ivory-100 hover:bg-beige text-black transition-colors flex items-center justify-center"
-              title="Call Concierge Desk"
-            >
-              <Phone className="w-3.5 h-3.5 text-burgundy" />
-            </a>
+          {/* Direct Call Concierge */}
+          <a
+            href="tel:+919876543210"
+            aria-label={`Call concierge desk about ${companion.name}`}
+            className="p-2.5 rounded-full border border-gold-300 bg-ivory-100 hover:bg-beige text-black transition-colors flex items-center justify-center"
+            title="Call Concierge Desk"
+          >
+            <Phone className="w-3.5 h-3.5 text-burgundy" aria-hidden="true" />
+          </a>
 
-            {/* View Full Profile */}
-            <Link
-              to={`/companions/${companion.id}`}
-              className="py-2.5 px-4 rounded-full bg-burgundy hover:bg-burgundy-900 border border-gold-400 text-white text-[11px] font-bold uppercase tracking-wider transition-all shadow-sm flex items-center justify-center gap-1"
-            >
-              <span>Profile</span>
-              <ArrowUpRight className="w-3.5 h-3.5 text-gold-300" />
-            </Link>
-          </div>
+          {/* View Full Profile */}
+          <Link
+            to={`/companions/${companion.id}`}
+            aria-label={`View full profile of ${companion.name}`}
+            className="py-2.5 px-4 rounded-full bg-burgundy hover:bg-burgundy-900 border border-gold-400 text-white text-[11px] font-bold uppercase tracking-wider transition-all shadow-sm flex items-center justify-center gap-1"
+          >
+            Profile
+            <ArrowUpRight className="w-3.5 h-3.5 text-gold-300" aria-hidden="true" />
+          </Link>
         </div>
       </div>
     </article>

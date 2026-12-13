@@ -5,10 +5,6 @@ import { Footer } from './Footer';
 import { AgeVerificationBanner } from '../common/AgeVerificationBanner';
 import { ScrollToTop } from './ScrollToTop';
 import { FloatingContactDock } from './FloatingContactDock';
-import { LOCATIONS_DATA } from '../../data/locations';
-import { CATEGORIES_DATA } from '../../data/categories';
-import { COMPANIONS_DATA } from '../../data/companions';
-import { GUIDES_DATA } from '../../data/guides';
 
 const BASE_URL = 'https://www.nitiya.online';
 
@@ -22,7 +18,7 @@ interface PageSeo {
 const DEFAULT_KEYWORDS =
   'Call Girl Mumbai, Call Girls in Mumbai, Mumbai Adult Escort Directory, Mumbai Escort Services, Female Escort Mumbai, Independent Escort Mumbai, Premium Escort Mumbai, Adult Companion Mumbai, Private Female Companion Mumbai, Mumbai Escort Contact, Mumbai Escort Directory';
 
-function getPageSeo(rawPathname: string): PageSeo {
+async function getPageSeo(rawPathname: string): Promise<PageSeo> {
   const pathname = rawPathname.length > 1 ? rawPathname.replace(/\/+$/, '') : rawPathname;
 
   const defaultSeo: PageSeo = {
@@ -128,6 +124,7 @@ function getPageSeo(rawPathname: string): PageSeo {
 
   if (pathname.startsWith('/locations/')) {
     const slug = pathname.replace('/locations/', '');
+    const { LOCATIONS_DATA } = await import('../../data/locations');
     const loc = LOCATIONS_DATA.find((l) => l.slug === slug);
     if (loc) {
       const shortName = loc.name.replace(/\s*\(.*?\)/g, '');
@@ -141,6 +138,7 @@ function getPageSeo(rawPathname: string): PageSeo {
 
   if (pathname.startsWith('/categories/')) {
     const slug = pathname.replace('/categories/', '');
+    const { CATEGORIES_DATA } = await import('../../data/categories');
     const cat = CATEGORIES_DATA.find((c) => c.slug === slug);
     if (cat) {
       return {
@@ -153,6 +151,7 @@ function getPageSeo(rawPathname: string): PageSeo {
 
   if (pathname.startsWith('/companions/')) {
     const id = pathname.replace('/companions/', '');
+    const { COMPANIONS_DATA } = await import('../../data/companions');
     const comp = COMPANIONS_DATA.find((c) => c.id === id);
     if (comp) {
       return {
@@ -165,6 +164,7 @@ function getPageSeo(rawPathname: string): PageSeo {
 
   if (pathname.startsWith('/guides/')) {
     const slug = pathname.replace('/guides/', '');
+    const { GUIDES_DATA } = await import('../../data/guides');
     const guide = GUIDES_DATA.find((g) => g.slug === slug);
     if (guide) {
       return {
@@ -187,41 +187,47 @@ export const Layout: React.FC = () => {
   const { pathname } = useLocation();
 
   useEffect(() => {
-    const { title, description, keywords, isNotFound } = getPageSeo(pathname);
-    const normalizedPath = pathname.length > 1 ? pathname.replace(/\/+$/, '') : pathname;
-    const canonicalUrl = `${BASE_URL}${normalizedPath}`;
+    let active = true;
+    getPageSeo(pathname).then(({ title, description, keywords, isNotFound }) => {
+      if (!active) return;
+      const normalizedPath = pathname.length > 1 ? pathname.replace(/\/+$/, '') : pathname;
+      const canonicalUrl = `${BASE_URL}${normalizedPath}`;
 
-    document.title = title;
+      document.title = title;
 
-    const setMeta = (selector: string, content: string) => {
-      const el = document.querySelector(selector);
-      if (el) el.setAttribute('content', content);
-    };
+      const setMeta = (selector: string, content: string) => {
+        const el = document.querySelector(selector);
+        if (el) el.setAttribute('content', content);
+      };
 
-    setMeta('meta[name="description"]', description);
-    setMeta('meta[name="keywords"]', keywords);
-    setMeta('meta[property="og:title"]', title);
-    setMeta('meta[property="og:description"]', description);
-    setMeta('meta[property="og:url"]', canonicalUrl);
-    setMeta('meta[name="twitter:title"]', title);
-    setMeta('meta[name="twitter:description"]', description);
+      setMeta('meta[name="description"]', description);
+      setMeta('meta[name="keywords"]', keywords);
+      setMeta('meta[property="og:title"]', title);
+      setMeta('meta[property="og:description"]', description);
+      setMeta('meta[property="og:url"]', canonicalUrl);
+      setMeta('meta[name="twitter:title"]', title);
+      setMeta('meta[name="twitter:description"]', description);
 
-    let robotsMeta = document.querySelector('meta[name="robots"]');
-    if (isNotFound) {
-      if (!robotsMeta) {
-        robotsMeta = document.createElement('meta');
-        robotsMeta.setAttribute('name', 'robots');
-        document.head.appendChild(robotsMeta);
+      let robotsMeta = document.querySelector('meta[name="robots"]');
+      if (isNotFound) {
+        if (!robotsMeta) {
+          robotsMeta = document.createElement('meta');
+          robotsMeta.setAttribute('name', 'robots');
+          document.head.appendChild(robotsMeta);
+        }
+        robotsMeta.setAttribute('content', 'noindex, nofollow');
+      } else if (robotsMeta) {
+        robotsMeta.setAttribute('content', 'index, follow');
       }
-      robotsMeta.setAttribute('content', 'noindex, nofollow');
-    } else if (robotsMeta) {
-      robotsMeta.setAttribute('content', 'index, follow');
-    }
 
-    const canonicalEl = document.querySelector('link[rel="canonical"]');
-    if (canonicalEl) {
-      canonicalEl.setAttribute('href', canonicalUrl);
-    }
+      const canonicalEl = document.querySelector('link[rel="canonical"]');
+      if (canonicalEl) {
+        canonicalEl.setAttribute('href', canonicalUrl);
+      }
+    });
+    return () => {
+      active = false;
+    };
   }, [pathname]);
 
   return (

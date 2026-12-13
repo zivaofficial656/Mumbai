@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { GUIDES_DATA } from '../../data/guides';
 import { Breadcrumb } from '../../components/common/Breadcrumb';
 import { SectionHeading } from '../../components/common/SectionHeading';
-import { Clock, ArrowRight, Sparkles } from 'lucide-react';
+import { Clock, ArrowRight } from 'lucide-react';
 
 export const GuidesPage: React.FC = () => {
   return (

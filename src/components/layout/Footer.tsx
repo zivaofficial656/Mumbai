@@ -1,8 +1,9 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { Mail, MapPin, AlertCircle, Sparkles } from 'lucide-react';
-import { LOCATIONS_DATA } from '../../data/locations';
-import { BRAND_LOGO, BRAND_LOGO_SRCSET } from '../../data/images';
+import { LOCATION_OPTIONS } from '../../data/directoryOptions';
+import { BRAND_LOGO } from '../../data/images';
+import { ResponsivePicture } from '../common/ResponsivePicture';
 
 export const Footer: React.FC = () => {
   return (
@@ -12,9 +13,8 @@ export const Footer: React.FC = () => {
           {/* Brand Presentation (2 Cols) */}
           <div className="lg:col-span-2 space-y-5">
             <Link to="/" className="inline-block group focus:outline-none" aria-label="Love">
-              <img
+              <ResponsivePicture
                 src={BRAND_LOGO}
-                srcSet={BRAND_LOGO_SRCSET}
                 sizes="84px"
                 alt="Love — Mumbai Luxury Companionship Directory logo"
                 width={160}
@@ -98,7 +98,7 @@ export const Footer: React.FC = () => {
               Mumbai Service Locations
             </h2>
             <ul className="space-y-2.5 text-xs sm:text-sm text-black font-medium">
-              {LOCATIONS_DATA.map((loc) => (
+              {LOCATION_OPTIONS.map((loc) => (
                 <li key={loc.id}>
                   <Link
                     to={`/locations/${loc.slug}`}

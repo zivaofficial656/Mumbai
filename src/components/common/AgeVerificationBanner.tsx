@@ -1,17 +1,14 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState } from 'react';
 import { Check, Sparkles } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import { BRAND_LOGO, BRAND_LOGO_SRCSET } from '../../data/images';
+import { BRAND_LOGO } from '../../data/images';
+import { ResponsivePicture } from './ResponsivePicture';
 
 export const AgeVerificationBanner: React.FC = () => {
-  const [hasAcknowledged, setHasAcknowledged] = useState<boolean>(true);
-
-  useEffect(() => {
-    const consent = localStorage.getItem('be_age_acknowledged');
-    if (!consent) {
-      setHasAcknowledged(false);
-    }
-  }, []);
+  const [hasAcknowledged, setHasAcknowledged] = useState<boolean>(() => {
+    if (typeof window === 'undefined') return true;
+    return Boolean(localStorage.getItem('be_age_acknowledged'));
+  });
 
   const handleConfirm = () => {
     localStorage.setItem('be_age_acknowledged', 'true');
@@ -23,16 +20,15 @@ export const AgeVerificationBanner: React.FC = () => {
   }
 
   return (
-    <aside aria-label="18+ Adult Directory Notice" className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-charcoal/85 backdrop-blur-md animate-fade-in">
+    <aside aria-label="18+ Adult Directory Notice" className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-charcoal/85 backdrop-blur-md">
       <div className="bg-white border border-gold-400 rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl relative overflow-hidden">
         {/* Top burgundy banner strip */}
         <div className="absolute top-0 left-0 right-0 h-2 bg-gradient-to-r from-burgundy via-gold-500 to-burgundy" />
 
         <div className="flex items-center gap-3.5 mb-5 mt-1">
           <div className="w-14 h-14 rounded-full bg-white border border-gold-400 p-1 flex items-center justify-center flex-shrink-0 shadow-md overflow-hidden">
-            <img
+            <ResponsivePicture
               src={BRAND_LOGO}
-              srcSet={BRAND_LOGO_SRCSET}
               sizes="48px"
               alt="Love 18+ Adult Directory emblem"
               width={160}

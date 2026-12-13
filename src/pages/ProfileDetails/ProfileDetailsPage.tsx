@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, lazy, Suspense } from 'react';
 import { useParams, Link, useNavigate } from 'react-router-dom';
 import { 
   MapPin, 
@@ -18,7 +18,10 @@ import { COMPANIONS_DATA } from '../../data/companions';
 import { BRAND_LOGO, BRAND_LOGO_SRCSET } from '../../data/images';
 import { Breadcrumb } from '../../components/common/Breadcrumb';
 import { ProfileCard } from '../../components/profiles/ProfileCard';
-import { EnquiryModal } from '../../components/forms/EnquiryModal';
+
+const EnquiryModal = lazy(() =>
+  import('../../components/forms/EnquiryModal').then((m) => ({ default: m.EnquiryModal }))
+);
 
 export const ProfileDetailsPage: React.FC = () => {
   const { id } = useParams<{ id: string }>();
@@ -393,13 +396,17 @@ export const ProfileDetailsPage: React.FC = () => {
       )}
 
       {/* Modal instance */}
-      <EnquiryModal
-        isOpen={isModalOpen}
-        onClose={() => setIsModalOpen(false)}
-        companionId={companion.id}
-        companionName={companion.name}
-        defaultLocation={companion.locationSlug}
-      />
+      {isModalOpen && (
+        <Suspense fallback={null}>
+          <EnquiryModal
+            isOpen={isModalOpen}
+            onClose={() => setIsModalOpen(false)}
+            companionId={companion.id}
+            companionName={companion.name}
+            defaultLocation={companion.locationSlug}
+          />
+        </Suspense>
+      )}
     </div>
   );
 };

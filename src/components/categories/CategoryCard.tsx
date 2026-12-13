@@ -11,7 +11,7 @@ import {
   CheckCircle2
 } from 'lucide-react';
 import { CategoryItem } from '../../types';
-import { getResponsiveSrcSet } from '../../data/images';
+import { ResponsivePicture } from '../common/ResponsivePicture';
 
 interface CategoryCardProps {
   category: CategoryItem;
@@ -35,10 +35,9 @@ export const CategoryCard: React.FC<CategoryCardProps> = ({ category, className 
       <div>
         {/* Local Category Image (No Cropping, Complete Image Visible) */}
         <div className="relative h-48 rounded-2xl overflow-hidden mb-4 bg-neutral-900 border border-borderCream flex items-center justify-center">
-          <img
+          <ResponsivePicture
             src={category.image}
-            srcSet={getResponsiveSrcSet(category.image)}
-            sizes="(max-width: 768px) 380px, 380px"
+            sizes="(max-width: 640px) 240px, 200px"
             alt={`${category.name} in Mumbai — ${category.tagline}`}
             width={400}
             height={300}
@@ -82,10 +81,11 @@ export const CategoryCard: React.FC<CategoryCardProps> = ({ category, className 
       <div className="pt-4 border-t border-borderCream">
         <Link
           to={`/categories/${category.slug}`}
+          aria-label={`Explore ${category.name}`}
           className="inline-flex items-center justify-between w-full text-xs font-bold uppercase tracking-widest text-black hover:text-burgundy transition-colors"
         >
-          <span>Explore Category</span>
-          <ArrowRight className="w-4 h-4 text-gold-600 group-hover:translate-x-1 transition-transform" />
+          Explore Category
+          <ArrowRight className="w-4 h-4 text-gold-600 group-hover:translate-x-1 transition-transform" aria-hidden="true" />
         </Link>
       </div>
     </article>

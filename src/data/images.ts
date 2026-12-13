@@ -3,9 +3,13 @@
  * All assets reference optimized local WebP files from /public/images/
  */
 
+import { RESPONSIVE_IMAGE_META } from './responsiveImageMeta';
+
 export const BRAND_LOGO = '/images/love-lady-heart-silhouette-logo.webp';
 export const BRAND_LOGO_SRCSET =
-  '/images/responsive/love-lady-heart-silhouette-logo-160w.webp 160w, /images/responsive/love-lady-heart-silhouette-logo-320w.webp 320w';
+  '/images/responsive/love-lady-heart-silhouette-logo-80w.webp 80w, /images/responsive/love-lady-heart-silhouette-logo-160w.webp 160w, /images/responsive/love-lady-heart-silhouette-logo-320w.webp 320w';
+export const BRAND_LOGO_AVIF_SRCSET =
+  '/images/responsive/love-lady-heart-silhouette-logo-80w.avif 80w, /images/responsive/love-lady-heart-silhouette-logo-160w.avif 160w, /images/responsive/love-lady-heart-silhouette-logo-320w.avif 320w';
 
 export const getResponsiveSrcSet = (imagePath: string): string | undefined => {
   if (!imagePath.startsWith('/images/') || !imagePath.endsWith('.webp')) {
@@ -14,9 +18,20 @@ export const getResponsiveSrcSet = (imagePath: string): string | undefined => {
   if (imagePath === BRAND_LOGO) {
     return BRAND_LOGO_SRCSET;
   }
+  const meta = RESPONSIVE_IMAGE_META[imagePath];
+  if (meta) {
+    return meta.webp;
+  }
   const filename = imagePath.slice('/images/'.length);
   const base = filename.slice(0, -'.webp'.length);
   return `/images/responsive/${base}-400w.webp 400w, ${imagePath} 900w`;
+};
+
+export const getResponsiveAvifSrcSet = (imagePath: string): string | undefined => {
+  if (imagePath === BRAND_LOGO) {
+    return BRAND_LOGO_AVIF_SRCSET;
+  }
+  return RESPONSIVE_IMAGE_META[imagePath]?.avif;
 };
 
 export const siteImages = {

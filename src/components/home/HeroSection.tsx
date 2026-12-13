@@ -2,14 +2,21 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, Star } from 'lucide-react';
 import { SearchBar } from '../common/SearchBar';
-import { siteImages, BRAND_LOGO, BRAND_LOGO_SRCSET, getResponsiveSrcSet } from '../../data/images';
+import { siteImages, BRAND_LOGO } from '../../data/images';
+import { ResponsivePicture } from '../common/ResponsivePicture';
 
 export const HeroSection: React.FC = () => {
   return (
     <section className="relative pt-6 pb-16 lg:pt-10 lg:pb-24 overflow-hidden bg-gradient-to-b from-ivory via-beige/25 to-ivory border-b border-borderCream">
       {/* Subtle ambient lighting */}
-      <div className="absolute top-0 right-1/4 w-[600px] h-[350px] bg-burgundy-900/10 blur-[140px] rounded-full pointer-events-none" />
-      <div className="absolute bottom-10 left-10 w-[400px] h-[300px] bg-gold-400/15 blur-[120px] rounded-full pointer-events-none" />
+      <div
+        className="absolute top-0 right-1/4 w-[600px] h-[350px] rounded-full pointer-events-none"
+        style={{ background: 'radial-gradient(circle, rgba(75,23,43,0.10) 0%, transparent 70%)' }}
+      />
+      <div
+        className="absolute bottom-10 left-10 w-[400px] h-[300px] rounded-full pointer-events-none"
+        style={{ background: 'radial-gradient(circle, rgba(197,160,89,0.15) 0%, transparent 70%)' }}
+      />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
@@ -17,9 +24,8 @@ export const HeroSection: React.FC = () => {
           {/* Left Column: Magazine Editorial Headline & Copy */}
           <div className="lg:col-span-7 space-y-6 sm:space-y-8 text-center lg:text-left">
             <div className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white border border-gold-400 text-black text-xs font-semibold tracking-wider uppercase shadow-sm">
-              <img
+              <ResponsivePicture
                 src={BRAND_LOGO}
-                srcSet={BRAND_LOGO_SRCSET}
                 sizes="20px"
                 alt="Love Mumbai Companionship Directory emblem"
                 width={160}
@@ -82,9 +88,8 @@ export const HeroSection: React.FC = () => {
 
               {/* Main Cinematic Image Card */}
               <div className="relative rounded-[2.2rem] overflow-hidden shadow-2xl bg-neutral-900 border border-borderCream aspect-[4/5] flex items-center justify-center">
-                <img
+                <ResponsivePicture
                   src={siteImages.hero}
-                  srcSet={getResponsiveSrcSet(siteImages.hero)}
                   sizes="(max-width: 1024px) 270px, 345px"
                   alt="Aanya Sharma — Private female companion and premium escort profile in Bandra, Mumbai for fine dining and cultural evenings"
                   width={450}
@@ -97,9 +102,8 @@ export const HeroSection: React.FC = () => {
 
                 {/* Top Badge */}
                 <div className="absolute top-4 right-4 px-3.5 py-1.5 rounded-full bg-black/85 backdrop-blur-md border border-gold-400 text-xs font-semibold text-gold-300 flex items-center gap-2 shadow-md">
-                  <img
+                  <ResponsivePicture
                     src={BRAND_LOGO}
-                    srcSet={BRAND_LOGO_SRCSET}
                     sizes="16px"
                     alt="Love VIP Members Directory badge"
                     width={160}

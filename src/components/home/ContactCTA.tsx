@@ -1,7 +1,8 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { PhoneCall, ArrowRight } from 'lucide-react';
-import { BRAND_LOGO, BRAND_LOGO_SRCSET } from '../../data/images';
+import { BRAND_LOGO } from '../../data/images';
+import { ResponsivePicture } from '../common/ResponsivePicture';
 
 interface ContactCTAProps {
   onOpenEnquiry?: () => void;
@@ -9,15 +10,17 @@ interface ContactCTAProps {
 
 export const ContactCTA: React.FC<ContactCTAProps> = ({ onOpenEnquiry }) => {
   return (
-    <section className="py-20 bg-gradient-to-r from-burgundy-950 via-burgundy to-burgundy-950 text-white relative overflow-hidden border-t border-gold-500/30">
+    <section className="py-20 bg-burgundy-950 bg-gradient-to-r from-burgundy-950 via-burgundy to-burgundy-950 text-white relative overflow-hidden border-t border-gold-500/30">
       {/* Background ambient lighting */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[350px] bg-gold-500/15 blur-[120px] rounded-full pointer-events-none" />
+      <div
+        className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[350px] rounded-full pointer-events-none"
+        style={{ background: 'radial-gradient(circle, rgba(169,130,64,0.15) 0%, transparent 70%)' }}
+      />
 
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
         <div className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-gold-400/50 text-gold-300 text-xs font-semibold uppercase tracking-widest mb-6">
-          <img
+          <ResponsivePicture
             src={BRAND_LOGO}
-            srcSet={BRAND_LOGO_SRCSET}
             sizes="20px"
             alt="Love Private Concierge emblem"
             width={160}

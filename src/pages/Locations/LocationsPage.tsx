@@ -4,7 +4,7 @@ import { LOCATIONS_DATA } from '../../data/locations';
 import { LocationCard } from '../../components/locations/LocationCard';
 import { Breadcrumb } from '../../components/common/Breadcrumb';
 import { SectionHeading } from '../../components/common/SectionHeading';
-import { Compass, Sparkles } from 'lucide-react';
+import { Compass } from 'lucide-react';
 
 export const LocationsPage: React.FC = () => {
   return (

@@ -3,7 +3,7 @@ import { CATEGORIES_DATA } from '../../data/categories';
 import { CategoryCard } from '../../components/categories/CategoryCard';
 import { Breadcrumb } from '../../components/common/Breadcrumb';
 import { SectionHeading } from '../../components/common/SectionHeading';
-import { ShieldCheck, Sparkles } from 'lucide-react';
+import { Sparkles } from 'lucide-react';
 
 export const CategoriesPage: React.FC = () => {
   return (
@@ -26,7 +26,7 @@ export const CategoriesPage: React.FC = () => {
       </div>
 
       {/* Safety and Conduct Notice Box */}
-      <div className="mt-16 p-8 rounded-3xl bg-gradient-to-r from-burgundy-950 via-burgundy to-burgundy-950 text-white border border-gold-400/50 shadow-xl">
+      <div className="mt-16 p-8 rounded-3xl bg-burgundy-950 bg-gradient-to-r from-burgundy-950 via-burgundy to-burgundy-950 text-white border border-gold-400/50 shadow-xl">
         <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-gold-300 mb-2">
           <Sparkles className="w-4 h-4 text-gold-400" />
           <span>Non-Sexual Platform Standard</span>

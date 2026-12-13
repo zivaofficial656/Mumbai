@@ -1,11 +1,14 @@
-import React, { useState } from 'react';
+import React, { useState, lazy, Suspense } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { LOCATIONS_DATA } from '../../data/locations';
 import { COMPANIONS_DATA } from '../../data/companions';
 import { Breadcrumb } from '../../components/common/Breadcrumb';
 import { ProfileCard } from '../../components/profiles/ProfileCard';
-import { EnquiryModal } from '../../components/forms/EnquiryModal';
 import { MapPin, CheckCircle2, ArrowRight, PhoneCall, Sparkles } from 'lucide-react';
+
+const EnquiryModal = lazy(() =>
+  import('../../components/forms/EnquiryModal').then((m) => ({ default: m.EnquiryModal }))
+);
 
 export const LocationDetailsPage: React.FC = () => {
   const { slug } = useParams<{ slug: string }>();
@@ -171,11 +174,15 @@ export const LocationDetailsPage: React.FC = () => {
         </div>
       </div>
 
-      <EnquiryModal
-        isOpen={isModalOpen}
-        onClose={() => setIsModalOpen(false)}
-        defaultLocation={location.slug}
-      />
+      {isModalOpen && (
+        <Suspense fallback={null}>
+          <EnquiryModal
+            isOpen={isModalOpen}
+            onClose={() => setIsModalOpen(false)}
+            defaultLocation={location.slug}
+          />
+        </Suspense>
+      )}
     </div>
   );
 };

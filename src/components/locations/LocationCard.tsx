@@ -2,7 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { MapPin, Users, ArrowRight, Sparkles } from 'lucide-react';
 import { LocationItem } from '../../types';
-import { getResponsiveSrcSet } from '../../data/images';
+import { ResponsivePicture } from '../common/ResponsivePicture';
 
 interface LocationCardProps {
   location: LocationItem;
@@ -17,9 +17,8 @@ export const LocationCard: React.FC<LocationCardProps> = ({ location, className 
     >
       {/* Complete Image Container (No Cropping) */}
       <div className="relative aspect-[16/11] overflow-hidden bg-neutral-900 flex items-center justify-center">
-        <img
+        <ResponsivePicture
           src={location.image}
-          srcSet={getResponsiveSrcSet(location.image)}
           sizes="(max-width: 640px) 380px, (max-width: 1024px) 300px, 298px"
           alt={`Female Escort ${location.name.replace(/\s*\(.*?\)/g, '')} and ${location.name.replace(/\s*\(.*?\)/g, '')} Escort Services in ${location.name} — ${location.tagline}`}
           width={400}
@@ -57,12 +56,12 @@ export const LocationCard: React.FC<LocationCardProps> = ({ location, className 
 
         <div className="mt-4 pt-3.5 border-t border-borderCream flex items-center justify-between text-xs font-medium text-black group-hover:text-burgundy">
           <span className="text-[11px] text-black font-semibold italic flex items-center gap-1">
-            <Sparkles className="w-3 h-3 text-gold-600" />
-            <span>{location.vibe}</span>
+            <Sparkles className="w-3 h-3 text-gold-600" aria-hidden="true" />
+            {location.vibe}
           </span>
           <span className="inline-flex items-center gap-1 font-bold text-black group-hover:text-burgundy">
-            <span>Explore Enclave</span>
-            <ArrowRight className="w-3.5 h-3.5 text-gold-600 group-hover:translate-x-1 transition-transform" />
+            Explore Enclave
+            <ArrowRight className="w-3.5 h-3.5 text-gold-600 group-hover:translate-x-1 transition-transform" aria-hidden="true" />
           </span>
         </div>
       </div>

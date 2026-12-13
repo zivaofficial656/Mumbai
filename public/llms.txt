@@ -1,0 +1,50 @@
+# Nitiya – Mumbai Adult Companion Directory
+
+> Nitiya (https://www.nitiya.online) is an 18+ Mumbai adult companion directory for consenting adults, presenting companion preview profiles, categories, Mumbai service locations, social and corporate accompaniment experiences, etiquette guides, and directory policies.
+
+## Core Pages
+
+- [Homepage](https://www.nitiya.online/): Overview of the Nitiya 18+ Mumbai adult companion directory, featured profiles, Mumbai locations, categories, and FAQ.
+- [Companions](https://www.nitiya.online/companions): Browse companion directory preview profiles with location, category, language, and availability details.
+- [Categories](https://www.nitiya.online/categories): Explore companionship categories including Independent, Social, Travel, Dinner, Event, and Professional companions.
+- [Locations](https://www.nitiya.online/locations): Overview of 10 Mumbai and nearby service areas covered by the directory.
+- [Services](https://www.nitiya.online/services): Curated accompaniment experiences including fine dining, social galas, corporate hospitality, cultural tours, weekend retreats, and private dialogue.
+- [Gallery](https://www.nitiya.online/gallery): Editorial visual archive of portrait and lifestyle imagery featured across the directory.
+- [Guides](https://www.nitiya.online/guides): Etiquette, corporate hosting, travel planning, and safety and consent standards guides.
+- [About](https://www.nitiya.online/about): Directory mission, platonic standards, discretion commitments, verification transparency, and 24-hour removal support.
+- [Contact](https://www.nitiya.online/contact): Concierge enquiry desk, operating hours (10:00 AM - 10:00 PM IST), and safety or profile removal contact information.
+- [FAQ](https://www.nitiya.online/faq): Answers covering 18+ age compliance, strictly platonic standards, booking procedure, verification, and privacy.
+
+## Mumbai Locations
+
+- [Andheri](https://www.nitiya.online/locations/andheri): Companion listings across Andheri West and East lounges and airport-corridor hotels.
+- [Bandra](https://www.nitiya.online/locations/bandra): Companion listings around Pali Hill, Bandstand, and Bandra dining venues.
+- [Juhu](https://www.nitiya.online/locations/juhu): Companion listings for Juhu oceanfront hospitality and cultural evenings.
+- [Powai](https://www.nitiya.online/locations/powai): Companion listings near Powai lakeside avenues and executive business hotels.
+- [Goregaon](https://www.nitiya.online/locations/goregaon): Companion listings around Goregaon convention hubs and five-star hotels.
+- [Malad](https://www.nitiya.online/locations/malad): Companion listings across Malad dining galleries and Mindspace evening lounges.
+- [Borivali](https://www.nitiya.online/locations/borivali): Companion listings for upscale cafes and venues in North Mumbai.
+- [Thane](https://www.nitiya.online/locations/thane): Companion listings covering hospitality and lakeside dining in Thane West.
+- [Vashi (Navi Mumbai)](https://www.nitiya.online/locations/vashi-navi-mumbai): Companion listings near Vashi business hotels and Navi Mumbai dining hubs.
+- [Lower Parel](https://www.nitiya.online/locations/lower-parel): Companion listings for central Mumbai rooftop lounges, heritage mills, and luxury hotels.
+
+## Companion Categories
+
+- [Independent Companions](https://www.nitiya.online/categories/independent-companions): Self-governed companions for bespoke private and social engagements.
+- [Social Companions](https://www.nitiya.online/categories/social-companions): Companions for cocktail soirees, gallery openings, and social mixers.
+- [Travel Companions](https://www.nitiya.online/categories/travel-companions): Co-travelers for regional weekend retreats with separate accommodation standards.
+- [Dinner Companions](https://www.nitiya.online/categories/dinner-companions): Conversational companions for five-star dining and culinary evenings.
+- [Event Companions](https://www.nitiya.online/categories/event-companions): Gracious accompaniment for weddings, red carpets, and formal gala functions.
+- [Professional Companions](https://www.nitiya.online/categories/professional-companions): Corporate-savvy companions for conferences, summits, and executive hospitality.
+
+## Etiquette & Safety Guides
+
+- [The Art of Fine Dining Companionship in Mumbai](https://www.nitiya.online/guides/fine-dining-etiquette-mumbai): Venue selection, dining etiquette, and conversational decorum.
+- [Corporate Galas & Business Summits Guide](https://www.nitiya.online/guides/executive-companion-conventions): Guidelines for executive hosting and corporate delegation events.
+- [Luxury Weekend Retreats from Mumbai](https://www.nitiya.online/guides/weekend-getaways-from-mumbai): Guidelines for organizing travel companionship to Alibaug, Lonavala, Mahabaleshwar, and Nashik.
+- [Safety, Consent & Mutual Respect](https://www.nitiya.online/guides/safety-and-consent-standards): Public meeting protocols, 18+ compliance, and directory conduct standards.
+
+## Legal & Policies
+
+- [Privacy Policy](https://www.nitiya.online/privacy-policy): Data collection limits, confidentiality commitments, and non-disclosure practices.
+- [Terms and Conditions](https://www.nitiya.online/terms-and-conditions): 18+ adult-only access rules, strictly non-sexual platonic scope, and applicable legal compliance.

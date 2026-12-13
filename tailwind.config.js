@@ -14,6 +14,7 @@ export default {
           200: '#F3EFE7',
           300: '#EAE4D8',
         },
+        beige: '#EAE4D8',
         gold: {
           50: '#FAF6EE',
           100: '#F4EEDB',
@@ -38,6 +39,7 @@ export default {
           700: '#631B35',
           800: '#4B172B',
           900: '#340E1D',
+          950: '#240813',
         },
         charcoal: {
           DEFAULT: '#000000', // Pure black for maximum readability

@@ -1,7 +1,8 @@
 import React, { useState, useEffect } from 'react';
 import { Link, NavLink, useNavigate } from 'react-router-dom';
 import { Menu, X, Search, Sparkles, Shield, ArrowRight } from 'lucide-react';
-import { BRAND_LOGO, BRAND_LOGO_SRCSET } from '../../data/images';
+import { BRAND_LOGO } from '../../data/images';
+import { ResponsivePicture } from '../common/ResponsivePicture';
 
 export const Header: React.FC = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -12,9 +13,11 @@ export const Header: React.FC = () => {
 
   useEffect(() => {
     const handleScroll = () => {
-      setIsScrolled(window.scrollY > 20);
+      const next = window.scrollY > 20;
+      setIsScrolled((prev) => (prev === next ? prev : next));
     };
-    window.addEventListener('scroll', handleScroll);
+    handleScroll();
+    window.addEventListener('scroll', handleScroll, { passive: true });
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
@@ -49,15 +52,13 @@ export const Header: React.FC = () => {
         <div className="flex items-center justify-between">
           {/* Brand Identity: Love Logo */}
           <Link to="/" className="flex items-center group focus:outline-none" aria-label="Love">
-            <img
+            <ResponsivePicture
               src={BRAND_LOGO}
-              srcSet={BRAND_LOGO_SRCSET}
               sizes="(max-width: 640px) 60px, 72px"
               alt="Love — Mumbai Luxury Companionship Directory logo"
               width={160}
               height={107}
               loading="eager"
-              fetchPriority="high"
               decoding="async"
               className="h-10 sm:h-12 w-auto object-contain object-left group-hover:opacity-90 transition-opacity"
             />
@@ -147,9 +148,8 @@ export const Header: React.FC = () => {
       {mobileMenuOpen && (
         <div className="lg:hidden border-t border-borderCream bg-ivory/98 backdrop-blur-md px-5 py-6 shadow-2xl animate-fade-in">
           <div className="flex items-center justify-between pb-4 mb-3 border-b border-borderCream">
-            <img
+            <ResponsivePicture
               src={BRAND_LOGO}
-              srcSet={BRAND_LOGO_SRCSET}
               sizes="54px"
               alt="Love — Mumbai Luxury Companionship Directory logo"
               width={160}

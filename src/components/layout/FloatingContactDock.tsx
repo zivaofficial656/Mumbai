@@ -1,7 +1,8 @@
 import React, { useState, lazy, Suspense } from 'react';
 import { Phone, MessageCircle } from 'lucide-react';
 import { TELEGRAM_URL, TelegramIcon } from '../common/SocialIcons';
-import { BRAND_LOGO, BRAND_LOGO_SRCSET } from '../../data/images';
+import { BRAND_LOGO } from '../../data/images';
+import { ResponsivePicture } from '../common/ResponsivePicture';
 
 const EnquiryModal = lazy(() =>
   import('../forms/EnquiryModal').then((m) => ({ default: m.EnquiryModal }))
@@ -63,9 +64,8 @@ export const FloatingContactDock: React.FC = () => {
             title="Book Online Enquiry"
             aria-label="Book Online Enquiry"
           >
-            <img
+            <ResponsivePicture
               src={BRAND_LOGO}
-              srcSet={BRAND_LOGO_SRCSET}
               sizes="40px"
               alt="Love Concierge Online Enquiry logo"
               width={160}

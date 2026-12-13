@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
-import { Send, CheckCircle2, Sparkles } from 'lucide-react';
+import { Send, CheckCircle2 } from 'lucide-react';
 import { contactFormSchema, ContactFormValues } from '../../utils/validation';
 
 export const ContactForm: React.FC = () => {

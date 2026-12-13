@@ -1,8 +1,7 @@
 import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { Search, MapPin, Tag, ArrowRight } from 'lucide-react';
-import { LOCATIONS_DATA } from '../../data/locations';
-import { CATEGORIES_DATA } from '../../data/categories';
+import { LOCATION_OPTIONS, CATEGORY_OPTIONS } from '../../data/directoryOptions';
 
 interface SearchBarProps {
   initialLocation?: string;
@@ -59,7 +58,7 @@ export const SearchBar: React.FC<SearchBarProps> = ({
             className="w-full pl-10 pr-8 py-2.5 bg-ivory-100 rounded-xl text-xs sm:text-sm text-black appearance-none focus:outline-none focus:ring-1 focus:ring-burgundy cursor-pointer font-medium"
           >
             <option value="all">All Enclaves</option>
-            {LOCATIONS_DATA.map((loc) => (
+            {LOCATION_OPTIONS.map((loc) => (
               <option key={loc.id} value={loc.slug}>
                 {loc.name}
               </option>
@@ -75,7 +74,7 @@ export const SearchBar: React.FC<SearchBarProps> = ({
             className="w-full pl-10 pr-8 py-2.5 bg-ivory-100 rounded-xl text-xs sm:text-sm text-black appearance-none focus:outline-none focus:ring-1 focus:ring-burgundy cursor-pointer font-medium"
           >
             <option value="all">All Categories</option>
-            {CATEGORIES_DATA.map((cat) => (
+            {CATEGORY_OPTIONS.map((cat) => (
               <option key={cat.id} value={cat.slug}>
                 {cat.name}
               </option>
@@ -121,7 +120,7 @@ export const SearchBar: React.FC<SearchBarProps> = ({
             className="w-full pl-12 pr-8 py-3.5 bg-ivory-50 border border-borderCream rounded-2xl text-xs sm:text-sm text-black appearance-none focus:outline-none focus:border-burgundy focus:ring-1 focus:ring-burgundy transition-all cursor-pointer truncate font-medium"
           >
             <option value="all">Mumbai Locations</option>
-            {LOCATIONS_DATA.map((loc) => (
+            {LOCATION_OPTIONS.map((loc) => (
               <option key={loc.id} value={loc.slug}>
                 {loc.name}
               </option>
@@ -139,7 +138,7 @@ export const SearchBar: React.FC<SearchBarProps> = ({
             className="w-full pl-12 pr-8 py-3.5 bg-ivory-50 border border-borderCream rounded-2xl text-xs sm:text-sm text-black appearance-none focus:outline-none focus:border-burgundy focus:ring-1 focus:ring-burgundy transition-all cursor-pointer truncate font-medium"
           >
             <option value="all">Companionship Category</option>
-            {CATEGORIES_DATA.map((cat) => (
+            {CATEGORY_OPTIONS.map((cat) => (
               <option key={cat.id} value={cat.slug}>
                 {cat.name}
               </option>

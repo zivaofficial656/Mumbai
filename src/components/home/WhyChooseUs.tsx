@@ -1,5 +1,5 @@
 import React from 'react';
-import { ShieldCheck, UserCheck, Eye, HeartHandshake, Sparkles, Lock } from 'lucide-react';
+import { UserCheck, Eye, HeartHandshake, Sparkles, Lock } from 'lucide-react';
 import { SectionHeading } from '../common/SectionHeading';
 
 export const WhyChooseUs: React.FC = () => {
@@ -29,7 +29,10 @@ export const WhyChooseUs: React.FC = () => {
   return (
     <section className="py-20 bg-burgundy-950 text-ivory relative overflow-hidden">
       {/* Subtle gold ambient glow */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[400px] bg-burgundy-800/20 blur-[150px] rounded-full pointer-events-none" />
+      <div
+        className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[400px] rounded-full pointer-events-none"
+        style={{ background: 'radial-gradient(circle, rgba(99,27,53,0.20) 0%, transparent 70%)' }}
+      />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <SectionHeading

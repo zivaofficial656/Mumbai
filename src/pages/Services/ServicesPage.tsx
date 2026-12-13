@@ -1,8 +1,11 @@
-import React, { useState } from 'react';
+import React, { useState, lazy, Suspense } from 'react';
 import { SERVICES_DATA } from '../../data/services';
 import { Breadcrumb } from '../../components/common/Breadcrumb';
 import { SectionHeading } from '../../components/common/SectionHeading';
-import { EnquiryModal } from '../../components/forms/EnquiryModal';
+
+const EnquiryModal = lazy(() =>
+  import('../../components/forms/EnquiryModal').then((m) => ({ default: m.EnquiryModal }))
+);
 import { 
   Utensils, 
   Sparkles, 
@@ -108,7 +111,7 @@ export const ServicesPage: React.FC = () => {
       </div>
 
       {/* Code of Conduct Banner */}
-      <div className="mt-16 bg-gradient-to-r from-burgundy-950 via-burgundy to-burgundy-950 rounded-3xl p-8 sm:p-12 text-white border border-gold-400/50 shadow-xl flex flex-col md:flex-row items-center justify-between gap-6">
+      <div className="mt-16 bg-burgundy-950 bg-gradient-to-r from-burgundy-950 via-burgundy to-burgundy-950 rounded-3xl p-8 sm:p-12 text-white border border-gold-400/50 shadow-xl flex flex-col md:flex-row items-center justify-between gap-6">
         <div className="space-y-2 max-w-2xl">
           <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-gold-300">
             <ShieldCheck className="w-4 h-4 text-gold-400" />
@@ -131,10 +134,14 @@ export const ServicesPage: React.FC = () => {
         </button>
       </div>
 
-      <EnquiryModal
-        isOpen={isModalOpen}
-        onClose={() => setIsModalOpen(false)}
-      />
+      {isModalOpen && (
+        <Suspense fallback={null}>
+          <EnquiryModal
+            isOpen={isModalOpen}
+            onClose={() => setIsModalOpen(false)}
+          />
+        </Suspense>
+      )}
     </div>
   );
 };
