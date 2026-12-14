@@ -4,6 +4,7 @@ import { MapPin, Star, ArrowUpRight, MessageCircle, Phone } from 'lucide-react';
 import { Companion } from '../../types';
 import { BRAND_LOGO } from '../../data/images';
 import { ResponsivePicture } from '../common/ResponsivePicture';
+import { CONTACT_PHONE_HREF, buildWhatsAppUrl } from '../common/SocialIcons';
 
 interface ProfileCardProps {
   companion: Companion;
@@ -11,7 +12,7 @@ interface ProfileCardProps {
 }
 
 export const ProfileCard: React.FC<ProfileCardProps> = ({ companion, className = '' }) => {
-  const whatsappUrl = `https://wa.me/919876543210?text=${encodeURIComponent(companion.whatsappMessage)}`;
+  const whatsappUrl = buildWhatsAppUrl(companion.whatsappMessage);
 
   return (
     <article
@@ -138,7 +139,7 @@ export const ProfileCard: React.FC<ProfileCardProps> = ({ companion, className =
 
           {/* Direct Call Concierge */}
           <a
-            href="tel:+919876543210"
+            href={CONTACT_PHONE_HREF}
             aria-label={`Call concierge desk about ${companion.name}`}
             className="p-2.5 rounded-full border border-gold-300 bg-ivory-100 hover:bg-beige text-black transition-colors flex items-center justify-center"
             title="Call Concierge Desk"

@@ -8,6 +8,7 @@ import { ResponsivePicture } from '../../components/common/ResponsivePicture';
 import { COMPANIONS_DATA } from '../../data/companions';
 import { LOCATION_OPTIONS } from '../../data/directoryOptions';
 import { BRAND_LOGO } from '../../data/images';
+import { buildWhatsAppUrl } from '../../components/common/SocialIcons';
 
 const HomeLowerSections = lazy(() =>
   import('../../components/home/HomeLowerSections').then((m) => ({ default: m.HomeLowerSections }))
@@ -126,7 +127,7 @@ export const HomePage: React.FC = () => {
 
           <div className="flex items-center gap-3">
             <a
-              href="https://wa.me/919876543210?text=Hello%20Love,%20I%20would%20like%20to%20check%20availability%20for%20today."
+              href={buildWhatsAppUrl('Hello Love, I would like to check availability for today.')}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-[#127A3E] hover:bg-[#0E6332] text-white text-xs font-bold uppercase tracking-wider transition-all shadow-sm"
@@ -177,7 +178,7 @@ export const HomePage: React.FC = () => {
 
               <div className="pt-2 flex flex-wrap gap-4">
                 <a
-                  href="https://wa.me/919876543210?text=Hello%20Love%20Concierge,%20I%20would%20like%20to%20consult%20regarding%20an%20upcoming%20engagement."
+                  href={buildWhatsAppUrl('Hello Love Concierge, I would like to consult regarding an upcoming engagement.')}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="px-8 py-3.5 bg-[#127A3E] hover:bg-[#0E6332] text-white font-bold text-xs uppercase tracking-widest rounded-full transition-all shadow-md flex items-center gap-2"

@@ -1,6 +1,6 @@
 import React, { useState, lazy, Suspense } from 'react';
 import { Phone, MessageCircle } from 'lucide-react';
-import { TELEGRAM_URL, TelegramIcon } from '../common/SocialIcons';
+import { CONTACT_PHONE_HREF, TELEGRAM_URL, TelegramIcon, buildWhatsAppUrl } from '../common/SocialIcons';
 import { BRAND_LOGO } from '../../data/images';
 import { ResponsivePicture } from '../common/ResponsivePicture';
 
@@ -12,9 +12,9 @@ export const FloatingContactDock: React.FC = () => {
   const [isModalOpen, setIsModalOpen] = useState(false);
 
   // Direct WhatsApp concierge link with prefilled enquiry text
-  const whatsappUrl = `https://wa.me/919876543210?text=${encodeURIComponent(
+  const whatsappUrl = buildWhatsAppUrl(
     'Hello Love Concierge, I would like to check availability and enquire about companions in Mumbai.'
-  )}`;
+  );
 
   return (
     <>
@@ -50,7 +50,7 @@ export const FloatingContactDock: React.FC = () => {
 
           {/* Direct Phone Call Concierge */}
           <a
-            href="tel:+919876543210"
+            href={CONTACT_PHONE_HREF}
             className="flex-1 py-2.5 px-2.5 sm:px-3.5 rounded-full bg-burgundy hover:bg-burgundy-900 border border-gold-400 text-white text-[11px] sm:text-xs font-bold uppercase tracking-wider transition-all shadow-md flex items-center justify-center gap-1.5 min-w-0"
           >
             <Phone className="w-4 h-4 text-gold-300 flex-shrink-0" />

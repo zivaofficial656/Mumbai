@@ -14,6 +14,7 @@ import {
   Image as ImageIcon
 } from 'lucide-react';
 import { getResponsiveSrcSet } from '../../data/images';
+import { buildWhatsAppUrl } from '../../components/common/SocialIcons';
 
 export const GalleryPage: React.FC = () => {
   const [selectedCategory, setSelectedCategory] = useState<string>('all');
@@ -332,9 +333,9 @@ export const GalleryPage: React.FC = () => {
 
             <div className="flex items-center gap-3">
               <a
-                href={`https://wa.me/919876543210?text=${encodeURIComponent(
+                href={buildWhatsAppUrl(
                   `Hello Love Concierge, I am inquiring regarding visual asset #${activeImage.order} (${activeImage.filename}) from the gallery.`
-                )}`}
+                )}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="px-5 py-2.5 rounded-full bg-[#127A3E] hover:bg-[#0E6332] text-white font-bold uppercase tracking-wider text-xs transition-all shadow-md flex items-center gap-2"

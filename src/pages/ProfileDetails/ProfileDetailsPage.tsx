@@ -18,6 +18,7 @@ import { COMPANIONS_DATA } from '../../data/companions';
 import { BRAND_LOGO, BRAND_LOGO_SRCSET } from '../../data/images';
 import { Breadcrumb } from '../../components/common/Breadcrumb';
 import { ProfileCard } from '../../components/profiles/ProfileCard';
+import { CONTACT_PHONE_HREF, buildWhatsAppUrl } from '../../components/common/SocialIcons';
 
 const EnquiryModal = lazy(() =>
   import('../../components/forms/EnquiryModal').then((m) => ({ default: m.EnquiryModal }))
@@ -46,7 +47,7 @@ export const ProfileDetailsPage: React.FC = () => {
     );
   }
 
-  const whatsappUrl = `https://wa.me/919876543210?text=${encodeURIComponent(companion.whatsappMessage)}`;
+  const whatsappUrl = buildWhatsAppUrl(companion.whatsappMessage);
 
   // Active gallery images
   const galleryImages = companion.gallery && companion.gallery.length > 0
@@ -157,7 +158,7 @@ export const ProfileDetailsPage: React.FC = () => {
                 <span>Chat on WhatsApp</span>
               </a>
               <a
-                href="tel:+919876543210"
+                href={CONTACT_PHONE_HREF}
                 className="p-3 rounded-full bg-burgundy hover:bg-burgundy-900 border border-gold-400 text-white flex items-center justify-center shadow-sm"
                 title="Call Concierge"
               >

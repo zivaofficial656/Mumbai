@@ -209,7 +209,7 @@ export const EnquiryModal: React.FC<EnquiryModalProps> = ({
                   <input
                     type="tel"
                     {...register('phone')}
-                    placeholder="+91 98765 43210"
+                    placeholder="+91 9203824656"
                     className="w-full px-3.5 py-2.5 bg-ivory-50 border border-borderCream rounded-xl text-xs sm:text-sm text-black placeholder:text-[#555555] focus:outline-none focus:border-burgundy focus:ring-1 focus:ring-burgundy"
                   />
                   {errors.phone && (
