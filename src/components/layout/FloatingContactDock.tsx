@@ -13,7 +13,7 @@ export const FloatingContactDock: React.FC = () => {
 
   // Direct WhatsApp concierge link with prefilled enquiry text
   const whatsappUrl = buildWhatsAppUrl(
-    'Hello Love Concierge, I would like to check availability and enquire about companions in Mumbai.'
+    'Hello, I’m interested in your services. I’d like to enquire about an appointment.'
   );
 
   return (
